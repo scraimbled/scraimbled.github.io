@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-11-29 · [Google Antigravity 1.5.17 тратит квоту в 4 раза быстрее](https://scraimbled.github.io/news/195-google-antigravity-1-5-17-tratit-kvotu-v-4-raza-bystree)
 - 2026-11-29 · [ChatGPT получил официальный коннектор CapCut через MCP](https://scraimbled.github.io/news/194-chatgpt-poluchil-ofitsialnyy-konnektor-capcut-cherez-mcp)
 - 2026-11-29 · [GPT-6.2 Astra раскрыла тайну анонимного скетчбука 1808 года](https://scraimbled.github.io/news/193-gpt-6-2-astra-raskryla-taynu-anonimnogo-sketchbuka-1808-goda)
 - 2026-11-29 · [Монитор безопасности OpenAI на GPT-5.4 пропускает до 23% атак](https://scraimbled.github.io/news/192-monitor-bezopasnosti-openai-na-gpt-5-4-propuskaet-do-23-atak)
@@ -27,12 +28,12 @@
 - 2026-11-26 · [Обход ограничений Claude через KYC документы СНГ](https://scraimbled.github.io/news/171-obkhod-ogranicheniy-claude-cherez-kyc-dokumenty-sng)
 - 2026-11-26 · [Taan AI выпустила модель с точностью таймингов 96%](https://scraimbled.github.io/news/173-taan-ai-vypustila-model-s-tochnostyu-taymingov-96)
 - 2026-11-25 · [Claude превращает артефакты в полноценные приложения](https://scraimbled.github.io/news/170-claude-prevrashchaet-artefakty-v-polnotsennye-prilozheniya)
-- 2026-11-25 · [Яндекс выпустил агентов Алиса AI раньше срока](https://scraimbled.github.io/news/168-yandeks-vypustil-agentov-alisa-ai-ranshe-sroka)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-11-29 · [Google Antigravity 1.5.17 uses 4x more quota](https://scraimbled.github.io/en/news/195-google-antigravity-1-5-17-uses-4x-more-quota)
 - 2026-11-29 · [ChatGPT received official CapCut connector via MCP](https://scraimbled.github.io/en/news/194-chatgpt-received-official-capcut-connector-via-mcp)
 - 2026-11-29 · [GPT-6.2 Astra solved a 200-year-old sketchbook mystery](https://scraimbled.github.io/en/news/193-gpt-6-2-astra-solved-a-200-year-old-sketchbook-mystery)
 - 2026-11-29 · [OpenAI safety monitor on GPT-5.4 misses up to 23% of attacks](https://scraimbled.github.io/en/news/192-openai-safety-monitor-on-gpt-5-4-misses-up-to-23-of-attacks)
@@ -42,6 +43,5 @@
 - 2026-11-28 · [OpenAI filed a lawsuit against Apple over trade secrets](https://scraimbled.github.io/en/news/188-openai-filed-a-lawsuit-against-apple-over-trade-secrets)
 - 2026-11-28 · [Microsoft gives away free cybersecurity certificates](https://scraimbled.github.io/en/news/187-microsoft-gives-away-free-cybersecurity-certificates)
 - 2026-11-27 · [Claude banned a user for using it in China](https://scraimbled.github.io/en/news/184-claude-banned-a-user-for-using-it-in-china)
-- 2026-11-27 · [Chinese AI companies face development delays](https://scraimbled.github.io/en/news/183-chinese-ai-companies-face-development-delays)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
