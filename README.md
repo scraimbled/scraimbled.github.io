@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-11-29 · [Парламент Британии требует от Anthropic полный отчет METR](https://scraimbled.github.io/news/191-parlament-britanii-trebuet-ot-anthropic-polnyy-otchet-metr)
 - 2026-11-28 · [Google Deepmind запустила тест Humanity's First Exam](https://scraimbled.github.io/news/190-google-deepmind-zapustila-test-humanity-s-first-exam)
 - 2026-11-28 · [В коде ChatGPT для Android нашли доступ к контактам](https://scraimbled.github.io/news/189-v-kode-chatgpt-dlya-android-nashli-dostup-k-kontaktam)
 - 2026-11-28 · [OpenAI подала иск против Apple из-за кражи секретов](https://scraimbled.github.io/news/188-openai-podala-isk-protiv-apple-iz-za-krazhi-sekretov)
@@ -27,12 +28,12 @@
 - 2026-11-25 · [Sand.ai анонсировала open source модель MAGI-2 на 480B](https://scraimbled.github.io/news/169-sand-ai-anonsirovala-open-source-model-magi-2-na-480b)
 - 2026-11-25 · [Tidal удалит 29 млн полностью сгенерированных ИИ треков](https://scraimbled.github.io/news/167-tidal-udalit-29-mln-polnostyu-sgenerirovannykh-ii-trekov)
 - 2026-11-24 · [Anthropic представила Claude Ship для автоматизации разработки](https://scraimbled.github.io/news/166-anthropic-predstavila-claude-ship-dlya-avtomatizatsii)
-- 2026-11-24 · [OpenAI внедряет GPT-6.2 для платных подписчиков](https://scraimbled.github.io/news/165-openai-vnedryaet-gpt-6-2-dlya-platnykh-podpischikov)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-11-29 · [UK Parliament demands unredacted METR report from Anthropic](https://scraimbled.github.io/en/news/191-uk-parliament-demands-unredacted-metr-report-from-anthropic)
 - 2026-11-28 · [Google Deepmind launched Humanity's First Exam test](https://scraimbled.github.io/en/news/190-google-deepmind-launched-humanity-s-first-exam-test)
 - 2026-11-28 · [ChatGPT Android code has contacts access](https://scraimbled.github.io/en/news/189-chatgpt-android-code-has-contacts-access)
 - 2026-11-28 · [OpenAI filed a lawsuit against Apple over trade secrets](https://scraimbled.github.io/en/news/188-openai-filed-a-lawsuit-against-apple-over-trade-secrets)
@@ -42,6 +43,5 @@
 - 2026-11-27 · [OpenAI could crack elliptic curve cryptography](https://scraimbled.github.io/en/news/182-openai-could-crack-elliptic-curve-cryptography)
 - 2026-11-27 · [Nvidia is cutting off Chinese companies in Southeast Asia](https://scraimbled.github.io/en/news/181-nvidia-is-cutting-off-chinese-companies-in-southeast-asia)
 - 2026-11-27 · [Krea released Motion motion graphics editor](https://scraimbled.github.io/en/news/180-krea-released-motion-motion-graphics-editor)
-- 2026-11-26 · [OpenAI cuts GPT-6.2 limits by almost half](https://scraimbled.github.io/en/news/179-openai-cuts-gpt-6-2-limits-by-almost-half)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
