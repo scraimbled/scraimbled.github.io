@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-11-30 · [Amazon запускает AI-инструменты Quick Docs и Sheets](https://scraimbled.github.io/news/202-amazon-zapuskaet-ai-instrumenty-quick-docs-i-sheets)
 - 2026-11-30 · [Alibaba Qwen выпустила модель Qwen-Audio-3.1-Live](https://scraimbled.github.io/news/201-alibaba-qwen-vypustila-model-qwen-audio-3-1-live)
 - 2026-11-30 · [ChatGPT перейдет на лимиты по токенам в декабре 2026 года](https://scraimbled.github.io/news/200-chatgpt-pereydet-na-limity-po-tokenam-v-dekabre-2026-goda)
 - 2026-11-30 · [NYT просит фотографов не обновлять Photoshop из-за AI](https://scraimbled.github.io/news/199-nyt-prosit-fotografov-ne-obnovlyat-photoshop-iz-za-ai)
@@ -27,12 +28,12 @@
 - 2026-11-27 · [Китайские ИИ-компании столкнулись с задержками разработок](https://scraimbled.github.io/news/183-kitayskie-ii-kompanii-stolknulis-s-zaderzhkami-razrabotok)
 - 2026-11-27 · [OpenAI может взломать эллиптическую криптографию](https://scraimbled.github.io/news/182-openai-mozhet-vzlomat-ellipticheskuyu-kriptografiyu)
 - 2026-11-27 · [Nvidia перекрыла кислород китайским компаниям через Юго-Восточную Азию](https://scraimbled.github.io/news/181-nvidia-perekryla-kislorod-kitayskim-kompaniyam-cherez-yugo)
-- 2026-11-27 · [Krea выпустила редактор моушен-графики Motion](https://scraimbled.github.io/news/180-krea-vypustila-redaktor-moushen-grafiki-motion)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-11-30 · [Amazon launches Quick Docs and Sheets AI tools](https://scraimbled.github.io/en/news/202-amazon-launches-quick-docs-and-sheets-ai-tools)
 - 2026-11-30 · [Alibaba Qwen released Qwen-Audio-3.1-Live model](https://scraimbled.github.io/en/news/201-alibaba-qwen-released-qwen-audio-3-1-live-model)
 - 2026-11-30 · [ChatGPT to switch to token limits in December 2026](https://scraimbled.github.io/en/news/200-chatgpt-to-switch-to-token-limits-in-december-2026)
 - 2026-11-30 · [NYT asks photographers not to update Photoshop due to AI](https://scraimbled.github.io/en/news/199-nyt-asks-photographers-not-to-update-photoshop-due-to-ai)
@@ -42,6 +43,5 @@
 - 2026-11-29 · [Google Antigravity 1.5.17 uses 4x more quota](https://scraimbled.github.io/en/news/195-google-antigravity-1-5-17-uses-4x-more-quota)
 - 2026-11-29 · [ChatGPT received official CapCut connector via MCP](https://scraimbled.github.io/en/news/194-chatgpt-received-official-capcut-connector-via-mcp)
 - 2026-11-29 · [GPT-6.2 Astra solved a 200-year-old sketchbook mystery](https://scraimbled.github.io/en/news/193-gpt-6-2-astra-solved-a-200-year-old-sketchbook-mystery)
-- 2026-11-29 · [OpenAI safety monitor on GPT-5.4 misses up to 23% of attacks](https://scraimbled.github.io/en/news/192-openai-safety-monitor-on-gpt-5-4-misses-up-to-23-of-attacks)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
