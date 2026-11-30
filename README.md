@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-11-30 · [Google массово блокирует аккаунты пользователей](https://scraimbled.github.io/news/197-google-massovo-blokiruet-akkaunty-polzovateley)
 - 2026-11-29 · [DeepMind объяснил высокую скорость релизов Gemini](https://scraimbled.github.io/news/196-deepmind-obyasnil-vysokuyu-skorost-relizov-gemini)
 - 2026-11-29 · [Google Antigravity 1.5.17 тратит квоту в 4 раза быстрее](https://scraimbled.github.io/news/195-google-antigravity-1-5-17-tratit-kvotu-v-4-raza-bystree)
 - 2026-11-29 · [ChatGPT получил официальный коннектор CapCut через MCP](https://scraimbled.github.io/news/194-chatgpt-poluchil-ofitsialnyy-konnektor-capcut-cherez-mcp)
@@ -27,12 +28,12 @@
 - 2026-11-26 · [На Hugging Face выпустили NSFW-видеомодель Sulfur 3](https://scraimbled.github.io/news/178-na-hugging-face-vypustili-nsfw-videomodel-sulfur-3)
 - 2026-11-26 · [Вроде как нашли способ ломать RSA, но это пока только слухи](https://scraimbled.github.io/news/175-vrode-kak-nashli-sposob-lomat-rsa-no-eto-poka-tolko-slukhi)
 - 2026-11-26 · [Обход ограничений Claude через KYC документы СНГ](https://scraimbled.github.io/news/171-obkhod-ogranicheniy-claude-cherez-kyc-dokumenty-sng)
-- 2026-11-26 · [Taan AI выпустила модель с точностью таймингов 96%](https://scraimbled.github.io/news/173-taan-ai-vypustila-model-s-tochnostyu-taymingov-96)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-11-30 · [Google is mass banning user accounts](https://scraimbled.github.io/en/news/197-google-is-mass-banning-user-accounts)
 - 2026-11-29 · [DeepMind explained the fast release pace of Gemini](https://scraimbled.github.io/en/news/196-deepmind-explained-the-fast-release-pace-of-gemini)
 - 2026-11-29 · [Google Antigravity 1.5.17 uses 4x more quota](https://scraimbled.github.io/en/news/195-google-antigravity-1-5-17-uses-4x-more-quota)
 - 2026-11-29 · [ChatGPT received official CapCut connector via MCP](https://scraimbled.github.io/en/news/194-chatgpt-received-official-capcut-connector-via-mcp)
@@ -42,6 +43,5 @@
 - 2026-11-28 · [Google Deepmind launched Humanity's First Exam test](https://scraimbled.github.io/en/news/190-google-deepmind-launched-humanity-s-first-exam-test)
 - 2026-11-28 · [ChatGPT Android code has contacts access](https://scraimbled.github.io/en/news/189-chatgpt-android-code-has-contacts-access)
 - 2026-11-28 · [OpenAI filed a lawsuit against Apple over trade secrets](https://scraimbled.github.io/en/news/188-openai-filed-a-lawsuit-against-apple-over-trade-secrets)
-- 2026-11-28 · [Microsoft gives away free cybersecurity certificates](https://scraimbled.github.io/en/news/187-microsoft-gives-away-free-cybersecurity-certificates)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
