@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-11-30 · [ChatGPT перейдет на лимиты по токенам в декабре 2026 года](https://scraimbled.github.io/news/200-chatgpt-pereydet-na-limity-po-tokenam-v-dekabre-2026-goda)
 - 2026-11-30 · [NYT просит фотографов не обновлять Photoshop из-за AI](https://scraimbled.github.io/news/199-nyt-prosit-fotografov-ne-obnovlyat-photoshop-iz-za-ai)
 - 2026-11-30 · [ИИ-агенты требуют слишком много подтверждений от человека](https://scraimbled.github.io/news/198-ii-agenty-trebuyut-slishkom-mnogo-podtverzhdeniy-ot)
 - 2026-11-30 · [Google массово блокирует аккаунты пользователей](https://scraimbled.github.io/news/197-google-massovo-blokiruet-akkaunty-polzovateley)
@@ -27,12 +28,12 @@
 - 2026-11-27 · [Nvidia перекрыла кислород китайским компаниям через Юго-Восточную Азию](https://scraimbled.github.io/news/181-nvidia-perekryla-kislorod-kitayskim-kompaniyam-cherez-yugo)
 - 2026-11-27 · [Krea выпустила редактор моушен-графики Motion](https://scraimbled.github.io/news/180-krea-vypustila-redaktor-moushen-grafiki-motion)
 - 2026-11-26 · [OpenAI сокращает лимиты GPT-6.2 почти вдвое](https://scraimbled.github.io/news/179-openai-sokrashchaet-limity-gpt-6-2-pochti-vdvoe)
-- 2026-11-26 · [На Hugging Face выпустили NSFW-видеомодель Sulfur 3](https://scraimbled.github.io/news/178-na-hugging-face-vypustili-nsfw-videomodel-sulfur-3)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-11-30 · [ChatGPT to switch to token limits in December 2026](https://scraimbled.github.io/en/news/200-chatgpt-to-switch-to-token-limits-in-december-2026)
 - 2026-11-30 · [NYT asks photographers not to update Photoshop due to AI](https://scraimbled.github.io/en/news/199-nyt-asks-photographers-not-to-update-photoshop-due-to-ai)
 - 2026-11-30 · [AI agents require too many human approvals](https://scraimbled.github.io/en/news/198-ai-agents-require-too-many-human-approvals)
 - 2026-11-30 · [Google is mass banning user accounts](https://scraimbled.github.io/en/news/197-google-is-mass-banning-user-accounts)
@@ -42,6 +43,5 @@
 - 2026-11-29 · [GPT-6.2 Astra solved a 200-year-old sketchbook mystery](https://scraimbled.github.io/en/news/193-gpt-6-2-astra-solved-a-200-year-old-sketchbook-mystery)
 - 2026-11-29 · [OpenAI safety monitor on GPT-5.4 misses up to 23% of attacks](https://scraimbled.github.io/en/news/192-openai-safety-monitor-on-gpt-5-4-misses-up-to-23-of-attacks)
 - 2026-11-29 · [UK Parliament demands unredacted METR report from Anthropic](https://scraimbled.github.io/en/news/191-uk-parliament-demands-unredacted-metr-report-from-anthropic)
-- 2026-11-28 · [Google Deepmind launched Humanity's First Exam test](https://scraimbled.github.io/en/news/190-google-deepmind-launched-humanity-s-first-exam-test)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
