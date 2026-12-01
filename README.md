@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-01 · [Cursor теперь Grok Build, это лютый апдейт](https://scraimbled.github.io/news/208-cursor-teper-grok-build-eto-lyutyy-apdeyt)
 - 2026-12-01 · [Claude дает больше всего API-долларов за подписку](https://scraimbled.github.io/news/207-claude-daet-bolshe-vsego-api-dollarov-za-podpisku)
 - 2026-12-01 · [Claude, ChatGPT и Google стали чаще банить пользователей](https://scraimbled.github.io/news/206-claude-chatgpt-i-google-stali-chashche-banit-polzovateley)
 - 2026-12-01 · [Claude Opus 5.5 научился детально анализировать движения](https://scraimbled.github.io/news/205-claude-opus-5-5-nauchilsya-detalno-analizirovat-dvizheniya)
@@ -27,12 +28,12 @@
 - 2026-11-28 · [Google Deepmind запустила тест Humanity's First Exam](https://scraimbled.github.io/news/190-google-deepmind-zapustila-test-humanity-s-first-exam)
 - 2026-11-28 · [В коде ChatGPT для Android нашли доступ к контактам](https://scraimbled.github.io/news/189-v-kode-chatgpt-dlya-android-nashli-dostup-k-kontaktam)
 - 2026-11-28 · [OpenAI подала иск против Apple из-за кражи секретов](https://scraimbled.github.io/news/188-openai-podala-isk-protiv-apple-iz-za-krazhi-sekretov)
-- 2026-11-28 · [Microsoft раздает бесплатные сертификаты по ИБ](https://scraimbled.github.io/news/187-microsoft-razdaet-besplatnye-sertifikaty-po-ib)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-01 · [Cursor is now Grok Build, absolute cinema](https://scraimbled.github.io/en/news/208-cursor-is-now-grok-build-absolute-cinema)
 - 2026-12-01 · [Claude offers the most API dollars per subscription](https://scraimbled.github.io/en/news/207-claude-offers-the-most-api-dollars-per-subscription)
 - 2026-12-01 · [Claude, ChatGPT and Google are banning users more often](https://scraimbled.github.io/en/news/206-claude-chatgpt-and-google-are-banning-users-more-often)
 - 2026-12-01 · [Claude Opus 5.5 can now analyze movements in detail](https://scraimbled.github.io/en/news/205-claude-opus-5-5-can-now-analyze-movements-in-detail)
@@ -42,6 +43,5 @@
 - 2026-11-30 · [ChatGPT to switch to token limits in December 2026](https://scraimbled.github.io/en/news/200-chatgpt-to-switch-to-token-limits-in-december-2026)
 - 2026-11-30 · [NYT asks photographers not to update Photoshop due to AI](https://scraimbled.github.io/en/news/199-nyt-asks-photographers-not-to-update-photoshop-due-to-ai)
 - 2026-11-30 · [AI agents require too many human approvals](https://scraimbled.github.io/en/news/198-ai-agents-require-too-many-human-approvals)
-- 2026-11-30 · [Google is mass banning user accounts](https://scraimbled.github.io/en/news/197-google-is-mass-banning-user-accounts)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
