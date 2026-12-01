@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-01 · [Claude Opus 5.5 научился детально анализировать движения](https://scraimbled.github.io/news/205-claude-opus-5-5-nauchilsya-detalno-analizirovat-dvizheniya)
 - 2026-12-01 · [Доступ к Claude для пользователей из России могут ограничить](https://scraimbled.github.io/news/204-dostup-k-claude-dlya-polzovateley-iz-rossii-mogut-ogranichit)
 - 2026-11-30 · [Amazon запускает AI-инструменты Quick Docs и Sheets](https://scraimbled.github.io/news/202-amazon-zapuskaet-ai-instrumenty-quick-docs-i-sheets)
 - 2026-11-30 · [Alibaba Qwen выпустила модель Qwen-Audio-3.1-Live](https://scraimbled.github.io/news/201-alibaba-qwen-vypustila-model-qwen-audio-3-1-live)
@@ -27,12 +28,12 @@
 - 2026-11-28 · [Microsoft раздает бесплатные сертификаты по ИБ](https://scraimbled.github.io/news/187-microsoft-razdaet-besplatnye-sertifikaty-po-ib)
 - 2026-11-27 · [Claude забанил пользователя за использование в Китае](https://scraimbled.github.io/news/184-claude-zabanil-polzovatelya-za-ispolzovanie-v-kitae)
 - 2026-11-27 · [Китайские ИИ-компании столкнулись с задержками разработок](https://scraimbled.github.io/news/183-kitayskie-ii-kompanii-stolknulis-s-zaderzhkami-razrabotok)
-- 2026-11-27 · [OpenAI может взломать эллиптическую криптографию](https://scraimbled.github.io/news/182-openai-mozhet-vzlomat-ellipticheskuyu-kriptografiyu)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-01 · [Claude Opus 5.5 can now analyze movements in detail](https://scraimbled.github.io/en/news/205-claude-opus-5-5-can-now-analyze-movements-in-detail)
 - 2026-12-01 · [Claude access for users from Russia may be restricted](https://scraimbled.github.io/en/news/204-claude-access-for-users-from-russia-may-be-restricted)
 - 2026-11-30 · [Amazon launches Quick Docs and Sheets AI tools](https://scraimbled.github.io/en/news/202-amazon-launches-quick-docs-and-sheets-ai-tools)
 - 2026-11-30 · [Alibaba Qwen released Qwen-Audio-3.1-Live model](https://scraimbled.github.io/en/news/201-alibaba-qwen-released-qwen-audio-3-1-live-model)
@@ -42,6 +43,5 @@
 - 2026-11-30 · [Google is mass banning user accounts](https://scraimbled.github.io/en/news/197-google-is-mass-banning-user-accounts)
 - 2026-11-29 · [DeepMind explained the fast release pace of Gemini](https://scraimbled.github.io/en/news/196-deepmind-explained-the-fast-release-pace-of-gemini)
 - 2026-11-29 · [Google Antigravity 1.5.17 uses 4x more quota](https://scraimbled.github.io/en/news/195-google-antigravity-1-5-17-uses-4x-more-quota)
-- 2026-11-29 · [ChatGPT received official CapCut connector via MCP](https://scraimbled.github.io/en/news/194-chatgpt-received-official-capcut-connector-via-mcp)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
