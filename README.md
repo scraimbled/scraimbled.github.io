@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-02 · [Использование Claude в Tinder приводит к пожизненному бану](https://scraimbled.github.io/news/215-ispolzovanie-claude-v-tinder-privodit-k-pozhiznennomu-banu)
 - 2026-12-02 · [Amazon представила модель Ergo с контекстом 1 млн токенов](https://scraimbled.github.io/news/214-amazon-predstavila-model-ergo-s-kontekstom-1-mln-tokenov)
 - 2026-12-02 · [ChatGPT Business дает двойные лимиты до конца года](https://scraimbled.github.io/news/213-chatgpt-business-daet-dvoynye-limity-do-kontsa-goda)
 - 2026-12-01 · [OpenAI обнулит лимиты ChatGPT Work и Code 2 декабря](https://scraimbled.github.io/news/211-openai-obnulit-limity-chatgpt-work-i-code-2-dekabrya)
@@ -27,12 +28,12 @@
 - 2026-11-29 · [Google Antigravity 1.5.17 тратит квоту в 4 раза быстрее](https://scraimbled.github.io/news/195-google-antigravity-1-5-17-tratit-kvotu-v-4-raza-bystree)
 - 2026-11-29 · [ChatGPT получил официальный коннектор CapCut через MCP](https://scraimbled.github.io/news/194-chatgpt-poluchil-ofitsialnyy-konnektor-capcut-cherez-mcp)
 - 2026-11-29 · [GPT-6.2 Astra раскрыла тайну анонимного скетчбука 1808 года](https://scraimbled.github.io/news/193-gpt-6-2-astra-raskryla-taynu-anonimnogo-sketchbuka-1808-goda)
-- 2026-11-29 · [Монитор безопасности OpenAI на GPT-5.4 пропускает до 23% атак](https://scraimbled.github.io/news/192-monitor-bezopasnosti-openai-na-gpt-5-4-propuskaet-do-23-atak)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-02 · [Using Claude in Tinder leads to a lifetime ban](https://scraimbled.github.io/en/news/215-using-claude-in-tinder-leads-to-a-lifetime-ban)
 - 2026-12-02 · [Amazon released Ergo model with 1M token context](https://scraimbled.github.io/en/news/214-amazon-released-ergo-model-with-1m-token-context)
 - 2026-12-02 · [ChatGPT Business gives double limits until the end of the year](https://scraimbled.github.io/en/news/213-chatgpt-business-gives-double-limits-until-the-end-of-the)
 - 2026-12-01 · [OpenAI resets ChatGPT Work and Code limits on December 2](https://scraimbled.github.io/en/news/211-openai-resets-chatgpt-work-and-code-limits-on-december-2)
@@ -42,6 +43,5 @@
 - 2026-12-01 · [Claude, ChatGPT and Google are banning users more often](https://scraimbled.github.io/en/news/206-claude-chatgpt-and-google-are-banning-users-more-often)
 - 2026-12-01 · [Claude Opus 5.5 can now analyze movements in detail](https://scraimbled.github.io/en/news/205-claude-opus-5-5-can-now-analyze-movements-in-detail)
 - 2026-12-01 · [Claude access for users from Russia may be restricted](https://scraimbled.github.io/en/news/204-claude-access-for-users-from-russia-may-be-restricted)
-- 2026-11-30 · [Amazon launches Quick Docs and Sheets AI tools](https://scraimbled.github.io/en/news/202-amazon-launches-quick-docs-and-sheets-ai-tools)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
