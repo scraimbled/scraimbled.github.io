@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-03 · [Разработчики на Rust создали драйвер для снятия лимитов NVIDIA](https://scraimbled.github.io/news/218-razrabotchiki-na-rust-sozdali-drayver-dlya-snyatiya-limitov)
 - 2026-12-02 · [Instagram снизит охваты за реалистичные ИИ-фото без меток](https://scraimbled.github.io/news/221-instagram-snizit-okhvaty-za-realistichnye-ii-foto-bez-metok)
 - 2026-12-02 · [Claude ускорил решение задач для постквантовой криптографии](https://scraimbled.github.io/news/217-claude-uskoril-reshenie-zadach-dlya-postkvantovoy)
 - 2026-12-02 · [Использование Claude в Tinder приводит к пожизненному бану](https://scraimbled.github.io/news/215-ispolzovanie-claude-v-tinder-privodit-k-pozhiznennomu-banu)
@@ -27,12 +28,12 @@
 - 2026-11-30 · [ИИ-агенты требуют слишком много подтверждений от человека](https://scraimbled.github.io/news/198-ii-agenty-trebuyut-slishkom-mnogo-podtverzhdeniy-ot)
 - 2026-11-30 · [Google массово блокирует аккаунты пользователей](https://scraimbled.github.io/news/197-google-massovo-blokiruet-akkaunty-polzovateley)
 - 2026-11-29 · [DeepMind объяснил высокую скорость релизов Gemini](https://scraimbled.github.io/news/196-deepmind-obyasnil-vysokuyu-skorost-relizov-gemini)
-- 2026-11-29 · [Google Antigravity 1.5.17 тратит квоту в 4 раза быстрее](https://scraimbled.github.io/news/195-google-antigravity-1-5-17-tratit-kvotu-v-4-raza-bystree)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-03 · [Developers created a Rust driver to remove NVIDIA limits](https://scraimbled.github.io/en/news/218-developers-created-a-rust-driver-to-remove-nvidia-limits)
 - 2026-12-02 · [Instagram will reduce reach for unlabeled realistic AI photos](https://scraimbled.github.io/en/news/221-instagram-will-reduce-reach-for-unlabeled-realistic-ai)
 - 2026-12-02 · [Claude sped up math tasks for post-quantum cryptography](https://scraimbled.github.io/en/news/217-claude-sped-up-math-tasks-for-post-quantum-cryptography)
 - 2026-12-02 · [Using Claude in Tinder leads to a lifetime ban](https://scraimbled.github.io/en/news/215-using-claude-in-tinder-leads-to-a-lifetime-ban)
@@ -42,6 +43,5 @@
 - 2026-12-01 · [Anthropic decided to slow down, that's unexpected](https://scraimbled.github.io/en/news/209-anthropic-decided-to-slow-down-that-s-unexpected)
 - 2026-12-01 · [Cursor is now Grok Build, absolute cinema](https://scraimbled.github.io/en/news/208-cursor-is-now-grok-build-absolute-cinema)
 - 2026-12-01 · [Claude offers the most API dollars per subscription](https://scraimbled.github.io/en/news/207-claude-offers-the-most-api-dollars-per-subscription)
-- 2026-12-01 · [Claude, ChatGPT and Google are banning users more often](https://scraimbled.github.io/en/news/206-claude-chatgpt-and-google-are-banning-users-more-often)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
