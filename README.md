@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-03 · [Google планирует превратить поиск в личного агента к 2027 году](https://scraimbled.github.io/news/216-google-planiruet-prevratit-poisk-v-lichnogo-agenta-k-2027)
 - 2026-12-03 · [Разработчики на Rust создали драйвер для снятия лимитов NVIDIA](https://scraimbled.github.io/news/218-razrabotchiki-na-rust-sozdali-drayver-dlya-snyatiya-limitov)
 - 2026-12-02 · [Instagram снизит охваты за реалистичные ИИ-фото без меток](https://scraimbled.github.io/news/221-instagram-snizit-okhvaty-za-realistichnye-ii-foto-bez-metok)
 - 2026-12-02 · [Claude ускорил решение задач для постквантовой криптографии](https://scraimbled.github.io/news/217-claude-uskoril-reshenie-zadach-dlya-postkvantovoy)
@@ -27,12 +28,12 @@
 - 2026-11-30 · [NYT просит фотографов не обновлять Photoshop из-за AI](https://scraimbled.github.io/news/199-nyt-prosit-fotografov-ne-obnovlyat-photoshop-iz-za-ai)
 - 2026-11-30 · [ИИ-агенты требуют слишком много подтверждений от человека](https://scraimbled.github.io/news/198-ii-agenty-trebuyut-slishkom-mnogo-podtverzhdeniy-ot)
 - 2026-11-30 · [Google массово блокирует аккаунты пользователей](https://scraimbled.github.io/news/197-google-massovo-blokiruet-akkaunty-polzovateley)
-- 2026-11-29 · [DeepMind объяснил высокую скорость релизов Gemini](https://scraimbled.github.io/news/196-deepmind-obyasnil-vysokuyu-skorost-relizov-gemini)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-03 · [Google plans to turn Search into a personal agent by 2027](https://scraimbled.github.io/en/news/216-google-plans-to-turn-search-into-a-personal-agent-by-2027)
 - 2026-12-03 · [Developers created a Rust driver to remove NVIDIA limits](https://scraimbled.github.io/en/news/218-developers-created-a-rust-driver-to-remove-nvidia-limits)
 - 2026-12-02 · [Instagram will reduce reach for unlabeled realistic AI photos](https://scraimbled.github.io/en/news/221-instagram-will-reduce-reach-for-unlabeled-realistic-ai)
 - 2026-12-02 · [Claude sped up math tasks for post-quantum cryptography](https://scraimbled.github.io/en/news/217-claude-sped-up-math-tasks-for-post-quantum-cryptography)
@@ -42,6 +43,5 @@
 - 2026-12-01 · [OpenAI resets ChatGPT Work and Code limits on December 2](https://scraimbled.github.io/en/news/211-openai-resets-chatgpt-work-and-code-limits-on-december-2)
 - 2026-12-01 · [Anthropic decided to slow down, that's unexpected](https://scraimbled.github.io/en/news/209-anthropic-decided-to-slow-down-that-s-unexpected)
 - 2026-12-01 · [Cursor is now Grok Build, absolute cinema](https://scraimbled.github.io/en/news/208-cursor-is-now-grok-build-absolute-cinema)
-- 2026-12-01 · [Claude offers the most API dollars per subscription](https://scraimbled.github.io/en/news/207-claude-offers-the-most-api-dollars-per-subscription)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
