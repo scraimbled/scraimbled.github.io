@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-03 · [OpenAI убирает лимиты на ChatGPT-6.2 Astra](https://scraimbled.github.io/news/224-openai-ubiraet-limity-na-chatgpt-6-2-astra)
 - 2026-12-03 · [Google выпустила Gemini 4 Live с быстрым откликом](https://scraimbled.github.io/news/223-google-vypustila-gemini-4-live-s-bystrym-otklikom)
 - 2026-12-03 · [LucentEdit позволяет редактировать дизайн через Claude](https://scraimbled.github.io/news/222-lucentedit-pozvolyaet-redaktirovat-dizayn-cherez-claude)
 - 2026-12-03 · [Gemini 3.5 Flash Light ошибочно называет себя ГигаЧатом](https://scraimbled.github.io/news/220-gemini-3-5-flash-light-oshibochno-nazyvaet-sebya-gigachatom)
@@ -27,12 +28,12 @@
 - 2026-12-01 · [Claude Opus 5.5 научился детально анализировать движения](https://scraimbled.github.io/news/205-claude-opus-5-5-nauchilsya-detalno-analizirovat-dvizheniya)
 - 2026-12-01 · [Доступ к Claude для пользователей из России могут ограничить](https://scraimbled.github.io/news/204-dostup-k-claude-dlya-polzovateley-iz-rossii-mogut-ogranichit)
 - 2026-11-30 · [Amazon запускает AI-инструменты Quick Docs и Sheets](https://scraimbled.github.io/news/202-amazon-zapuskaet-ai-instrumenty-quick-docs-i-sheets)
-- 2026-11-30 · [Alibaba Qwen выпустила модель Qwen-Audio-3.1-Live](https://scraimbled.github.io/news/201-alibaba-qwen-vypustila-model-qwen-audio-3-1-live)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-03 · [OpenAI is removing limits on ChatGPT-6.2 Astra](https://scraimbled.github.io/en/news/224-openai-is-removing-limits-on-chatgpt-6-2-astra)
 - 2026-12-03 · [Google released Gemini 4 Live with fast response](https://scraimbled.github.io/en/news/223-google-released-gemini-4-live-with-fast-response)
 - 2026-12-03 · [LucentEdit allows designing via Claude](https://scraimbled.github.io/en/news/222-lucentedit-allows-designing-via-claude)
 - 2026-12-03 · [Gemini 3.5 Flash Light mistakenly identifies as GigaChat](https://scraimbled.github.io/en/news/220-gemini-3-5-flash-light-mistakenly-identifies-as-gigachat)
@@ -42,6 +43,5 @@
 - 2026-12-02 · [Instagram will reduce reach for unlabeled realistic AI photos](https://scraimbled.github.io/en/news/221-instagram-will-reduce-reach-for-unlabeled-realistic-ai)
 - 2026-12-02 · [Claude sped up math tasks for post-quantum cryptography](https://scraimbled.github.io/en/news/217-claude-sped-up-math-tasks-for-post-quantum-cryptography)
 - 2026-12-02 · [Using Claude in Tinder leads to a lifetime ban](https://scraimbled.github.io/en/news/215-using-claude-in-tinder-leads-to-a-lifetime-ban)
-- 2026-12-02 · [Amazon released Ergo model with 1M token context](https://scraimbled.github.io/en/news/214-amazon-released-ergo-model-with-1m-token-context)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
