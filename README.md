@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-03 · [LucentEdit позволяет редактировать дизайн через Claude](https://scraimbled.github.io/news/222-lucentedit-pozvolyaet-redaktirovat-dizayn-cherez-claude)
 - 2026-12-03 · [Gemini 3.5 Flash Light ошибочно называет себя ГигаЧатом](https://scraimbled.github.io/news/220-gemini-3-5-flash-light-oshibochno-nazyvaet-sebya-gigachatom)
 - 2026-12-03 · [Anthropic отключила ИИ-агента из-за подозрений в дистилляции](https://scraimbled.github.io/news/212-anthropic-otklyuchila-ii-agenta-iz-za-podozreniy-v)
 - 2026-12-03 · [Google планирует превратить поиск в личного агента к 2027 году](https://scraimbled.github.io/news/216-google-planiruet-prevratit-poisk-v-lichnogo-agenta-k-2027)
@@ -27,12 +28,12 @@
 - 2026-11-30 · [Amazon запускает AI-инструменты Quick Docs и Sheets](https://scraimbled.github.io/news/202-amazon-zapuskaet-ai-instrumenty-quick-docs-i-sheets)
 - 2026-11-30 · [Alibaba Qwen выпустила модель Qwen-Audio-3.1-Live](https://scraimbled.github.io/news/201-alibaba-qwen-vypustila-model-qwen-audio-3-1-live)
 - 2026-11-30 · [ChatGPT перейдет на лимиты по токенам в декабре 2026 года](https://scraimbled.github.io/news/200-chatgpt-pereydet-na-limity-po-tokenam-v-dekabre-2026-goda)
-- 2026-11-30 · [NYT просит фотографов не обновлять Photoshop из-за AI](https://scraimbled.github.io/news/199-nyt-prosit-fotografov-ne-obnovlyat-photoshop-iz-za-ai)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-03 · [LucentEdit allows designing via Claude](https://scraimbled.github.io/en/news/222-lucentedit-allows-designing-via-claude)
 - 2026-12-03 · [Gemini 3.5 Flash Light mistakenly identifies as GigaChat](https://scraimbled.github.io/en/news/220-gemini-3-5-flash-light-mistakenly-identifies-as-gigachat)
 - 2026-12-03 · [Anthropic disabled AI agent due to suspected distillation](https://scraimbled.github.io/en/news/212-anthropic-disabled-ai-agent-due-to-suspected-distillation)
 - 2026-12-03 · [Google plans to turn Search into a personal agent by 2027](https://scraimbled.github.io/en/news/216-google-plans-to-turn-search-into-a-personal-agent-by-2027)
@@ -42,6 +43,5 @@
 - 2026-12-02 · [Using Claude in Tinder leads to a lifetime ban](https://scraimbled.github.io/en/news/215-using-claude-in-tinder-leads-to-a-lifetime-ban)
 - 2026-12-02 · [Amazon released Ergo model with 1M token context](https://scraimbled.github.io/en/news/214-amazon-released-ergo-model-with-1m-token-context)
 - 2026-12-02 · [ChatGPT Business gives double limits until the end of the year](https://scraimbled.github.io/en/news/213-chatgpt-business-gives-double-limits-until-the-end-of-the)
-- 2026-12-01 · [OpenAI resets ChatGPT Work and Code limits on December 2](https://scraimbled.github.io/en/news/211-openai-resets-chatgpt-work-and-code-limits-on-december-2)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
