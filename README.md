@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-03 · [Сервис Lachuga помогает с верификацией и оплатой Claude](https://scraimbled.github.io/news/227-servis-lachuga-pomogaet-s-verifikatsiey-i-oplatoy-claude)
 - 2026-12-03 · [Amazon и Anthropic разрешили запуск Claude на своем железе](https://scraimbled.github.io/news/226-amazon-i-anthropic-razreshili-zapusk-claude-na-svoem-zheleze)
 - 2026-12-03 · [В Claude Code добавили 2М контекста и медленный режим](https://scraimbled.github.io/news/225-v-claude-code-dobavili-2m-konteksta-i-medlennyy-rezhim)
 - 2026-12-03 · [OpenAI убирает лимиты на ChatGPT-6.2 Astra](https://scraimbled.github.io/news/224-openai-ubiraet-limity-na-chatgpt-6-2-astra)
@@ -27,12 +28,12 @@
 - 2026-12-01 · [Cursor теперь Grok Build, это лютый апдейт](https://scraimbled.github.io/news/208-cursor-teper-grok-build-eto-lyutyy-apdeyt)
 - 2026-12-01 · [Claude дает больше всего API-долларов за подписку](https://scraimbled.github.io/news/207-claude-daet-bolshe-vsego-api-dollarov-za-podpisku)
 - 2026-12-01 · [Claude, ChatGPT и Google стали чаще банить пользователей](https://scraimbled.github.io/news/206-claude-chatgpt-i-google-stali-chashche-banit-polzovateley)
-- 2026-12-01 · [Claude Opus 5.5 научился детально анализировать движения](https://scraimbled.github.io/news/205-claude-opus-5-5-nauchilsya-detalno-analizirovat-dvizheniya)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-03 · [Lachuga service helps with Claude verification and payment](https://scraimbled.github.io/en/news/227-lachuga-service-helps-with-claude-verification-and-payment)
 - 2026-12-03 · [Amazon and Anthropic allow running Claude on local hardware](https://scraimbled.github.io/en/news/226-amazon-and-anthropic-allow-running-claude-on-local-hardware)
 - 2026-12-03 · [Claude Code adds 2M context and slow mode](https://scraimbled.github.io/en/news/225-claude-code-adds-2m-context-and-slow-mode)
 - 2026-12-03 · [OpenAI is removing limits on ChatGPT-6.2 Astra](https://scraimbled.github.io/en/news/224-openai-is-removing-limits-on-chatgpt-6-2-astra)
@@ -42,6 +43,5 @@
 - 2026-12-03 · [Anthropic disabled AI agent due to suspected distillation](https://scraimbled.github.io/en/news/212-anthropic-disabled-ai-agent-due-to-suspected-distillation)
 - 2026-12-03 · [Google plans to turn Search into a personal agent by 2027](https://scraimbled.github.io/en/news/216-google-plans-to-turn-search-into-a-personal-agent-by-2027)
 - 2026-12-03 · [Developers created a Rust driver to remove NVIDIA limits](https://scraimbled.github.io/en/news/218-developers-created-a-rust-driver-to-remove-nvidia-limits)
-- 2026-12-02 · [Instagram will reduce reach for unlabeled realistic AI photos](https://scraimbled.github.io/en/news/221-instagram-will-reduce-reach-for-unlabeled-realistic-ai)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
