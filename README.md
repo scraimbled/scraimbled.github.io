@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-04 · [Nvidia прекратила поставки чипов оператору Megaspeed](https://scraimbled.github.io/news/228-nvidia-prekratila-postavki-chipov-operatoru-megaspeed)
 - 2026-12-03 · [Сервис Lachuga помогает с верификацией и оплатой Claude](https://scraimbled.github.io/news/227-servis-lachuga-pomogaet-s-verifikatsiey-i-oplatoy-claude)
 - 2026-12-03 · [Amazon и Anthropic разрешили запуск Claude на своем железе](https://scraimbled.github.io/news/226-amazon-i-anthropic-razreshili-zapusk-claude-na-svoem-zheleze)
 - 2026-12-03 · [В Claude Code добавили 2М контекста и медленный режим](https://scraimbled.github.io/news/225-v-claude-code-dobavili-2m-konteksta-i-medlennyy-rezhim)
@@ -27,12 +28,12 @@
 - 2026-12-01 · [Anthropic решили притормозить, это неожиданно](https://scraimbled.github.io/news/209-anthropic-reshili-pritormozit-eto-neozhidanno)
 - 2026-12-01 · [Cursor теперь Grok Build, это лютый апдейт](https://scraimbled.github.io/news/208-cursor-teper-grok-build-eto-lyutyy-apdeyt)
 - 2026-12-01 · [Claude дает больше всего API-долларов за подписку](https://scraimbled.github.io/news/207-claude-daet-bolshe-vsego-api-dollarov-za-podpisku)
-- 2026-12-01 · [Claude, ChatGPT и Google стали чаще банить пользователей](https://scraimbled.github.io/news/206-claude-chatgpt-i-google-stali-chashche-banit-polzovateley)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-04 · [Nvidia stopped supplying chips to Megaspeed](https://scraimbled.github.io/en/news/228-nvidia-stopped-supplying-chips-to-megaspeed)
 - 2026-12-03 · [Lachuga service helps with Claude verification and payment](https://scraimbled.github.io/en/news/227-lachuga-service-helps-with-claude-verification-and-payment)
 - 2026-12-03 · [Amazon and Anthropic allow running Claude on local hardware](https://scraimbled.github.io/en/news/226-amazon-and-anthropic-allow-running-claude-on-local-hardware)
 - 2026-12-03 · [Claude Code adds 2M context and slow mode](https://scraimbled.github.io/en/news/225-claude-code-adds-2m-context-and-slow-mode)
@@ -42,6 +43,5 @@
 - 2026-12-03 · [Gemini 3.5 Flash Light mistakenly identifies as GigaChat](https://scraimbled.github.io/en/news/220-gemini-3-5-flash-light-mistakenly-identifies-as-gigachat)
 - 2026-12-03 · [Anthropic disabled AI agent due to suspected distillation](https://scraimbled.github.io/en/news/212-anthropic-disabled-ai-agent-due-to-suspected-distillation)
 - 2026-12-03 · [Google plans to turn Search into a personal agent by 2027](https://scraimbled.github.io/en/news/216-google-plans-to-turn-search-into-a-personal-agent-by-2027)
-- 2026-12-03 · [Developers created a Rust driver to remove NVIDIA limits](https://scraimbled.github.io/en/news/218-developers-created-a-rust-driver-to-remove-nvidia-limits)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
