@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-04 · [Qwen 4 вышла с открытыми весами и летает на 8 ГБ видеопамяти](https://scraimbled.github.io/news/235-qwen-4-vyshla-s-otkrytymi-vesami-i-letaet-na-8-gb)
 - 2026-12-04 · [BFL обновила FLUX 3.1 с функциями inpaint и текстом](https://scraimbled.github.io/news/234-bfl-obnovila-flux-3-1-s-funktsiyami-inpaint-i-tekstom)
 - 2026-12-04 · [Anthropic собирает цифровые профили пользователей](https://scraimbled.github.io/news/233-anthropic-sobiraet-tsifrovye-profili-polzovateley)
 - 2026-12-04 · [Вышла модель Qwen4-35B-A3B с открытыми весами](https://scraimbled.github.io/news/232-vyshla-model-qwen4-35b-a3b-s-otkrytymi-vesami)
@@ -27,12 +28,12 @@
 - 2026-12-03 · [Разработчики на Rust создали драйвер для снятия лимитов NVIDIA](https://scraimbled.github.io/news/218-razrabotchiki-na-rust-sozdali-drayver-dlya-snyatiya-limitov)
 - 2026-12-02 · [Instagram снизит охваты за реалистичные ИИ-фото без меток](https://scraimbled.github.io/news/221-instagram-snizit-okhvaty-za-realistichnye-ii-foto-bez-metok)
 - 2026-12-02 · [Claude ускорил решение задач для постквантовой криптографии](https://scraimbled.github.io/news/217-claude-uskoril-reshenie-zadach-dlya-postkvantovoy)
-- 2026-12-02 · [Использование Claude в Tinder приводит к пожизненному бану](https://scraimbled.github.io/news/215-ispolzovanie-claude-v-tinder-privodit-k-pozhiznennomu-banu)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-04 · [Qwen 4 dropped with open weights and runs on 8 GB VRAM](https://scraimbled.github.io/en/news/235-qwen-4-dropped-with-open-weights-and-runs-on-8-gb-vram)
 - 2026-12-04 · [BFL updated FLUX 3.1 with inpaint and text features](https://scraimbled.github.io/en/news/234-bfl-updated-flux-3-1-with-inpaint-and-text-features)
 - 2026-12-04 · [Anthropic builds digital profiles of its users](https://scraimbled.github.io/en/news/233-anthropic-builds-digital-profiles-of-its-users)
 - 2026-12-04 · [Qwen4-35B-A3B open weights model released](https://scraimbled.github.io/en/news/232-qwen4-35b-a3b-open-weights-model-released)
@@ -42,6 +43,5 @@
 - 2026-12-04 · [Nvidia stopped supplying chips to Megaspeed](https://scraimbled.github.io/en/news/228-nvidia-stopped-supplying-chips-to-megaspeed)
 - 2026-12-03 · [Lachuga service helps with Claude verification and payment](https://scraimbled.github.io/en/news/227-lachuga-service-helps-with-claude-verification-and-payment)
 - 2026-12-03 · [Amazon and Anthropic allow running Claude on local hardware](https://scraimbled.github.io/en/news/226-amazon-and-anthropic-allow-running-claude-on-local-hardware)
-- 2026-12-03 · [Claude Code adds 2M context and slow mode](https://scraimbled.github.io/en/news/225-claude-code-adds-2m-context-and-slow-mode)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
