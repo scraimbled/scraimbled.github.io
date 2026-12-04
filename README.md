@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-04 · [Anthropic собирает цифровые профили пользователей](https://scraimbled.github.io/news/233-anthropic-sobiraet-tsifrovye-profili-polzovateley)
 - 2026-12-04 · [Вышла модель Qwen4-35B-A3B с открытыми весами](https://scraimbled.github.io/news/232-vyshla-model-qwen4-35b-a3b-s-otkrytymi-vesami)
 - 2026-12-04 · [Власти США просят IT-компании быстрее переходить на постквантовую криптографию](https://scraimbled.github.io/news/231-vlasti-ssha-prosyat-it-kompanii-bystree-perekhodit-na)
 - 2026-12-04 · [DeepSeek не выпустит новые модели в open source](https://scraimbled.github.io/news/230-deepseek-ne-vypustit-novye-modeli-v-open-source)
@@ -27,12 +28,12 @@
 - 2026-12-02 · [Claude ускорил решение задач для постквантовой криптографии](https://scraimbled.github.io/news/217-claude-uskoril-reshenie-zadach-dlya-postkvantovoy)
 - 2026-12-02 · [Использование Claude в Tinder приводит к пожизненному бану](https://scraimbled.github.io/news/215-ispolzovanie-claude-v-tinder-privodit-k-pozhiznennomu-banu)
 - 2026-12-02 · [Amazon представила модель Ergo с контекстом 1 млн токенов](https://scraimbled.github.io/news/214-amazon-predstavila-model-ergo-s-kontekstom-1-mln-tokenov)
-- 2026-12-02 · [ChatGPT Business дает двойные лимиты до конца года](https://scraimbled.github.io/news/213-chatgpt-business-daet-dvoynye-limity-do-kontsa-goda)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-04 · [Anthropic builds digital profiles of its users](https://scraimbled.github.io/en/news/233-anthropic-builds-digital-profiles-of-its-users)
 - 2026-12-04 · [Qwen4-35B-A3B open weights model released](https://scraimbled.github.io/en/news/232-qwen4-35b-a3b-open-weights-model-released)
 - 2026-12-04 · [US officials want IT companies to rush the shift to post-quantum crypto](https://scraimbled.github.io/en/news/231-us-officials-want-it-companies-to-rush-the-shift-to-post)
 - 2026-12-04 · [DeepSeek will not release new models in open source](https://scraimbled.github.io/en/news/230-deepseek-will-not-release-new-models-in-open-source)
@@ -42,6 +43,5 @@
 - 2026-12-03 · [Amazon and Anthropic allow running Claude on local hardware](https://scraimbled.github.io/en/news/226-amazon-and-anthropic-allow-running-claude-on-local-hardware)
 - 2026-12-03 · [Claude Code adds 2M context and slow mode](https://scraimbled.github.io/en/news/225-claude-code-adds-2m-context-and-slow-mode)
 - 2026-12-03 · [OpenAI is removing limits on ChatGPT-6.2 Astra](https://scraimbled.github.io/en/news/224-openai-is-removing-limits-on-chatgpt-6-2-astra)
-- 2026-12-03 · [Google released Gemini 4 Live with fast response](https://scraimbled.github.io/en/news/223-google-released-gemini-4-live-with-fast-response)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
