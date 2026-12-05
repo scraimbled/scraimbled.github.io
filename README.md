@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-05 · [Qwen-4-35b-a3b работает на разном железе с контекстом 256k](https://scraimbled.github.io/news/242-qwen-4-35b-a3b-rabotaet-na-raznom-zheleze-s-kontekstom-256k)
 - 2026-12-05 · [ИИ от OpenAI опроверг гипотезу Пуанкаре в 4 измерениях](https://scraimbled.github.io/news/241-ii-ot-openai-oproverg-gipotezu-puankare-v-4-izmereniyakh)
 - 2026-12-05 · [MiniMax M4 написала браузер на 120 000 строк кода за сутки](https://scraimbled.github.io/news/240-minimax-m4-napisala-brauzer-na-120-000-strok-koda-za-sutki)
 - 2026-12-05 · [Разработчик GTA 6 под арестом за использование уязвимости Opus 5.5](https://scraimbled.github.io/news/239-razrabotchik-gta-6-pod-arestom-za-ispolzovanie-uyazvimosti)
@@ -27,12 +28,12 @@
 - 2026-12-03 · [OpenAI убирает лимиты на ChatGPT-6.2 Astra](https://scraimbled.github.io/news/224-openai-ubiraet-limity-na-chatgpt-6-2-astra)
 - 2026-12-03 · [Google выпустила Gemini 4 Live с быстрым откликом](https://scraimbled.github.io/news/223-google-vypustila-gemini-4-live-s-bystrym-otklikom)
 - 2026-12-03 · [LucentEdit позволяет редактировать дизайн через Claude](https://scraimbled.github.io/news/222-lucentedit-pozvolyaet-redaktirovat-dizayn-cherez-claude)
-- 2026-12-03 · [Gemini 3.5 Flash Light ошибочно называет себя ГигаЧатом](https://scraimbled.github.io/news/220-gemini-3-5-flash-light-oshibochno-nazyvaet-sebya-gigachatom)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-05 · [Qwen-4-35b-a3b runs on various hardware with 256k context](https://scraimbled.github.io/en/news/242-qwen-4-35b-a3b-runs-on-various-hardware-with-256k-context)
 - 2026-12-05 · [OpenAI AI disproved the 4D Poincaré conjecture](https://scraimbled.github.io/en/news/241-openai-ai-disproved-the-4d-poincar-conjecture)
 - 2026-12-05 · [MiniMax M4 wrote a 120,000 line browser in 24 hours](https://scraimbled.github.io/en/news/240-minimax-m4-wrote-a-120-000-line-browser-in-24-hours)
 - 2026-12-05 · [GTA 6 developer arrested for exploiting Opus 5.5 vulnerability](https://scraimbled.github.io/en/news/239-gta-6-developer-arrested-for-exploiting-opus-5-5)
@@ -42,6 +43,5 @@
 - 2026-12-04 · [BFL updated FLUX 3.1 with inpaint and text features](https://scraimbled.github.io/en/news/234-bfl-updated-flux-3-1-with-inpaint-and-text-features)
 - 2026-12-04 · [Anthropic builds digital profiles of its users](https://scraimbled.github.io/en/news/233-anthropic-builds-digital-profiles-of-its-users)
 - 2026-12-04 · [Qwen4-35B-A3B open weights model released](https://scraimbled.github.io/en/news/232-qwen4-35b-a3b-open-weights-model-released)
-- 2026-12-04 · [US officials want IT companies to rush the shift to post-quantum crypto](https://scraimbled.github.io/en/news/231-us-officials-want-it-companies-to-rush-the-shift-to-post)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
