@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-05 · [MiniMax M4 написала браузер на 120 000 строк кода за сутки](https://scraimbled.github.io/news/240-minimax-m4-napisala-brauzer-na-120-000-strok-koda-za-sutki)
 - 2026-12-05 · [Разработчик GTA 6 под арестом за использование уязвимости Opus 5.5](https://scraimbled.github.io/news/239-razrabotchik-gta-6-pod-arestom-za-ispolzovanie-uyazvimosti)
 - 2026-12-05 · [DeepSeek V4.1 Flash доступен бесплатно через FreePi](https://scraimbled.github.io/news/238-deepseek-v4-1-flash-dostupen-besplatno-cherez-freepi)
 - 2026-12-05 · [Подписки Claude и Gemini выгоднее API в 58 раз](https://scraimbled.github.io/news/237-podpiski-claude-i-gemini-vygodnee-api-v-58-raz)
@@ -27,12 +28,12 @@
 - 2026-12-03 · [LucentEdit позволяет редактировать дизайн через Claude](https://scraimbled.github.io/news/222-lucentedit-pozvolyaet-redaktirovat-dizayn-cherez-claude)
 - 2026-12-03 · [Gemini 3.5 Flash Light ошибочно называет себя ГигаЧатом](https://scraimbled.github.io/news/220-gemini-3-5-flash-light-oshibochno-nazyvaet-sebya-gigachatom)
 - 2026-12-03 · [Anthropic отключила ИИ-агента из-за подозрений в дистилляции](https://scraimbled.github.io/news/212-anthropic-otklyuchila-ii-agenta-iz-za-podozreniy-v)
-- 2026-12-03 · [Google планирует превратить поиск в личного агента к 2027 году](https://scraimbled.github.io/news/216-google-planiruet-prevratit-poisk-v-lichnogo-agenta-k-2027)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-05 · [MiniMax M4 wrote a 120,000 line browser in 24 hours](https://scraimbled.github.io/en/news/240-minimax-m4-wrote-a-120-000-line-browser-in-24-hours)
 - 2026-12-05 · [GTA 6 developer arrested for exploiting Opus 5.5 vulnerability](https://scraimbled.github.io/en/news/239-gta-6-developer-arrested-for-exploiting-opus-5-5)
 - 2026-12-05 · [DeepSeek V4.1 Flash is available for free via FreePi](https://scraimbled.github.io/en/news/238-deepseek-v4-1-flash-is-available-for-free-via-freepi)
 - 2026-12-05 · [Claude and Gemini subscriptions are 58x cheaper than API](https://scraimbled.github.io/en/news/237-claude-and-gemini-subscriptions-are-58x-cheaper-than-api)
@@ -42,6 +43,5 @@
 - 2026-12-04 · [Qwen4-35B-A3B open weights model released](https://scraimbled.github.io/en/news/232-qwen4-35b-a3b-open-weights-model-released)
 - 2026-12-04 · [US officials want IT companies to rush the shift to post-quantum crypto](https://scraimbled.github.io/en/news/231-us-officials-want-it-companies-to-rush-the-shift-to-post)
 - 2026-12-04 · [DeepSeek will not release new models in open source](https://scraimbled.github.io/en/news/230-deepseek-will-not-release-new-models-in-open-source)
-- 2026-12-04 · [Amazon removes AI toys due to unsafe content](https://scraimbled.github.io/en/news/229-amazon-removes-ai-toys-due-to-unsafe-content)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
