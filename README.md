@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-06 · [Anthropic и OpenAI нашли уязвимости в интернет-криптографии](https://scraimbled.github.io/news/244-anthropic-i-openai-nashli-uyazvimosti-v-internet)
 - 2026-12-05 · [Black Forest Labs выпустила текстовую модель FLUNG 8B](https://scraimbled.github.io/news/243-black-forest-labs-vypustila-tekstovuyu-model-flung-8b)
 - 2026-12-05 · [Qwen-4-35b-a3b работает на разном железе с контекстом 256k](https://scraimbled.github.io/news/242-qwen-4-35b-a3b-rabotaet-na-raznom-zheleze-s-kontekstom-256k)
 - 2026-12-05 · [ИИ от OpenAI опроверг гипотезу Пуанкаре в 4 измерениях](https://scraimbled.github.io/news/241-ii-ot-openai-oproverg-gipotezu-puankare-v-4-izmereniyakh)
@@ -27,12 +28,12 @@
 - 2026-12-03 · [Amazon и Anthropic разрешили запуск Claude на своем железе](https://scraimbled.github.io/news/226-amazon-i-anthropic-razreshili-zapusk-claude-na-svoem-zheleze)
 - 2026-12-03 · [В Claude Code добавили 2М контекста и медленный режим](https://scraimbled.github.io/news/225-v-claude-code-dobavili-2m-konteksta-i-medlennyy-rezhim)
 - 2026-12-03 · [OpenAI убирает лимиты на ChatGPT-6.2 Astra](https://scraimbled.github.io/news/224-openai-ubiraet-limity-na-chatgpt-6-2-astra)
-- 2026-12-03 · [Google выпустила Gemini 4 Live с быстрым откликом](https://scraimbled.github.io/news/223-google-vypustila-gemini-4-live-s-bystrym-otklikom)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-06 · [Anthropic and OpenAI found internet cryptography weaknesses](https://scraimbled.github.io/en/news/244-anthropic-and-openai-found-internet-cryptography-weaknesses)
 - 2026-12-05 · [Black Forest Labs released FLUNG 8B text model](https://scraimbled.github.io/en/news/243-black-forest-labs-released-flung-8b-text-model)
 - 2026-12-05 · [Qwen-4-35b-a3b runs on various hardware with 256k context](https://scraimbled.github.io/en/news/242-qwen-4-35b-a3b-runs-on-various-hardware-with-256k-context)
 - 2026-12-05 · [OpenAI AI disproved the 4D Poincaré conjecture](https://scraimbled.github.io/en/news/241-openai-ai-disproved-the-4d-poincar-conjecture)
@@ -42,6 +43,5 @@
 - 2026-12-05 · [Claude and Gemini subscriptions are 58x cheaper than API](https://scraimbled.github.io/en/news/237-claude-and-gemini-subscriptions-are-58x-cheaper-than-api)
 - 2026-12-04 · [Qwen 4 dropped with open weights and runs on 8 GB VRAM](https://scraimbled.github.io/en/news/235-qwen-4-dropped-with-open-weights-and-runs-on-8-gb-vram)
 - 2026-12-04 · [BFL updated FLUX 3.1 with inpaint and text features](https://scraimbled.github.io/en/news/234-bfl-updated-flux-3-1-with-inpaint-and-text-features)
-- 2026-12-04 · [Anthropic builds digital profiles of its users](https://scraimbled.github.io/en/news/233-anthropic-builds-digital-profiles-of-its-users)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
