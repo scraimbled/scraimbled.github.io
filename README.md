@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-06 · [Mimvox переписали на Rust и теперь это локальная альтернатива ElevenLabs](https://scraimbled.github.io/news/248-mimvox-perepisali-na-rust-i-teper-eto-lokalnaya-alternativa)
 - 2026-12-06 · [О, теперь с AntiGravity в T3 Code можно не бояться](https://scraimbled.github.io/news/247-o-teper-s-antigravity-v-t3-code-mozhno-ne-boyatsya)
 - 2026-12-06 · [Google сбросил квоты на бесплатный доступ в Gemini](https://scraimbled.github.io/news/246-google-sbrosil-kvoty-na-besplatnyy-dostup-v-gemini)
 - 2026-12-06 · [OpenAI и Anthropic нашли уязвимость в шифровании P-256](https://scraimbled.github.io/news/245-openai-i-anthropic-nashli-uyazvimost-v-shifrovanii-p-256)
@@ -27,12 +28,12 @@
 - 2026-12-04 · [DeepSeek не выпустит новые модели в open source](https://scraimbled.github.io/news/230-deepseek-ne-vypustit-novye-modeli-v-open-source)
 - 2026-12-04 · [Amazon удаляет ИИ-игрушки из-за небезопасного контента](https://scraimbled.github.io/news/229-amazon-udalyaet-ii-igrushki-iz-za-nebezopasnogo-kontenta)
 - 2026-12-04 · [Nvidia прекратила поставки чипов оператору Megaspeed](https://scraimbled.github.io/news/228-nvidia-prekratila-postavki-chipov-operatoru-megaspeed)
-- 2026-12-03 · [Сервис Lachuga помогает с верификацией и оплатой Claude](https://scraimbled.github.io/news/227-servis-lachuga-pomogaet-s-verifikatsiey-i-oplatoy-claude)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-06 · [Mimvox was rewritten in Rust and is now a local ElevenLabs alternative](https://scraimbled.github.io/en/news/248-mimvox-was-rewritten-in-rust-and-is-now-a-local-elevenlabs)
 - 2026-12-06 · [Turns out it's safe to use AntiGravity in T3 Code now](https://scraimbled.github.io/en/news/247-turns-out-it-s-safe-to-use-antigravity-in-t3-code-now)
 - 2026-12-06 · [Google reset free access quotas for Gemini](https://scraimbled.github.io/en/news/246-google-reset-free-access-quotas-for-gemini)
 - 2026-12-06 · [OpenAI and Anthropic found P-256 encryption vulnerability](https://scraimbled.github.io/en/news/245-openai-and-anthropic-found-p-256-encryption-vulnerability)
@@ -42,6 +43,5 @@
 - 2026-12-05 · [OpenAI AI disproved the 4D Poincaré conjecture](https://scraimbled.github.io/en/news/241-openai-ai-disproved-the-4d-poincar-conjecture)
 - 2026-12-05 · [MiniMax M4 wrote a 120,000 line browser in 24 hours](https://scraimbled.github.io/en/news/240-minimax-m4-wrote-a-120-000-line-browser-in-24-hours)
 - 2026-12-05 · [GTA 6 developer arrested for exploiting Opus 5.5 vulnerability](https://scraimbled.github.io/en/news/239-gta-6-developer-arrested-for-exploiting-opus-5-5)
-- 2026-12-05 · [DeepSeek V4.1 Flash is available for free via FreePi](https://scraimbled.github.io/en/news/238-deepseek-v4-1-flash-is-available-for-free-via-freepi)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
