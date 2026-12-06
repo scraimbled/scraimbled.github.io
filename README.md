@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-06 · [Google сбросил квоты на бесплатный доступ в Gemini](https://scraimbled.github.io/news/246-google-sbrosil-kvoty-na-besplatnyy-dostup-v-gemini)
 - 2026-12-06 · [OpenAI и Anthropic нашли уязвимость в шифровании P-256](https://scraimbled.github.io/news/245-openai-i-anthropic-nashli-uyazvimost-v-shifrovanii-p-256)
 - 2026-12-06 · [Anthropic и OpenAI нашли уязвимости в интернет-криптографии](https://scraimbled.github.io/news/244-anthropic-i-openai-nashli-uyazvimosti-v-internet)
 - 2026-12-05 · [Black Forest Labs выпустила текстовую модель FLUNG 8B](https://scraimbled.github.io/news/243-black-forest-labs-vypustila-tekstovuyu-model-flung-8b)
@@ -27,12 +28,12 @@
 - 2026-12-04 · [Nvidia прекратила поставки чипов оператору Megaspeed](https://scraimbled.github.io/news/228-nvidia-prekratila-postavki-chipov-operatoru-megaspeed)
 - 2026-12-03 · [Сервис Lachuga помогает с верификацией и оплатой Claude](https://scraimbled.github.io/news/227-servis-lachuga-pomogaet-s-verifikatsiey-i-oplatoy-claude)
 - 2026-12-03 · [Amazon и Anthropic разрешили запуск Claude на своем железе](https://scraimbled.github.io/news/226-amazon-i-anthropic-razreshili-zapusk-claude-na-svoem-zheleze)
-- 2026-12-03 · [В Claude Code добавили 2М контекста и медленный режим](https://scraimbled.github.io/news/225-v-claude-code-dobavili-2m-konteksta-i-medlennyy-rezhim)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-06 · [Google reset free access quotas for Gemini](https://scraimbled.github.io/en/news/246-google-reset-free-access-quotas-for-gemini)
 - 2026-12-06 · [OpenAI and Anthropic found P-256 encryption vulnerability](https://scraimbled.github.io/en/news/245-openai-and-anthropic-found-p-256-encryption-vulnerability)
 - 2026-12-06 · [Anthropic and OpenAI found internet cryptography weaknesses](https://scraimbled.github.io/en/news/244-anthropic-and-openai-found-internet-cryptography-weaknesses)
 - 2026-12-05 · [Black Forest Labs released FLUNG 8B text model](https://scraimbled.github.io/en/news/243-black-forest-labs-released-flung-8b-text-model)
@@ -42,6 +43,5 @@
 - 2026-12-05 · [GTA 6 developer arrested for exploiting Opus 5.5 vulnerability](https://scraimbled.github.io/en/news/239-gta-6-developer-arrested-for-exploiting-opus-5-5)
 - 2026-12-05 · [DeepSeek V4.1 Flash is available for free via FreePi](https://scraimbled.github.io/en/news/238-deepseek-v4-1-flash-is-available-for-free-via-freepi)
 - 2026-12-05 · [Claude and Gemini subscriptions are 58x cheaper than API](https://scraimbled.github.io/en/news/237-claude-and-gemini-subscriptions-are-58x-cheaper-than-api)
-- 2026-12-04 · [Qwen 4 dropped with open weights and runs on 8 GB VRAM](https://scraimbled.github.io/en/news/235-qwen-4-dropped-with-open-weights-and-runs-on-8-gb-vram)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
