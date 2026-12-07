@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-07 · [Alibaba раздаёт бесплатные мощности навсегда](https://scraimbled.github.io/news/251-alibaba-razdaet-besplatnye-moshchnosti-navsegda)
 - 2026-12-07 · [Anthropic показала модель Opus Next сильнее Fable 5.2](https://scraimbled.github.io/news/249-anthropic-pokazala-model-opus-next-silnee-fable-5-2)
 - 2026-12-06 · [Mimvox переписали на Rust и теперь это локальная альтернатива ElevenLabs](https://scraimbled.github.io/news/248-mimvox-perepisali-na-rust-i-teper-eto-lokalnaya-alternativa)
 - 2026-12-06 · [О, теперь с AntiGravity в T3 Code можно не бояться](https://scraimbled.github.io/news/247-o-teper-s-antigravity-v-t3-code-mozhno-ne-boyatsya)
@@ -27,12 +28,12 @@
 - 2026-12-04 · [Вышла модель Qwen4-35B-A3B с открытыми весами](https://scraimbled.github.io/news/232-vyshla-model-qwen4-35b-a3b-s-otkrytymi-vesami)
 - 2026-12-04 · [Власти США просят IT-компании быстрее переходить на постквантовую криптографию](https://scraimbled.github.io/news/231-vlasti-ssha-prosyat-it-kompanii-bystree-perekhodit-na)
 - 2026-12-04 · [DeepSeek не выпустит новые модели в open source](https://scraimbled.github.io/news/230-deepseek-ne-vypustit-novye-modeli-v-open-source)
-- 2026-12-04 · [Amazon удаляет ИИ-игрушки из-за небезопасного контента](https://scraimbled.github.io/news/229-amazon-udalyaet-ii-igrushki-iz-za-nebezopasnogo-kontenta)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-07 · [Alibaba is giving away free compute for life](https://scraimbled.github.io/en/news/251-alibaba-is-giving-away-free-compute-for-life)
 - 2026-12-07 · [Anthropic revealed Opus Next model stronger than Fable 5.2](https://scraimbled.github.io/en/news/249-anthropic-revealed-opus-next-model-stronger-than-fable-5-2)
 - 2026-12-06 · [Mimvox was rewritten in Rust and is now a local ElevenLabs alternative](https://scraimbled.github.io/en/news/248-mimvox-was-rewritten-in-rust-and-is-now-a-local-elevenlabs)
 - 2026-12-06 · [Turns out it's safe to use AntiGravity in T3 Code now](https://scraimbled.github.io/en/news/247-turns-out-it-s-safe-to-use-antigravity-in-t3-code-now)
@@ -42,6 +43,5 @@
 - 2026-12-05 · [Black Forest Labs released FLUNG 8B text model](https://scraimbled.github.io/en/news/243-black-forest-labs-released-flung-8b-text-model)
 - 2026-12-05 · [Qwen-4-35b-a3b runs on various hardware with 256k context](https://scraimbled.github.io/en/news/242-qwen-4-35b-a3b-runs-on-various-hardware-with-256k-context)
 - 2026-12-05 · [OpenAI AI disproved the 4D Poincaré conjecture](https://scraimbled.github.io/en/news/241-openai-ai-disproved-the-4d-poincar-conjecture)
-- 2026-12-05 · [MiniMax M4 wrote a 120,000 line browser in 24 hours](https://scraimbled.github.io/en/news/240-minimax-m4-wrote-a-120-000-line-browser-in-24-hours)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
