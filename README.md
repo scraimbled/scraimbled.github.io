@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-08 · [Gemini 4 Neon получила новые функции генерации изображений](https://scraimbled.github.io/news/259-gemini-4-neon-poluchila-novye-funktsii-generatsii)
 - 2026-12-08 · [Shengshu выпустила Vidu S3 для генерации аватаров в 1080p](https://scraimbled.github.io/news/258-shengshu-vypustila-vidu-s3-dlya-generatsii-avatarov-v-1080p)
 - 2026-12-08 · [У Gemini раздельные лимиты в веб-версии и Antigravity](https://scraimbled.github.io/news/257-u-gemini-razdelnye-limity-v-veb-versii-i-antigravity)
 - 2026-12-08 · [Математика, которую решили с помощью Claude](https://scraimbled.github.io/news/256-matematika-kotoruyu-reshili-s-pomoshchyu-claude)
@@ -27,12 +28,12 @@
 - 2026-12-05 · [ИИ от OpenAI опроверг гипотезу Пуанкаре в 4 измерениях](https://scraimbled.github.io/news/241-ii-ot-openai-oproverg-gipotezu-puankare-v-4-izmereniyakh)
 - 2026-12-05 · [MiniMax M4 написала браузер на 120 000 строк кода за сутки](https://scraimbled.github.io/news/240-minimax-m4-napisala-brauzer-na-120-000-strok-koda-za-sutki)
 - 2026-12-05 · [Разработчик GTA 6 под арестом за использование уязвимости Opus 5.5](https://scraimbled.github.io/news/239-razrabotchik-gta-6-pod-arestom-za-ispolzovanie-uyazvimosti)
-- 2026-12-05 · [DeepSeek V4.1 Flash доступен бесплатно через FreePi](https://scraimbled.github.io/news/238-deepseek-v4-1-flash-dostupen-besplatno-cherez-freepi)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-08 · [Gemini 4 Neon gets new image generation features](https://scraimbled.github.io/en/news/259-gemini-4-neon-gets-new-image-generation-features)
 - 2026-12-08 · [Shengshu released Vidu S3 for 1080p avatar generation](https://scraimbled.github.io/en/news/258-shengshu-released-vidu-s3-for-1080p-avatar-generation)
 - 2026-12-08 · [Gemini has separate limits in web version and Antigravity](https://scraimbled.github.io/en/news/257-gemini-has-separate-limits-in-web-version-and-antigravity)
 - 2026-12-08 · [Math solved with Claude, apparently](https://scraimbled.github.io/en/news/256-math-solved-with-claude-apparently)
@@ -42,6 +43,5 @@
 - 2026-12-07 · [Google launched Pillowfort AI canvas based on Gemini 4](https://scraimbled.github.io/en/news/252-google-launched-pillowfort-ai-canvas-based-on-gemini-4)
 - 2026-12-07 · [Alibaba is giving away free compute for life](https://scraimbled.github.io/en/news/251-alibaba-is-giving-away-free-compute-for-life)
 - 2026-12-07 · [Anthropic revealed Opus Next model stronger than Fable 5.2](https://scraimbled.github.io/en/news/249-anthropic-revealed-opus-next-model-stronger-than-fable-5-2)
-- 2026-12-06 · [Mimvox was rewritten in Rust and is now a local ElevenLabs alternative](https://scraimbled.github.io/en/news/248-mimvox-was-rewritten-in-rust-and-is-now-a-local-elevenlabs)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
