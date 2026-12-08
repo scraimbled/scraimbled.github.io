@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-08 · [У Gemini раздельные лимиты в веб-версии и Antigravity](https://scraimbled.github.io/news/257-u-gemini-razdelnye-limity-v-veb-versii-i-antigravity)
 - 2026-12-08 · [Математика, которую решили с помощью Claude](https://scraimbled.github.io/news/256-matematika-kotoruyu-reshili-s-pomoshchyu-claude)
 - 2026-12-08 · [Маск запустил бесплатные курсы Grok University](https://scraimbled.github.io/news/255-mask-zapustil-besplatnye-kursy-grok-university)
 - 2026-12-08 · [OpenCode дает бесплатный доступ к SubQ Savant 1.4](https://scraimbled.github.io/news/254-opencode-daet-besplatnyy-dostup-k-subq-savant-1-4)
@@ -27,12 +28,12 @@
 - 2026-12-05 · [Разработчик GTA 6 под арестом за использование уязвимости Opus 5.5](https://scraimbled.github.io/news/239-razrabotchik-gta-6-pod-arestom-za-ispolzovanie-uyazvimosti)
 - 2026-12-05 · [DeepSeek V4.1 Flash доступен бесплатно через FreePi](https://scraimbled.github.io/news/238-deepseek-v4-1-flash-dostupen-besplatno-cherez-freepi)
 - 2026-12-05 · [Подписки Claude и Gemini выгоднее API в 58 раз](https://scraimbled.github.io/news/237-podpiski-claude-i-gemini-vygodnee-api-v-58-raz)
-- 2026-12-04 · [Qwen 4 вышла с открытыми весами и летает на 8 ГБ видеопамяти](https://scraimbled.github.io/news/235-qwen-4-vyshla-s-otkrytymi-vesami-i-letaet-na-8-gb)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-08 · [Gemini has separate limits in web version and Antigravity](https://scraimbled.github.io/en/news/257-gemini-has-separate-limits-in-web-version-and-antigravity)
 - 2026-12-08 · [Math solved with Claude, apparently](https://scraimbled.github.io/en/news/256-math-solved-with-claude-apparently)
 - 2026-12-08 · [Musk launched free Grok University courses](https://scraimbled.github.io/en/news/255-musk-launched-free-grok-university-courses)
 - 2026-12-08 · [OpenCode offers free access to SubQ Savant 1.4](https://scraimbled.github.io/en/news/254-opencode-offers-free-access-to-subq-savant-1-4)
@@ -42,6 +43,5 @@
 - 2026-12-07 · [Anthropic revealed Opus Next model stronger than Fable 5.2](https://scraimbled.github.io/en/news/249-anthropic-revealed-opus-next-model-stronger-than-fable-5-2)
 - 2026-12-06 · [Mimvox was rewritten in Rust and is now a local ElevenLabs alternative](https://scraimbled.github.io/en/news/248-mimvox-was-rewritten-in-rust-and-is-now-a-local-elevenlabs)
 - 2026-12-06 · [Turns out it's safe to use AntiGravity in T3 Code now](https://scraimbled.github.io/en/news/247-turns-out-it-s-safe-to-use-antigravity-in-t3-code-now)
-- 2026-12-06 · [Google reset free access quotas for Gemini](https://scraimbled.github.io/en/news/246-google-reset-free-access-quotas-for-gemini)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
