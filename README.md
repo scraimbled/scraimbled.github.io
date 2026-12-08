@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-08 · [OpenCode дает бесплатный доступ к SubQ Savant 1.4](https://scraimbled.github.io/news/254-opencode-daet-besplatnyy-dostup-k-subq-savant-1-4)
 - 2026-12-07 · [Alibaba выложили Happy Wan и видео на 45 секунд выглядят как голливудские сцены](https://scraimbled.github.io/news/253-alibaba-vylozhili-happy-wan-i-video-na-45-sekund-vyglyadyat)
 - 2026-12-07 · [Google запустила ИИ-холст Pillowfort на базе Gemini 4](https://scraimbled.github.io/news/252-google-zapustila-ii-kholst-pillowfort-na-baze-gemini-4)
 - 2026-12-07 · [Alibaba раздаёт бесплатные мощности навсегда](https://scraimbled.github.io/news/251-alibaba-razdaet-besplatnye-moshchnosti-navsegda)
@@ -27,12 +28,12 @@
 - 2026-12-04 · [Qwen 4 вышла с открытыми весами и летает на 8 ГБ видеопамяти](https://scraimbled.github.io/news/235-qwen-4-vyshla-s-otkrytymi-vesami-i-letaet-na-8-gb)
 - 2026-12-04 · [BFL обновила FLUX 3.1 с функциями inpaint и текстом](https://scraimbled.github.io/news/234-bfl-obnovila-flux-3-1-s-funktsiyami-inpaint-i-tekstom)
 - 2026-12-04 · [Anthropic собирает цифровые профили пользователей](https://scraimbled.github.io/news/233-anthropic-sobiraet-tsifrovye-profili-polzovateley)
-- 2026-12-04 · [Вышла модель Qwen4-35B-A3B с открытыми весами](https://scraimbled.github.io/news/232-vyshla-model-qwen4-35b-a3b-s-otkrytymi-vesami)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-08 · [OpenCode offers free access to SubQ Savant 1.4](https://scraimbled.github.io/en/news/254-opencode-offers-free-access-to-subq-savant-1-4)
 - 2026-12-07 · [Alibaba released Happy Wan and the 45-second videos look like Hollywood scenes](https://scraimbled.github.io/en/news/253-alibaba-released-happy-wan-and-the-45-second-videos-look)
 - 2026-12-07 · [Google launched Pillowfort AI canvas based on Gemini 4](https://scraimbled.github.io/en/news/252-google-launched-pillowfort-ai-canvas-based-on-gemini-4)
 - 2026-12-07 · [Alibaba is giving away free compute for life](https://scraimbled.github.io/en/news/251-alibaba-is-giving-away-free-compute-for-life)
@@ -42,6 +43,5 @@
 - 2026-12-06 · [Google reset free access quotas for Gemini](https://scraimbled.github.io/en/news/246-google-reset-free-access-quotas-for-gemini)
 - 2026-12-06 · [OpenAI and Anthropic found P-256 encryption vulnerability](https://scraimbled.github.io/en/news/245-openai-and-anthropic-found-p-256-encryption-vulnerability)
 - 2026-12-06 · [Anthropic and OpenAI found internet cryptography weaknesses](https://scraimbled.github.io/en/news/244-anthropic-and-openai-found-internet-cryptography-weaknesses)
-- 2026-12-05 · [Black Forest Labs released FLUNG 8B text model](https://scraimbled.github.io/en/news/243-black-forest-labs-released-flung-8b-text-model)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
