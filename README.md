@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-09 · [Meta представила модель Muse Ember 1.1 для агентских задач](https://scraimbled.github.io/news/263-meta-predstavila-model-muse-ember-1-1-dlya-agentskikh-zadach)
 - 2026-12-09 · [Google выпустила Nano Banana 3 для генерации 8K графики](https://scraimbled.github.io/news/262-google-vypustila-nano-banana-3-dlya-generatsii-8k-grafiki)
 - 2026-12-09 · [Microsoft призывает к регулированию ИИ-лабораторий](https://scraimbled.github.io/news/261-microsoft-prizyvaet-k-regulirovaniyu-ii-laboratoriy)
 - 2026-12-09 · [Anthropic запретила использовать Claude для криптоанализа](https://scraimbled.github.io/news/260-anthropic-zapretila-ispolzovat-claude-dlya-kriptoanaliza)
@@ -27,12 +28,12 @@
 - 2026-12-06 · [OpenAI и Anthropic нашли уязвимость в шифровании P-256](https://scraimbled.github.io/news/245-openai-i-anthropic-nashli-uyazvimost-v-shifrovanii-p-256)
 - 2026-12-06 · [Anthropic и OpenAI нашли уязвимости в интернет-криптографии](https://scraimbled.github.io/news/244-anthropic-i-openai-nashli-uyazvimosti-v-internet)
 - 2026-12-05 · [Black Forest Labs выпустила текстовую модель FLUNG 8B](https://scraimbled.github.io/news/243-black-forest-labs-vypustila-tekstovuyu-model-flung-8b)
-- 2026-12-05 · [Qwen-4-35b-a3b работает на разном железе с контекстом 256k](https://scraimbled.github.io/news/242-qwen-4-35b-a3b-rabotaet-na-raznom-zheleze-s-kontekstom-256k)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-09 · [Meta released Muse Ember 1.1 model for agentic tasks](https://scraimbled.github.io/en/news/263-meta-released-muse-ember-1-1-model-for-agentic-tasks)
 - 2026-12-09 · [Google released Nano Banana 3 for 8K graphics generation](https://scraimbled.github.io/en/news/262-google-released-nano-banana-3-for-8k-graphics-generation)
 - 2026-12-09 · [Microsoft calls for regulation of AI labs](https://scraimbled.github.io/en/news/261-microsoft-calls-for-regulation-of-ai-labs)
 - 2026-12-09 · [Anthropic banned using Claude for cryptanalysis](https://scraimbled.github.io/en/news/260-anthropic-banned-using-claude-for-cryptanalysis)
@@ -42,6 +43,5 @@
 - 2026-12-08 · [Math solved with Claude, apparently](https://scraimbled.github.io/en/news/256-math-solved-with-claude-apparently)
 - 2026-12-08 · [Musk launched free Grok University courses](https://scraimbled.github.io/en/news/255-musk-launched-free-grok-university-courses)
 - 2026-12-08 · [OpenCode offers free access to SubQ Savant 1.4](https://scraimbled.github.io/en/news/254-opencode-offers-free-access-to-subq-savant-1-4)
-- 2026-12-07 · [Alibaba released Happy Wan and the 45-second videos look like Hollywood scenes](https://scraimbled.github.io/en/news/253-alibaba-released-happy-wan-and-the-45-second-videos-look)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
