@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-09 · [Qwen4-35B-A3B снизила количество отказов в кибербезопасности](https://scraimbled.github.io/news/265-qwen4-35b-a3b-snizila-kolichestvo-otkazov-v)
 - 2026-12-09 · [RWB представила BerryLM OS с 18.3B параметрами](https://scraimbled.github.io/news/264-rwb-predstavila-berrylm-os-s-18-3b-parametrami)
 - 2026-12-09 · [Meta представила модель Muse Ember 1.1 для агентских задач](https://scraimbled.github.io/news/263-meta-predstavila-model-muse-ember-1-1-dlya-agentskikh-zadach)
 - 2026-12-09 · [Google выпустила Nano Banana 3 для генерации 8K графики](https://scraimbled.github.io/news/262-google-vypustila-nano-banana-3-dlya-generatsii-8k-grafiki)
@@ -27,12 +28,12 @@
 - 2026-12-06 · [О, теперь с AntiGravity в T3 Code можно не бояться](https://scraimbled.github.io/news/247-o-teper-s-antigravity-v-t3-code-mozhno-ne-boyatsya)
 - 2026-12-06 · [Google сбросил квоты на бесплатный доступ в Gemini](https://scraimbled.github.io/news/246-google-sbrosil-kvoty-na-besplatnyy-dostup-v-gemini)
 - 2026-12-06 · [OpenAI и Anthropic нашли уязвимость в шифровании P-256](https://scraimbled.github.io/news/245-openai-i-anthropic-nashli-uyazvimost-v-shifrovanii-p-256)
-- 2026-12-06 · [Anthropic и OpenAI нашли уязвимости в интернет-криптографии](https://scraimbled.github.io/news/244-anthropic-i-openai-nashli-uyazvimosti-v-internet)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-09 · [Qwen4-35B-A3B reduced refusals in cybersecurity](https://scraimbled.github.io/en/news/265-qwen4-35b-a3b-reduced-refusals-in-cybersecurity)
 - 2026-12-09 · [RWB released BerryLM OS with 18.3B parameters](https://scraimbled.github.io/en/news/264-rwb-released-berrylm-os-with-18-3b-parameters)
 - 2026-12-09 · [Meta released Muse Ember 1.1 model for agentic tasks](https://scraimbled.github.io/en/news/263-meta-released-muse-ember-1-1-model-for-agentic-tasks)
 - 2026-12-09 · [Google released Nano Banana 3 for 8K graphics generation](https://scraimbled.github.io/en/news/262-google-released-nano-banana-3-for-8k-graphics-generation)
@@ -42,6 +43,5 @@
 - 2026-12-08 · [Shengshu released Vidu S3 for 1080p avatar generation](https://scraimbled.github.io/en/news/258-shengshu-released-vidu-s3-for-1080p-avatar-generation)
 - 2026-12-08 · [Gemini has separate limits in web version and Antigravity](https://scraimbled.github.io/en/news/257-gemini-has-separate-limits-in-web-version-and-antigravity)
 - 2026-12-08 · [Math solved with Claude, apparently](https://scraimbled.github.io/en/news/256-math-solved-with-claude-apparently)
-- 2026-12-08 · [Musk launched free Grok University courses](https://scraimbled.github.io/en/news/255-musk-launched-free-grok-university-courses)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
