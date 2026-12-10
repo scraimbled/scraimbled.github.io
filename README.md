@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-10 · [Midjourney V9 получила live-превью и Thinking Mode](https://scraimbled.github.io/news/267-midjourney-v9-poluchila-live-prevyu-i-thinking-mode)
 - 2026-12-09 · [Google запускает Gemini agent для работы с документами](https://scraimbled.github.io/news/266-google-zapuskaet-gemini-agent-dlya-raboty-s-dokumentami)
 - 2026-12-09 · [Qwen4-35B-A3B снизила количество отказов в кибербезопасности](https://scraimbled.github.io/news/265-qwen4-35b-a3b-snizila-kolichestvo-otkazov-v)
 - 2026-12-09 · [RWB представила BerryLM OS с 18.3B параметрами](https://scraimbled.github.io/news/264-rwb-predstavila-berrylm-os-s-18-3b-parametrami)
@@ -27,12 +28,12 @@
 - 2026-12-07 · [Anthropic показала модель Opus Next сильнее Fable 5.2](https://scraimbled.github.io/news/249-anthropic-pokazala-model-opus-next-silnee-fable-5-2)
 - 2026-12-06 · [Mimvox переписали на Rust и теперь это локальная альтернатива ElevenLabs](https://scraimbled.github.io/news/248-mimvox-perepisali-na-rust-i-teper-eto-lokalnaya-alternativa)
 - 2026-12-06 · [О, теперь с AntiGravity в T3 Code можно не бояться](https://scraimbled.github.io/news/247-o-teper-s-antigravity-v-t3-code-mozhno-ne-boyatsya)
-- 2026-12-06 · [Google сбросил квоты на бесплатный доступ в Gemini](https://scraimbled.github.io/news/246-google-sbrosil-kvoty-na-besplatnyy-dostup-v-gemini)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-10 · [Midjourney V9 released with live preview and Thinking Mode](https://scraimbled.github.io/en/news/267-midjourney-v9-released-with-live-preview-and-thinking-mode)
 - 2026-12-09 · [Google launches Gemini agent for work with documents](https://scraimbled.github.io/en/news/266-google-launches-gemini-agent-for-work-with-documents)
 - 2026-12-09 · [Qwen4-35B-A3B reduced refusals in cybersecurity](https://scraimbled.github.io/en/news/265-qwen4-35b-a3b-reduced-refusals-in-cybersecurity)
 - 2026-12-09 · [RWB released BerryLM OS with 18.3B parameters](https://scraimbled.github.io/en/news/264-rwb-released-berrylm-os-with-18-3b-parameters)
@@ -42,6 +43,5 @@
 - 2026-12-09 · [Anthropic banned using Claude for cryptanalysis](https://scraimbled.github.io/en/news/260-anthropic-banned-using-claude-for-cryptanalysis)
 - 2026-12-08 · [Gemini 4 Neon gets new image generation features](https://scraimbled.github.io/en/news/259-gemini-4-neon-gets-new-image-generation-features)
 - 2026-12-08 · [Shengshu released Vidu S3 for 1080p avatar generation](https://scraimbled.github.io/en/news/258-shengshu-released-vidu-s3-for-1080p-avatar-generation)
-- 2026-12-08 · [Gemini has separate limits in web version and Antigravity](https://scraimbled.github.io/en/news/257-gemini-has-separate-limits-in-web-version-and-antigravity)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
