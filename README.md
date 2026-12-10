@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-10 · [Google запускает Gemini 4 в сторонние кодинг-агенты](https://scraimbled.github.io/news/271-google-zapuskaet-gemini-4-v-storonnie-koding-agenty)
 - 2026-12-10 · [Переписка в ChatGPT стала доказательством в уголовных делах](https://scraimbled.github.io/news/270-perepiska-v-chatgpt-stala-dokazatelstvom-v-ugolovnykh-delakh)
 - 2026-12-10 · [Anthropic запустила витрину готовых артефактов для Claude](https://scraimbled.github.io/news/268-anthropic-zapustila-vitrinu-gotovykh-artefaktov-dlya-claude)
 - 2026-12-10 · [Midjourney V9 получила live-превью и Thinking Mode](https://scraimbled.github.io/news/267-midjourney-v9-poluchila-live-prevyu-i-thinking-mode)
@@ -27,12 +28,12 @@
 - 2026-12-07 · [Alibaba выложили Happy Wan и видео на 45 секунд выглядят как голливудские сцены](https://scraimbled.github.io/news/253-alibaba-vylozhili-happy-wan-i-video-na-45-sekund-vyglyadyat)
 - 2026-12-07 · [Google запустила ИИ-холст Pillowfort на базе Gemini 4](https://scraimbled.github.io/news/252-google-zapustila-ii-kholst-pillowfort-na-baze-gemini-4)
 - 2026-12-07 · [Alibaba раздаёт бесплатные мощности навсегда](https://scraimbled.github.io/news/251-alibaba-razdaet-besplatnye-moshchnosti-navsegda)
-- 2026-12-07 · [Anthropic показала модель Opus Next сильнее Fable 5.2](https://scraimbled.github.io/news/249-anthropic-pokazala-model-opus-next-silnee-fable-5-2)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-10 · [Google launches Gemini 4 in third-party coding agents](https://scraimbled.github.io/en/news/271-google-launches-gemini-4-in-third-party-coding-agents)
 - 2026-12-10 · [ChatGPT chat logs used as evidence in criminal cases](https://scraimbled.github.io/en/news/270-chatgpt-chat-logs-used-as-evidence-in-criminal-cases)
 - 2026-12-10 · [Anthropic launched an Artifacts showcase for Claude](https://scraimbled.github.io/en/news/268-anthropic-launched-an-artifacts-showcase-for-claude)
 - 2026-12-10 · [Midjourney V9 released with live preview and Thinking Mode](https://scraimbled.github.io/en/news/267-midjourney-v9-released-with-live-preview-and-thinking-mode)
@@ -42,6 +43,5 @@
 - 2026-12-09 · [Meta released Muse Ember 1.1 model for agentic tasks](https://scraimbled.github.io/en/news/263-meta-released-muse-ember-1-1-model-for-agentic-tasks)
 - 2026-12-09 · [Google released Nano Banana 3 for 8K graphics generation](https://scraimbled.github.io/en/news/262-google-released-nano-banana-3-for-8k-graphics-generation)
 - 2026-12-09 · [Microsoft calls for regulation of AI labs](https://scraimbled.github.io/en/news/261-microsoft-calls-for-regulation-of-ai-labs)
-- 2026-12-09 · [Anthropic banned using Claude for cryptanalysis](https://scraimbled.github.io/en/news/260-anthropic-banned-using-claude-for-cryptanalysis)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
