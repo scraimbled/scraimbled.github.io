@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-10 · [Qwen 4-35B-A3B требует всего 3,5 ГБ оперативной памяти](https://scraimbled.github.io/news/273-qwen-4-35b-a3b-trebuet-vsego-3-5-gb-operativnoy-pamyati)
 - 2026-12-10 · [FLUX 3.1 Video генерирует видео в 4K со звуком](https://scraimbled.github.io/news/272-flux-3-1-video-generiruet-video-v-4k-so-zvukom)
 - 2026-12-10 · [Google запускает Gemini 4 в сторонние кодинг-агенты](https://scraimbled.github.io/news/271-google-zapuskaet-gemini-4-v-storonnie-koding-agenty)
 - 2026-12-10 · [Переписка в ChatGPT стала доказательством в уголовных делах](https://scraimbled.github.io/news/270-perepiska-v-chatgpt-stala-dokazatelstvom-v-ugolovnykh-delakh)
@@ -27,12 +28,12 @@
 - 2026-12-08 · [Маск запустил бесплатные курсы Grok University](https://scraimbled.github.io/news/255-mask-zapustil-besplatnye-kursy-grok-university)
 - 2026-12-08 · [OpenCode дает бесплатный доступ к SubQ Savant 1.4](https://scraimbled.github.io/news/254-opencode-daet-besplatnyy-dostup-k-subq-savant-1-4)
 - 2026-12-07 · [Alibaba выложили Happy Wan и видео на 45 секунд выглядят как голливудские сцены](https://scraimbled.github.io/news/253-alibaba-vylozhili-happy-wan-i-video-na-45-sekund-vyglyadyat)
-- 2026-12-07 · [Google запустила ИИ-холст Pillowfort на базе Gemini 4](https://scraimbled.github.io/news/252-google-zapustila-ii-kholst-pillowfort-na-baze-gemini-4)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-10 · [Qwen 4-35B-A3B requires only 3.5 GB of RAM](https://scraimbled.github.io/en/news/273-qwen-4-35b-a3b-requires-only-3-5-gb-of-ram)
 - 2026-12-10 · [FLUX 3.1 Video generates 4K video with sound](https://scraimbled.github.io/en/news/272-flux-3-1-video-generates-4k-video-with-sound)
 - 2026-12-10 · [Google launches Gemini 4 in third-party coding agents](https://scraimbled.github.io/en/news/271-google-launches-gemini-4-in-third-party-coding-agents)
 - 2026-12-10 · [ChatGPT chat logs used as evidence in criminal cases](https://scraimbled.github.io/en/news/270-chatgpt-chat-logs-used-as-evidence-in-criminal-cases)
@@ -42,6 +43,5 @@
 - 2026-12-09 · [Qwen4-35B-A3B reduced refusals in cybersecurity](https://scraimbled.github.io/en/news/265-qwen4-35b-a3b-reduced-refusals-in-cybersecurity)
 - 2026-12-09 · [RWB released BerryLM OS with 18.3B parameters](https://scraimbled.github.io/en/news/264-rwb-released-berrylm-os-with-18-3b-parameters)
 - 2026-12-09 · [Meta released Muse Ember 1.1 model for agentic tasks](https://scraimbled.github.io/en/news/263-meta-released-muse-ember-1-1-model-for-agentic-tasks)
-- 2026-12-09 · [Google released Nano Banana 3 for 8K graphics generation](https://scraimbled.github.io/en/news/262-google-released-nano-banana-3-for-8k-graphics-generation)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
