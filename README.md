@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-11 · [Nano Banana 3 создает 2.5D видео из картинок бесплатно](https://scraimbled.github.io/news/277-nano-banana-3-sozdaet-2-5d-video-iz-kartinok-besplatno)
 - 2026-12-11 · [Google выпустила Gemini Transcribe 1 и Live 1](https://scraimbled.github.io/news/276-google-vypustila-gemini-transcribe-1-i-live-1)
 - 2026-12-11 · [Claude Duet получил доступ к почте и календарю](https://scraimbled.github.io/news/275-claude-duet-poluchil-dostup-k-pochte-i-kalendaryu)
 - 2026-12-10 · [В Калифорнии предложили новый закон о регулировании ИИ](https://scraimbled.github.io/news/274-v-kalifornii-predlozhili-novyy-zakon-o-regulirovanii-ii)
@@ -27,12 +28,12 @@
 - 2026-12-08 · [Gemini 4 Neon получила новые функции генерации изображений](https://scraimbled.github.io/news/259-gemini-4-neon-poluchila-novye-funktsii-generatsii)
 - 2026-12-08 · [Shengshu выпустила Vidu S3 для генерации аватаров в 1080p](https://scraimbled.github.io/news/258-shengshu-vypustila-vidu-s3-dlya-generatsii-avatarov-v-1080p)
 - 2026-12-08 · [У Gemini раздельные лимиты в веб-версии и Antigravity](https://scraimbled.github.io/news/257-u-gemini-razdelnye-limity-v-veb-versii-i-antigravity)
-- 2026-12-08 · [Математика, которую решили с помощью Claude](https://scraimbled.github.io/news/256-matematika-kotoruyu-reshili-s-pomoshchyu-claude)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-11 · [Nano Banana 3 creates 2.5D videos from images for free](https://scraimbled.github.io/en/news/277-nano-banana-3-creates-2-5d-videos-from-images-for-free)
 - 2026-12-11 · [Google released Gemini Transcribe 1 and Live 1](https://scraimbled.github.io/en/news/276-google-released-gemini-transcribe-1-and-live-1)
 - 2026-12-11 · [Claude Duet gained access to email and calendar](https://scraimbled.github.io/en/news/275-claude-duet-gained-access-to-email-and-calendar)
 - 2026-12-10 · [California proposed new AI regulation law](https://scraimbled.github.io/en/news/274-california-proposed-new-ai-regulation-law)
@@ -42,6 +43,5 @@
 - 2026-12-10 · [ChatGPT chat logs used as evidence in criminal cases](https://scraimbled.github.io/en/news/270-chatgpt-chat-logs-used-as-evidence-in-criminal-cases)
 - 2026-12-10 · [Anthropic launched an Artifacts showcase for Claude](https://scraimbled.github.io/en/news/268-anthropic-launched-an-artifacts-showcase-for-claude)
 - 2026-12-10 · [Midjourney V9 released with live preview and Thinking Mode](https://scraimbled.github.io/en/news/267-midjourney-v9-released-with-live-preview-and-thinking-mode)
-- 2026-12-09 · [Google launches Gemini agent for work with documents](https://scraimbled.github.io/en/news/266-google-launches-gemini-agent-for-work-with-documents)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
