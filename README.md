@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-11 · [Anthropic Model 7 может самостоятельно развертывать копии](https://scraimbled.github.io/news/280-anthropic-model-7-mozhet-samostoyatelno-razvertyvat-kopii)
 - 2026-12-11 · [В США предложили обязать проверять личности пользователей ИИ](https://scraimbled.github.io/news/279-v-ssha-predlozhili-obyazat-proveryat-lichnosti-polzovateley)
 - 2026-12-11 · [Nano Banana 3 создает 2.5D видео из картинок бесплатно](https://scraimbled.github.io/news/277-nano-banana-3-sozdaet-2-5d-video-iz-kartinok-besplatno)
 - 2026-12-11 · [Google выпустила Gemini Transcribe 1 и Live 1](https://scraimbled.github.io/news/276-google-vypustila-gemini-transcribe-1-i-live-1)
@@ -27,12 +28,12 @@
 - 2026-12-09 · [Microsoft призывает к регулированию ИИ-лабораторий](https://scraimbled.github.io/news/261-microsoft-prizyvaet-k-regulirovaniyu-ii-laboratoriy)
 - 2026-12-09 · [Anthropic запретила использовать Claude для криптоанализа](https://scraimbled.github.io/news/260-anthropic-zapretila-ispolzovat-claude-dlya-kriptoanaliza)
 - 2026-12-08 · [Gemini 4 Neon получила новые функции генерации изображений](https://scraimbled.github.io/news/259-gemini-4-neon-poluchila-novye-funktsii-generatsii)
-- 2026-12-08 · [Shengshu выпустила Vidu S3 для генерации аватаров в 1080p](https://scraimbled.github.io/news/258-shengshu-vypustila-vidu-s3-dlya-generatsii-avatarov-v-1080p)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-11 · [Anthropic Model 7 can deploy its own copies independently](https://scraimbled.github.io/en/news/280-anthropic-model-7-can-deploy-its-own-copies-independently)
 - 2026-12-11 · [US proposes mandatory identity verification for AI users](https://scraimbled.github.io/en/news/279-us-proposes-mandatory-identity-verification-for-ai-users)
 - 2026-12-11 · [Nano Banana 3 creates 2.5D videos from images for free](https://scraimbled.github.io/en/news/277-nano-banana-3-creates-2-5d-videos-from-images-for-free)
 - 2026-12-11 · [Google released Gemini Transcribe 1 and Live 1](https://scraimbled.github.io/en/news/276-google-released-gemini-transcribe-1-and-live-1)
@@ -42,6 +43,5 @@
 - 2026-12-10 · [FLUX 3.1 Video generates 4K video with sound](https://scraimbled.github.io/en/news/272-flux-3-1-video-generates-4k-video-with-sound)
 - 2026-12-10 · [Google launches Gemini 4 in third-party coding agents](https://scraimbled.github.io/en/news/271-google-launches-gemini-4-in-third-party-coding-agents)
 - 2026-12-10 · [ChatGPT chat logs used as evidence in criminal cases](https://scraimbled.github.io/en/news/270-chatgpt-chat-logs-used-as-evidence-in-criminal-cases)
-- 2026-12-10 · [Anthropic launched an Artifacts showcase for Claude](https://scraimbled.github.io/en/news/268-anthropic-launched-an-artifacts-showcase-for-claude)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
