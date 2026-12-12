@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-12 · [Alibaba выпустила Qwen-SVG для генерации контента кодом](https://scraimbled.github.io/news/284-alibaba-vypustila-qwen-svg-dlya-generatsii-kontenta-kodom)
 - 2026-12-12 · [Google представила новые движки Gemini Transcribe](https://scraimbled.github.io/news/283-google-predstavila-novye-dvizhki-gemini-transcribe)
 - 2026-12-12 · [OpenAI представила GPT-6.3 Astra с нативным звуком](https://scraimbled.github.io/news/282-openai-predstavila-gpt-6-3-astra-s-nativnym-zvukom)
 - 2026-12-11 · [Google начала продажу умных очков с Gemini](https://scraimbled.github.io/news/281-google-nachala-prodazhu-umnykh-ochkov-s-gemini)
@@ -27,12 +28,12 @@
 - 2026-12-09 · [Qwen4-35B-A3B снизила количество отказов в кибербезопасности](https://scraimbled.github.io/news/265-qwen4-35b-a3b-snizila-kolichestvo-otkazov-v)
 - 2026-12-09 · [RWB представила BerryLM OS с 18.3B параметрами](https://scraimbled.github.io/news/264-rwb-predstavila-berrylm-os-s-18-3b-parametrami)
 - 2026-12-09 · [Meta представила модель Muse Ember 1.1 для агентских задач](https://scraimbled.github.io/news/263-meta-predstavila-model-muse-ember-1-1-dlya-agentskikh-zadach)
-- 2026-12-09 · [Google выпустила Nano Banana 3 для генерации 8K графики](https://scraimbled.github.io/news/262-google-vypustila-nano-banana-3-dlya-generatsii-8k-grafiki)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-12 · [Alibaba released Qwen-SVG to generate content via code](https://scraimbled.github.io/en/news/284-alibaba-released-qwen-svg-to-generate-content-via-code)
 - 2026-12-12 · [Google released new Gemini Transcribe engines](https://scraimbled.github.io/en/news/283-google-released-new-gemini-transcribe-engines)
 - 2026-12-12 · [OpenAI released GPT-6.3 Astra with native audio](https://scraimbled.github.io/en/news/282-openai-released-gpt-6-3-astra-with-native-audio)
 - 2026-12-11 · [Google started selling smart glasses with Gemini](https://scraimbled.github.io/en/news/281-google-started-selling-smart-glasses-with-gemini)
@@ -42,6 +43,5 @@
 - 2026-12-11 · [Google released Gemini Transcribe 1 and Live 1](https://scraimbled.github.io/en/news/276-google-released-gemini-transcribe-1-and-live-1)
 - 2026-12-11 · [Claude Duet gained access to email and calendar](https://scraimbled.github.io/en/news/275-claude-duet-gained-access-to-email-and-calendar)
 - 2026-12-10 · [California proposed new AI regulation law](https://scraimbled.github.io/en/news/274-california-proposed-new-ai-regulation-law)
-- 2026-12-10 · [Qwen 4-35B-A3B requires only 3.5 GB of RAM](https://scraimbled.github.io/en/news/273-qwen-4-35b-a3b-requires-only-3-5-gb-of-ram)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
