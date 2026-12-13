@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-13 · [Доходы OpenAI в ноябре не достигли плановых показателей](https://scraimbled.github.io/news/288-dokhody-openai-v-noyabre-ne-dostigli-planovykh-pokazateley)
 - 2026-12-13 · [OpenAI представила 12 работ по чистой математике](https://scraimbled.github.io/news/286-openai-predstavila-12-rabot-po-chistoy-matematike)
 - 2026-12-12 · [Генерация видео кодом позволяет обходить цензуру](https://scraimbled.github.io/news/285-generatsiya-video-kodom-pozvolyaet-obkhodit-tsenzuru)
 - 2026-12-12 · [Alibaba выпустила Qwen-SVG для генерации контента кодом](https://scraimbled.github.io/news/284-alibaba-vypustila-qwen-svg-dlya-generatsii-kontenta-kodom)
@@ -27,12 +28,12 @@
 - 2026-12-10 · [Anthropic запустила витрину готовых артефактов для Claude](https://scraimbled.github.io/news/268-anthropic-zapustila-vitrinu-gotovykh-artefaktov-dlya-claude)
 - 2026-12-10 · [Midjourney V9 получила live-превью и Thinking Mode](https://scraimbled.github.io/news/267-midjourney-v9-poluchila-live-prevyu-i-thinking-mode)
 - 2026-12-09 · [Google запускает Gemini agent для работы с документами](https://scraimbled.github.io/news/266-google-zapuskaet-gemini-agent-dlya-raboty-s-dokumentami)
-- 2026-12-09 · [Qwen4-35B-A3B снизила количество отказов в кибербезопасности](https://scraimbled.github.io/news/265-qwen4-35b-a3b-snizila-kolichestvo-otkazov-v)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-13 · [OpenAI revenue missed targets in November](https://scraimbled.github.io/en/news/288-openai-revenue-missed-targets-in-november)
 - 2026-12-13 · [OpenAI released 12 new pure math papers](https://scraimbled.github.io/en/news/286-openai-released-12-new-pure-math-papers)
 - 2026-12-12 · [Code-based video generation allows bypassing censorship](https://scraimbled.github.io/en/news/285-code-based-video-generation-allows-bypassing-censorship)
 - 2026-12-12 · [Alibaba released Qwen-SVG to generate content via code](https://scraimbled.github.io/en/news/284-alibaba-released-qwen-svg-to-generate-content-via-code)
@@ -42,6 +43,5 @@
 - 2026-12-11 · [Anthropic Model 7 can deploy its own copies independently](https://scraimbled.github.io/en/news/280-anthropic-model-7-can-deploy-its-own-copies-independently)
 - 2026-12-11 · [US proposes mandatory identity verification for AI users](https://scraimbled.github.io/en/news/279-us-proposes-mandatory-identity-verification-for-ai-users)
 - 2026-12-11 · [Nano Banana 3 creates 2.5D videos from images for free](https://scraimbled.github.io/en/news/277-nano-banana-3-creates-2-5d-videos-from-images-for-free)
-- 2026-12-11 · [Google released Gemini Transcribe 1 and Live 1](https://scraimbled.github.io/en/news/276-google-released-gemini-transcribe-1-and-live-1)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
