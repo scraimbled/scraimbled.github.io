@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-14 · [DeepSeek V4.1 Flash после апдейта обходит GPT-6.2 и Claude Opus 5.5](https://scraimbled.github.io/news/293-deepseek-v4-1-flash-posle-apdeyta-obkhodit-gpt-6-2-i-claude)
 - 2026-12-14 · [PyPI в России тихо умирает](https://scraimbled.github.io/news/292-pypi-v-rossii-tikho-umiraet)
 - 2026-12-14 · [Anthropic нашла математические слабости в шифровании](https://scraimbled.github.io/news/291-anthropic-nashla-matematicheskie-slabosti-v-shifrovanii)
 - 2026-12-14 · [OpenAI увеличила лимиты Astra в три раза для подписок](https://scraimbled.github.io/news/290-openai-uvelichila-limity-astra-v-tri-raza-dlya-podpisok)
@@ -27,12 +28,12 @@
 - 2026-12-11 · [Claude Duet получил доступ к почте и календарю](https://scraimbled.github.io/news/275-claude-duet-poluchil-dostup-k-pochte-i-kalendaryu)
 - 2026-12-10 · [В Калифорнии предложили новый закон о регулировании ИИ](https://scraimbled.github.io/news/274-v-kalifornii-predlozhili-novyy-zakon-o-regulirovanii-ii)
 - 2026-12-10 · [Qwen 4-35B-A3B требует всего 3,5 ГБ оперативной памяти](https://scraimbled.github.io/news/273-qwen-4-35b-a3b-trebuet-vsego-3-5-gb-operativnoy-pamyati)
-- 2026-12-10 · [FLUX 3.1 Video генерирует видео в 4K со звуком](https://scraimbled.github.io/news/272-flux-3-1-video-generiruet-video-v-4k-so-zvukom)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-14 · [DeepSeek V4.1 Flash is now beating GPT-6.2 and Claude Opus 5.5 after a major update](https://scraimbled.github.io/en/news/293-deepseek-v4-1-flash-is-now-beating-gpt-6-2-and-claude-opus)
 - 2026-12-14 · [PyPI in Russia is slowly dying](https://scraimbled.github.io/en/news/292-pypi-in-russia-is-slowly-dying)
 - 2026-12-14 · [Anthropic found mathematical weaknesses in encryption](https://scraimbled.github.io/en/news/291-anthropic-found-mathematical-weaknesses-in-encryption)
 - 2026-12-14 · [OpenAI increased Astra limits threefold for subscriptions](https://scraimbled.github.io/en/news/290-openai-increased-astra-limits-threefold-for-subscriptions)
@@ -42,6 +43,5 @@
 - 2026-12-13 · [OpenAI released 12 new pure math papers](https://scraimbled.github.io/en/news/286-openai-released-12-new-pure-math-papers)
 - 2026-12-12 · [Code-based video generation allows bypassing censorship](https://scraimbled.github.io/en/news/285-code-based-video-generation-allows-bypassing-censorship)
 - 2026-12-12 · [Alibaba released Qwen-SVG to generate content via code](https://scraimbled.github.io/en/news/284-alibaba-released-qwen-svg-to-generate-content-via-code)
-- 2026-12-12 · [Google released new Gemini Transcribe engines](https://scraimbled.github.io/en/news/283-google-released-new-gemini-transcribe-engines)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
