@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-14 · [OpenAI увеличила лимиты Astra в три раза для подписок](https://scraimbled.github.io/news/290-openai-uvelichila-limity-astra-v-tri-raza-dlya-podpisok)
 - 2026-12-13 · [GPT-6.3 восстанавливает рукописный текст по движению руки](https://scraimbled.github.io/news/289-gpt-6-3-vosstanavlivaet-rukopisnyy-tekst-po-dvizheniyu-ruki)
 - 2026-12-13 · [Google Nano Banana 3 дает точный контроль над редактированием](https://scraimbled.github.io/news/287-google-nano-banana-3-daet-tochnyy-kontrol-nad)
 - 2026-12-13 · [Доходы OpenAI в ноябре не достигли плановых показателей](https://scraimbled.github.io/news/288-dokhody-openai-v-noyabre-ne-dostigli-planovykh-pokazateley)
@@ -27,12 +28,12 @@
 - 2026-12-10 · [FLUX 3.1 Video генерирует видео в 4K со звуком](https://scraimbled.github.io/news/272-flux-3-1-video-generiruet-video-v-4k-so-zvukom)
 - 2026-12-10 · [Google запускает Gemini 4 в сторонние кодинг-агенты](https://scraimbled.github.io/news/271-google-zapuskaet-gemini-4-v-storonnie-koding-agenty)
 - 2026-12-10 · [Переписка в ChatGPT стала доказательством в уголовных делах](https://scraimbled.github.io/news/270-perepiska-v-chatgpt-stala-dokazatelstvom-v-ugolovnykh-delakh)
-- 2026-12-10 · [Anthropic запустила витрину готовых артефактов для Claude](https://scraimbled.github.io/news/268-anthropic-zapustila-vitrinu-gotovykh-artefaktov-dlya-claude)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-14 · [OpenAI increased Astra limits threefold for subscriptions](https://scraimbled.github.io/en/news/290-openai-increased-astra-limits-threefold-for-subscriptions)
 - 2026-12-13 · [GPT-6.3 reconstructs handwriting from hand movements](https://scraimbled.github.io/en/news/289-gpt-6-3-reconstructs-handwriting-from-hand-movements)
 - 2026-12-13 · [Google Nano Banana 3 provides precise image editing control](https://scraimbled.github.io/en/news/287-google-nano-banana-3-provides-precise-image-editing-control)
 - 2026-12-13 · [OpenAI revenue missed targets in November](https://scraimbled.github.io/en/news/288-openai-revenue-missed-targets-in-november)
@@ -42,6 +43,5 @@
 - 2026-12-12 · [Google released new Gemini Transcribe engines](https://scraimbled.github.io/en/news/283-google-released-new-gemini-transcribe-engines)
 - 2026-12-12 · [OpenAI released GPT-6.3 Astra with native audio](https://scraimbled.github.io/en/news/282-openai-released-gpt-6-3-astra-with-native-audio)
 - 2026-12-11 · [Google started selling smart glasses with Gemini](https://scraimbled.github.io/en/news/281-google-started-selling-smart-glasses-with-gemini)
-- 2026-12-11 · [Anthropic Model 7 can deploy its own copies independently](https://scraimbled.github.io/en/news/280-anthropic-model-7-can-deploy-its-own-copies-independently)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
