@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-15 · [Минцифры планирует лимит на зарубежный трафик](https://scraimbled.github.io/news/299-mintsifry-planiruet-limit-na-zarubezhnyy-trafik)
 - 2026-12-15 · [OpenAI объединяет Chat и Work в одном интерфейсе](https://scraimbled.github.io/news/298-openai-obedinyaet-chat-i-work-v-odnom-interfeyse)
 - 2026-12-15 · [Google запускает Gemini Agent, и это выглядит люто](https://scraimbled.github.io/news/297-google-zapuskaet-gemini-agent-i-eto-vyglyadit-lyuto)
 - 2026-12-15 · [all-uncensored-ai ставит модели без цензуры оффлайн](https://scraimbled.github.io/news/296-all-uncensored-ai-stavit-modeli-bez-tsenzury-offlayn)
@@ -27,12 +28,12 @@
 - 2026-12-12 · [OpenAI представила GPT-6.3 Astra с нативным звуком](https://scraimbled.github.io/news/282-openai-predstavila-gpt-6-3-astra-s-nativnym-zvukom)
 - 2026-12-11 · [Google начала продажу умных очков с Gemini](https://scraimbled.github.io/news/281-google-nachala-prodazhu-umnykh-ochkov-s-gemini)
 - 2026-12-11 · [Anthropic Model 7 может самостоятельно развертывать копии](https://scraimbled.github.io/news/280-anthropic-model-7-mozhet-samostoyatelno-razvertyvat-kopii)
-- 2026-12-11 · [В США предложили обязать проверять личности пользователей ИИ](https://scraimbled.github.io/news/279-v-ssha-predlozhili-obyazat-proveryat-lichnosti-polzovateley)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-15 · [Ministry plans limits on foreign traffic](https://scraimbled.github.io/en/news/299-ministry-plans-limits-on-foreign-traffic)
 - 2026-12-15 · [OpenAI merges Chat and Work into one interface](https://scraimbled.github.io/en/news/298-openai-merges-chat-and-work-into-one-interface)
 - 2026-12-15 · [Google is rolling out the free Gemini Agent, and it looks absolute cinema](https://scraimbled.github.io/en/news/297-google-is-rolling-out-the-free-gemini-agent-and-it-looks)
 - 2026-12-15 · [all-uncensored-ai installs uncensored models offline](https://scraimbled.github.io/en/news/296-all-uncensored-ai-installs-uncensored-models-offline)
@@ -42,6 +43,5 @@
 - 2026-12-14 · [PyPI in Russia is slowly dying](https://scraimbled.github.io/en/news/292-pypi-in-russia-is-slowly-dying)
 - 2026-12-14 · [Anthropic found mathematical weaknesses in encryption](https://scraimbled.github.io/en/news/291-anthropic-found-mathematical-weaknesses-in-encryption)
 - 2026-12-14 · [OpenAI increased Astra limits threefold for subscriptions](https://scraimbled.github.io/en/news/290-openai-increased-astra-limits-threefold-for-subscriptions)
-- 2026-12-13 · [GPT-6.3 reconstructs handwriting from hand movements](https://scraimbled.github.io/en/news/289-gpt-6-3-reconstructs-handwriting-from-hand-movements)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
