@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-16 · [Gemini Pro за 666 рублей на три месяца](https://scraimbled.github.io/news/305-gemini-pro-za-666-rubley-na-tri-mesyatsa)
 - 2026-12-16 · [GPT-6.3 теперь видит ваши пароли через камеру](https://scraimbled.github.io/news/304-gpt-6-3-teper-vidit-vashi-paroli-cherez-kameru)
 - 2026-12-16 · [Steelman Labs выпустила open-source замену агентам OpenAI](https://scraimbled.github.io/news/303-steelman-labs-vypustila-open-source-zamenu-agentam-openai)
 - 2026-12-16 · [Google выпустила музыкальную модель Lyria 4](https://scraimbled.github.io/news/302-google-vypustila-muzykalnuyu-model-lyria-4)
@@ -27,12 +28,12 @@
 - 2026-12-13 · [Google Nano Banana 3 дает точный контроль над редактированием](https://scraimbled.github.io/news/287-google-nano-banana-3-daet-tochnyy-kontrol-nad)
 - 2026-12-13 · [Доходы OpenAI в ноябре не достигли плановых показателей](https://scraimbled.github.io/news/288-dokhody-openai-v-noyabre-ne-dostigli-planovykh-pokazateley)
 - 2026-12-13 · [OpenAI представила 12 работ по чистой математике](https://scraimbled.github.io/news/286-openai-predstavila-12-rabot-po-chistoy-matematike)
-- 2026-12-12 · [Генерация видео кодом позволяет обходить цензуру](https://scraimbled.github.io/news/285-generatsiya-video-kodom-pozvolyaet-obkhodit-tsenzuru)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-16 · [Gemini Pro for 666 rubles for three months](https://scraimbled.github.io/en/news/305-gemini-pro-for-666-rubles-for-three-months)
 - 2026-12-16 · [GPT-6.3 can now see your passwords through video](https://scraimbled.github.io/en/news/304-gpt-6-3-can-now-see-your-passwords-through-video)
 - 2026-12-16 · [Steelman Labs released open-source alternative to OpenAI agents](https://scraimbled.github.io/en/news/303-steelman-labs-released-open-source-alternative-to-openai)
 - 2026-12-16 · [Google released the Lyria 4 music model](https://scraimbled.github.io/en/news/302-google-released-the-lyria-4-music-model)
@@ -42,6 +43,5 @@
 - 2026-12-15 · [OpenAI merges Chat and Work into one interface](https://scraimbled.github.io/en/news/298-openai-merges-chat-and-work-into-one-interface)
 - 2026-12-15 · [Google is rolling out the free Gemini Agent, and it looks absolute cinema](https://scraimbled.github.io/en/news/297-google-is-rolling-out-the-free-gemini-agent-and-it-looks)
 - 2026-12-15 · [all-uncensored-ai installs uncensored models offline](https://scraimbled.github.io/en/news/296-all-uncensored-ai-installs-uncensored-models-offline)
-- 2026-12-15 · [NeuroAPI added Uncensored tier for DeepSeek and Kimi](https://scraimbled.github.io/en/news/295-neuroapi-added-uncensored-tier-for-deepseek-and-kimi)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
