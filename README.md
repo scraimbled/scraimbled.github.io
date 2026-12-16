@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-16 · [Google выпустила музыкальную модель Lyria 4](https://scraimbled.github.io/news/302-google-vypustila-muzykalnuyu-model-lyria-4)
 - 2026-12-16 · [Google разрешил бесплатно использовать Gemini на Mac](https://scraimbled.github.io/news/301-google-razreshil-besplatno-ispolzovat-gemini-na-mac)
 - 2026-12-15 · [Походу, заклеивать вебку больше не поможет](https://scraimbled.github.io/news/300-pokhodu-zakleivat-vebku-bolshe-ne-pomozhet)
 - 2026-12-15 · [Минцифры планирует лимит на зарубежный трафик](https://scraimbled.github.io/news/299-mintsifry-planiruet-limit-na-zarubezhnyy-trafik)
@@ -27,12 +28,12 @@
 - 2026-12-12 · [Генерация видео кодом позволяет обходить цензуру](https://scraimbled.github.io/news/285-generatsiya-video-kodom-pozvolyaet-obkhodit-tsenzuru)
 - 2026-12-12 · [Alibaba выпустила Qwen-SVG для генерации контента кодом](https://scraimbled.github.io/news/284-alibaba-vypustila-qwen-svg-dlya-generatsii-kontenta-kodom)
 - 2026-12-12 · [Google представила новые движки Gemini Transcribe](https://scraimbled.github.io/news/283-google-predstavila-novye-dvizhki-gemini-transcribe)
-- 2026-12-12 · [OpenAI представила GPT-6.3 Astra с нативным звуком](https://scraimbled.github.io/news/282-openai-predstavila-gpt-6-3-astra-s-nativnym-zvukom)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-16 · [Google released the Lyria 4 music model](https://scraimbled.github.io/en/news/302-google-released-the-lyria-4-music-model)
 - 2026-12-16 · [Google allows free use of Gemini on Mac](https://scraimbled.github.io/en/news/301-google-allows-free-use-of-gemini-on-mac)
 - 2026-12-15 · [Looks like covering your webcam is useless now](https://scraimbled.github.io/en/news/300-looks-like-covering-your-webcam-is-useless-now)
 - 2026-12-15 · [Ministry plans limits on foreign traffic](https://scraimbled.github.io/en/news/299-ministry-plans-limits-on-foreign-traffic)
@@ -42,6 +43,5 @@
 - 2026-12-15 · [NeuroAPI added Uncensored tier for DeepSeek and Kimi](https://scraimbled.github.io/en/news/295-neuroapi-added-uncensored-tier-for-deepseek-and-kimi)
 - 2026-12-14 · [Altman teased agentic features for PC control](https://scraimbled.github.io/en/news/294-altman-teased-agentic-features-for-pc-control)
 - 2026-12-14 · [DeepSeek V4.1 Flash is now beating GPT-6.2 and Claude Opus 5.5 after a major update](https://scraimbled.github.io/en/news/293-deepseek-v4-1-flash-is-now-beating-gpt-6-2-and-claude-opus)
-- 2026-12-14 · [PyPI in Russia is slowly dying](https://scraimbled.github.io/en/news/292-pypi-in-russia-is-slowly-dying)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
