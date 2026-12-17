@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-17 · [Google выпустил Gemini Titanium, и мне стало не по себе](https://scraimbled.github.io/news/308-google-vypustil-gemini-titanium-i-mne-stalo-ne-po-sebe)
 - 2026-12-17 · [Google анонсировала Gemini Live 1 и Duplex 1](https://scraimbled.github.io/news/307-google-anonsirovala-gemini-live-1-i-duplex-1)
 - 2026-12-16 · [В Dots можно использовать Astra 6.3 без лимитов](https://scraimbled.github.io/news/306-v-dots-mozhno-ispolzovat-astra-6-3-bez-limitov)
 - 2026-12-16 · [Gemini Pro за 666 рублей на три месяца](https://scraimbled.github.io/news/305-gemini-pro-za-666-rubley-na-tri-mesyatsa)
@@ -27,12 +28,12 @@
 - 2026-12-14 · [Anthropic нашла математические слабости в шифровании](https://scraimbled.github.io/news/291-anthropic-nashla-matematicheskie-slabosti-v-shifrovanii)
 - 2026-12-14 · [OpenAI увеличила лимиты Astra в три раза для подписок](https://scraimbled.github.io/news/290-openai-uvelichila-limity-astra-v-tri-raza-dlya-podpisok)
 - 2026-12-13 · [GPT-6.3 восстанавливает рукописный текст по движению руки](https://scraimbled.github.io/news/289-gpt-6-3-vosstanavlivaet-rukopisnyy-tekst-po-dvizheniyu-ruki)
-- 2026-12-13 · [Google Nano Banana 3 дает точный контроль над редактированием](https://scraimbled.github.io/news/287-google-nano-banana-3-daet-tochnyy-kontrol-nad)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-17 · [Google dropped Gemini Titanium, and I'm a bit spooked](https://scraimbled.github.io/en/news/308-google-dropped-gemini-titanium-and-i-m-a-bit-spooked)
 - 2026-12-17 · [Google announced Gemini Live 1 and Duplex 1](https://scraimbled.github.io/en/news/307-google-announced-gemini-live-1-and-duplex-1)
 - 2026-12-16 · [Astra 6.3 can be used without limits in Dots](https://scraimbled.github.io/en/news/306-astra-6-3-can-be-used-without-limits-in-dots)
 - 2026-12-16 · [Gemini Pro for 666 rubles for three months](https://scraimbled.github.io/en/news/305-gemini-pro-for-666-rubles-for-three-months)
@@ -42,6 +43,5 @@
 - 2026-12-16 · [Google allows free use of Gemini on Mac](https://scraimbled.github.io/en/news/301-google-allows-free-use-of-gemini-on-mac)
 - 2026-12-15 · [Looks like covering your webcam is useless now](https://scraimbled.github.io/en/news/300-looks-like-covering-your-webcam-is-useless-now)
 - 2026-12-15 · [Ministry plans limits on foreign traffic](https://scraimbled.github.io/en/news/299-ministry-plans-limits-on-foreign-traffic)
-- 2026-12-15 · [OpenAI merges Chat and Work into one interface](https://scraimbled.github.io/en/news/298-openai-merges-chat-and-work-into-one-interface)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
