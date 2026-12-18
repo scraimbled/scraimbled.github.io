@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-18 · [Сервер mcp-open-fast-websearch дает агентам интернет](https://scraimbled.github.io/news/320-server-mcp-open-fast-websearch-daet-agentam-internet)
 - 2026-12-18 · [MOSS AI выпустила дешевый синтез речи MOSS-TTS-2.0](https://scraimbled.github.io/news/319-moss-ai-vypustila-deshevyy-sintez-rechi-moss-tts-2-0)
 - 2026-12-18 · [Google запретит автономным агентам доступ к рекламе](https://scraimbled.github.io/news/318-google-zapretit-avtonomnym-agentam-dostup-k-reklame)
 - 2026-12-18 · [Claude добавил голосовой ввод и синхронный перевод](https://scraimbled.github.io/news/317-claude-dobavil-golosovoy-vvod-i-sinkhronnyy-perevod)
@@ -27,12 +28,12 @@
 - 2026-12-16 · [Steelman Labs выпустила open-source замену агентам OpenAI](https://scraimbled.github.io/news/303-steelman-labs-vypustila-open-source-zamenu-agentam-openai)
 - 2026-12-16 · [Google выпустила музыкальную модель Lyria 4](https://scraimbled.github.io/news/302-google-vypustila-muzykalnuyu-model-lyria-4)
 - 2026-12-16 · [Google разрешил бесплатно использовать Gemini на Mac](https://scraimbled.github.io/news/301-google-razreshil-besplatno-ispolzovat-gemini-na-mac)
-- 2026-12-15 · [Походу, заклеивать вебку больше не поможет](https://scraimbled.github.io/news/300-pokhodu-zakleivat-vebku-bolshe-ne-pomozhet)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-18 · [mcp-open-fast-websearch server gives agents internet](https://scraimbled.github.io/en/news/320-mcp-open-fast-websearch-server-gives-agents-internet)
 - 2026-12-18 · [MOSS AI released cheap MOSS-TTS-2.0 speech synthesis](https://scraimbled.github.io/en/news/319-moss-ai-released-cheap-moss-tts-2-0-speech-synthesis)
 - 2026-12-18 · [Google will ban autonomous agents from ad platforms](https://scraimbled.github.io/en/news/318-google-will-ban-autonomous-agents-from-ad-platforms)
 - 2026-12-18 · [Claude added voice input and synchronous translation](https://scraimbled.github.io/en/news/317-claude-added-voice-input-and-synchronous-translation)
@@ -42,6 +43,5 @@
 - 2026-12-17 · [Mistral released NemoChonk Nano and Flash models](https://scraimbled.github.io/en/news/313-mistral-released-nemochonk-nano-and-flash-models)
 - 2026-12-17 · [Hidden useful feature found in Gemini subscription](https://scraimbled.github.io/en/news/312-hidden-useful-feature-found-in-gemini-subscription)
 - 2026-12-17 · [PixVerse V7 allows creating 60-second videos](https://scraimbled.github.io/en/news/311-pixverse-v7-allows-creating-60-second-videos)
-- 2026-12-17 · [Former Anthropic security lead claims safety issues with Claude](https://scraimbled.github.io/en/news/310-former-anthropic-security-lead-claims-safety-issues-with)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
