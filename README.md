@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-18 · [Anthropic блокирует аккаунты Claude при использовании VPN](https://scraimbled.github.io/news/314-anthropic-blokiruet-akkaunty-claude-pri-ispolzovanii-vpn)
 - 2026-12-18 · [Google может заблокировать проект из-за использования Gemini](https://scraimbled.github.io/news/315-google-mozhet-zablokirovat-proekt-iz-za-ispolzovaniya-gemini)
 - 2026-12-17 · [Mistral выпустила модели NemoChonk Nano и Flash](https://scraimbled.github.io/news/313-mistral-vypustila-modeli-nemochonk-nano-i-flash)
 - 2026-12-17 · [В подписке Gemini нашли скрытую полезную функцию](https://scraimbled.github.io/news/312-v-podpiske-gemini-nashli-skrytuyu-poleznuyu-funktsiyu)
@@ -27,12 +28,12 @@
 - 2026-12-15 · [OpenAI объединяет Chat и Work в одном интерфейсе](https://scraimbled.github.io/news/298-openai-obedinyaet-chat-i-work-v-odnom-interfeyse)
 - 2026-12-15 · [Google запускает Gemini Agent, и это выглядит люто](https://scraimbled.github.io/news/297-google-zapuskaet-gemini-agent-i-eto-vyglyadit-lyuto)
 - 2026-12-15 · [all-uncensored-ai ставит модели без цензуры оффлайн](https://scraimbled.github.io/news/296-all-uncensored-ai-stavit-modeli-bez-tsenzury-offlayn)
-- 2026-12-15 · [NeuroAPI добавила тариф Uncensored для DeepSeek и Kimi](https://scraimbled.github.io/news/295-neuroapi-dobavila-tarif-uncensored-dlya-deepseek-i-kimi)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-18 · [Anthropic bans Claude accounts when using VPN](https://scraimbled.github.io/en/news/314-anthropic-bans-claude-accounts-when-using-vpn)
 - 2026-12-18 · [Google can block projects due to Gemini usage](https://scraimbled.github.io/en/news/315-google-can-block-projects-due-to-gemini-usage)
 - 2026-12-17 · [Mistral released NemoChonk Nano and Flash models](https://scraimbled.github.io/en/news/313-mistral-released-nemochonk-nano-and-flash-models)
 - 2026-12-17 · [Hidden useful feature found in Gemini subscription](https://scraimbled.github.io/en/news/312-hidden-useful-feature-found-in-gemini-subscription)
@@ -42,6 +43,5 @@
 - 2026-12-17 · [Google dropped Gemini Titanium, and I'm a bit spooked](https://scraimbled.github.io/en/news/308-google-dropped-gemini-titanium-and-i-m-a-bit-spooked)
 - 2026-12-17 · [Google announced Gemini Live 1 and Duplex 1](https://scraimbled.github.io/en/news/307-google-announced-gemini-live-1-and-duplex-1)
 - 2026-12-16 · [Astra 6.3 can be used without limits in Dots](https://scraimbled.github.io/en/news/306-astra-6-3-can-be-used-without-limits-in-dots)
-- 2026-12-16 · [Gemini Pro for 666 rubles for three months](https://scraimbled.github.io/en/news/305-gemini-pro-for-666-rubles-for-three-months)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
