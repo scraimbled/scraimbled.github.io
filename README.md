@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-18 · [Claude добавил голосовой ввод и синхронный перевод](https://scraimbled.github.io/news/317-claude-dobavil-golosovoy-vvod-i-sinkhronnyy-perevod)
 - 2026-12-18 · [Lovable научился создавать нативные iOS и Android приложения](https://scraimbled.github.io/news/316-lovable-nauchilsya-sozdavat-nativnye-ios-i-android)
 - 2026-12-18 · [Anthropic блокирует аккаунты Claude при использовании VPN](https://scraimbled.github.io/news/314-anthropic-blokiruet-akkaunty-claude-pri-ispolzovanii-vpn)
 - 2026-12-18 · [Google может заблокировать проект из-за использования Gemini](https://scraimbled.github.io/news/315-google-mozhet-zablokirovat-proekt-iz-za-ispolzovaniya-gemini)
@@ -27,12 +28,12 @@
 - 2026-12-15 · [Походу, заклеивать вебку больше не поможет](https://scraimbled.github.io/news/300-pokhodu-zakleivat-vebku-bolshe-ne-pomozhet)
 - 2026-12-15 · [Минцифры планирует лимит на зарубежный трафик](https://scraimbled.github.io/news/299-mintsifry-planiruet-limit-na-zarubezhnyy-trafik)
 - 2026-12-15 · [OpenAI объединяет Chat и Work в одном интерфейсе](https://scraimbled.github.io/news/298-openai-obedinyaet-chat-i-work-v-odnom-interfeyse)
-- 2026-12-15 · [Google запускает Gemini Agent, и это выглядит люто](https://scraimbled.github.io/news/297-google-zapuskaet-gemini-agent-i-eto-vyglyadit-lyuto)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-18 · [Claude added voice input and synchronous translation](https://scraimbled.github.io/en/news/317-claude-added-voice-input-and-synchronous-translation)
 - 2026-12-18 · [Lovable can now create native iOS and Android apps](https://scraimbled.github.io/en/news/316-lovable-can-now-create-native-ios-and-android-apps)
 - 2026-12-18 · [Anthropic bans Claude accounts when using VPN](https://scraimbled.github.io/en/news/314-anthropic-bans-claude-accounts-when-using-vpn)
 - 2026-12-18 · [Google can block projects due to Gemini usage](https://scraimbled.github.io/en/news/315-google-can-block-projects-due-to-gemini-usage)
@@ -42,6 +43,5 @@
 - 2026-12-17 · [Former Anthropic security lead claims safety issues with Claude](https://scraimbled.github.io/en/news/310-former-anthropic-security-lead-claims-safety-issues-with)
 - 2026-12-17 · [Google allows disabling AI Overviews in school search](https://scraimbled.github.io/en/news/309-google-allows-disabling-ai-overviews-in-school-search)
 - 2026-12-17 · [Google dropped Gemini Titanium, and I'm a bit spooked](https://scraimbled.github.io/en/news/308-google-dropped-gemini-titanium-and-i-m-a-bit-spooked)
-- 2026-12-17 · [Google announced Gemini Live 1 and Duplex 1](https://scraimbled.github.io/en/news/307-google-announced-gemini-live-1-and-duplex-1)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
