@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-18 · [MOSS AI выпустила дешевый синтез речи MOSS-TTS-2.0](https://scraimbled.github.io/news/319-moss-ai-vypustila-deshevyy-sintez-rechi-moss-tts-2-0)
 - 2026-12-18 · [Google запретит автономным агентам доступ к рекламе](https://scraimbled.github.io/news/318-google-zapretit-avtonomnym-agentam-dostup-k-reklame)
 - 2026-12-18 · [Claude добавил голосовой ввод и синхронный перевод](https://scraimbled.github.io/news/317-claude-dobavil-golosovoy-vvod-i-sinkhronnyy-perevod)
 - 2026-12-18 · [Lovable научился создавать нативные iOS и Android приложения](https://scraimbled.github.io/news/316-lovable-nauchilsya-sozdavat-nativnye-ios-i-android)
@@ -27,12 +28,12 @@
 - 2026-12-16 · [Google выпустила музыкальную модель Lyria 4](https://scraimbled.github.io/news/302-google-vypustila-muzykalnuyu-model-lyria-4)
 - 2026-12-16 · [Google разрешил бесплатно использовать Gemini на Mac](https://scraimbled.github.io/news/301-google-razreshil-besplatno-ispolzovat-gemini-na-mac)
 - 2026-12-15 · [Походу, заклеивать вебку больше не поможет](https://scraimbled.github.io/news/300-pokhodu-zakleivat-vebku-bolshe-ne-pomozhet)
-- 2026-12-15 · [Минцифры планирует лимит на зарубежный трафик](https://scraimbled.github.io/news/299-mintsifry-planiruet-limit-na-zarubezhnyy-trafik)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-18 · [MOSS AI released cheap MOSS-TTS-2.0 speech synthesis](https://scraimbled.github.io/en/news/319-moss-ai-released-cheap-moss-tts-2-0-speech-synthesis)
 - 2026-12-18 · [Google will ban autonomous agents from ad platforms](https://scraimbled.github.io/en/news/318-google-will-ban-autonomous-agents-from-ad-platforms)
 - 2026-12-18 · [Claude added voice input and synchronous translation](https://scraimbled.github.io/en/news/317-claude-added-voice-input-and-synchronous-translation)
 - 2026-12-18 · [Lovable can now create native iOS and Android apps](https://scraimbled.github.io/en/news/316-lovable-can-now-create-native-ios-and-android-apps)
@@ -42,6 +43,5 @@
 - 2026-12-17 · [Hidden useful feature found in Gemini subscription](https://scraimbled.github.io/en/news/312-hidden-useful-feature-found-in-gemini-subscription)
 - 2026-12-17 · [PixVerse V7 allows creating 60-second videos](https://scraimbled.github.io/en/news/311-pixverse-v7-allows-creating-60-second-videos)
 - 2026-12-17 · [Former Anthropic security lead claims safety issues with Claude](https://scraimbled.github.io/en/news/310-former-anthropic-security-lead-claims-safety-issues-with)
-- 2026-12-17 · [Google allows disabling AI Overviews in school search](https://scraimbled.github.io/en/news/309-google-allows-disabling-ai-overviews-in-school-search)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
