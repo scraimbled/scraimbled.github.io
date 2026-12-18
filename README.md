@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-18 · [Google выпустила Gemini Helium с низкой ценой на токены](https://scraimbled.github.io/news/322-google-vypustila-gemini-helium-s-nizkoy-tsenoy-na-tokeny)
 - 2026-12-18 · [Google объединила чаты почту и календарь в одного агента](https://scraimbled.github.io/news/321-google-obedinila-chaty-pochtu-i-kalendar-v-odnogo-agenta)
 - 2026-12-18 · [Сервер mcp-open-fast-websearch дает агентам интернет](https://scraimbled.github.io/news/320-server-mcp-open-fast-websearch-daet-agentam-internet)
 - 2026-12-18 · [MOSS AI выпустила дешевый синтез речи MOSS-TTS-2.0](https://scraimbled.github.io/news/319-moss-ai-vypustila-deshevyy-sintez-rechi-moss-tts-2-0)
@@ -27,12 +28,12 @@
 - 2026-12-16 · [Gemini Pro за 666 рублей на три месяца](https://scraimbled.github.io/news/305-gemini-pro-za-666-rubley-na-tri-mesyatsa)
 - 2026-12-16 · [GPT-6.3 теперь видит ваши пароли через камеру](https://scraimbled.github.io/news/304-gpt-6-3-teper-vidit-vashi-paroli-cherez-kameru)
 - 2026-12-16 · [Steelman Labs выпустила open-source замену агентам OpenAI](https://scraimbled.github.io/news/303-steelman-labs-vypustila-open-source-zamenu-agentam-openai)
-- 2026-12-16 · [Google выпустила музыкальную модель Lyria 4](https://scraimbled.github.io/news/302-google-vypustila-muzykalnuyu-model-lyria-4)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-18 · [Google released Gemini Helium with low token prices](https://scraimbled.github.io/en/news/322-google-released-gemini-helium-with-low-token-prices)
 - 2026-12-18 · [Google integrated chats mail and calendar into one agent](https://scraimbled.github.io/en/news/321-google-integrated-chats-mail-and-calendar-into-one-agent)
 - 2026-12-18 · [mcp-open-fast-websearch server gives agents internet](https://scraimbled.github.io/en/news/320-mcp-open-fast-websearch-server-gives-agents-internet)
 - 2026-12-18 · [MOSS AI released cheap MOSS-TTS-2.0 speech synthesis](https://scraimbled.github.io/en/news/319-moss-ai-released-cheap-moss-tts-2-0-speech-synthesis)
@@ -42,6 +43,5 @@
 - 2026-12-18 · [Anthropic bans Claude accounts when using VPN](https://scraimbled.github.io/en/news/314-anthropic-bans-claude-accounts-when-using-vpn)
 - 2026-12-18 · [Google can block projects due to Gemini usage](https://scraimbled.github.io/en/news/315-google-can-block-projects-due-to-gemini-usage)
 - 2026-12-17 · [Mistral released NemoChonk Nano and Flash models](https://scraimbled.github.io/en/news/313-mistral-released-nemochonk-nano-and-flash-models)
-- 2026-12-17 · [Hidden useful feature found in Gemini subscription](https://scraimbled.github.io/en/news/312-hidden-useful-feature-found-in-gemini-subscription)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
