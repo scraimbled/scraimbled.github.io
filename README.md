@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-19 · [Gemini Titanium воссоздала софт на 99,05% без доступа к коду](https://scraimbled.github.io/news/324-gemini-titanium-vossozdala-soft-na-99-05-bez-dostupa-k-kodu)
 - 2026-12-19 · [OpenAI запустила Skydive на Windows с бесплатным доступом](https://scraimbled.github.io/news/323-openai-zapustila-skydive-na-windows-s-besplatnym-dostupom)
 - 2026-12-18 · [Google выпустила Gemini Helium с низкой ценой на токены](https://scraimbled.github.io/news/322-google-vypustila-gemini-helium-s-nizkoy-tsenoy-na-tokeny)
 - 2026-12-18 · [Google объединила чаты почту и календарь в одного агента](https://scraimbled.github.io/news/321-google-obedinila-chaty-pochtu-i-kalendar-v-odnogo-agenta)
@@ -27,12 +28,12 @@
 - 2026-12-17 · [Google анонсировала Gemini Live 1 и Duplex 1](https://scraimbled.github.io/news/307-google-anonsirovala-gemini-live-1-i-duplex-1)
 - 2026-12-16 · [В Dots можно использовать Astra 6.3 без лимитов](https://scraimbled.github.io/news/306-v-dots-mozhno-ispolzovat-astra-6-3-bez-limitov)
 - 2026-12-16 · [Gemini Pro за 666 рублей на три месяца](https://scraimbled.github.io/news/305-gemini-pro-za-666-rubley-na-tri-mesyatsa)
-- 2026-12-16 · [GPT-6.3 теперь видит ваши пароли через камеру](https://scraimbled.github.io/news/304-gpt-6-3-teper-vidit-vashi-paroli-cherez-kameru)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-19 · [Gemini Titanium replicated software 99.05% without code access](https://scraimbled.github.io/en/news/324-gemini-titanium-replicated-software-99-05-without-code)
 - 2026-12-19 · [OpenAI launched Skydive on Windows with free access](https://scraimbled.github.io/en/news/323-openai-launched-skydive-on-windows-with-free-access)
 - 2026-12-18 · [Google released Gemini Helium with low token prices](https://scraimbled.github.io/en/news/322-google-released-gemini-helium-with-low-token-prices)
 - 2026-12-18 · [Google integrated chats mail and calendar into one agent](https://scraimbled.github.io/en/news/321-google-integrated-chats-mail-and-calendar-into-one-agent)
@@ -42,6 +43,5 @@
 - 2026-12-18 · [Claude added voice input and synchronous translation](https://scraimbled.github.io/en/news/317-claude-added-voice-input-and-synchronous-translation)
 - 2026-12-18 · [Lovable can now create native iOS and Android apps](https://scraimbled.github.io/en/news/316-lovable-can-now-create-native-ios-and-android-apps)
 - 2026-12-18 · [Anthropic bans Claude accounts when using VPN](https://scraimbled.github.io/en/news/314-anthropic-bans-claude-accounts-when-using-vpn)
-- 2026-12-18 · [Google can block projects due to Gemini usage](https://scraimbled.github.io/en/news/315-google-can-block-projects-due-to-gemini-usage)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
