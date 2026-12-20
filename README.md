@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-20 · [Способ верификации ChatGPT и Claude через виртуальные номера](https://scraimbled.github.io/news/330-sposob-verifikatsii-chatgpt-i-claude-cherez-virtualnye)
 - 2026-12-20 · [OpenAI заявила о решении гипотезы Бёрча — Свиннертона](https://scraimbled.github.io/news/329-openai-zayavila-o-reshenii-gipotezy-bercha-svinnertona)
 - 2026-12-20 · [Character AI продали вместе с базой интимных чатов](https://scraimbled.github.io/news/328-character-ai-prodali-vmeste-s-bazoy-intimnykh-chatov)
 - 2026-12-19 · [Seedance 2.6 в API: видео 4K на fal.ai стоит $60](https://scraimbled.github.io/news/327-seedance-2-6-v-api-video-4k-na-fal-ai-stoit-60)
@@ -27,12 +28,12 @@
 - 2026-12-17 · [Mistral выпустила модели NemoChonk Nano и Flash](https://scraimbled.github.io/news/313-mistral-vypustila-modeli-nemochonk-nano-i-flash)
 - 2026-12-17 · [В подписке Gemini нашли скрытую полезную функцию](https://scraimbled.github.io/news/312-v-podpiske-gemini-nashli-skrytuyu-poleznuyu-funktsiyu)
 - 2026-12-17 · [PixVerse V7 позволяет создавать 60-секундные видео](https://scraimbled.github.io/news/311-pixverse-v7-pozvolyaet-sozdavat-60-sekundnye-video)
-- 2026-12-17 · [Бывший глава безопасности Anthropic заявил о проблемах с Claude](https://scraimbled.github.io/news/310-byvshiy-glava-bezopasnosti-anthropic-zayavil-o-problemakh-s)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-20 · [Way to verify ChatGPT and Claude using virtual numbers](https://scraimbled.github.io/en/news/330-way-to-verify-chatgpt-and-claude-using-virtual-numbers)
 - 2026-12-20 · [OpenAI claims to solve Birch and Swinnerton-Dyer](https://scraimbled.github.io/en/news/329-openai-claims-to-solve-birch-and-swinnerton-dyer)
 - 2026-12-20 · [Character AI sold with its database of intimate chats](https://scraimbled.github.io/en/news/328-character-ai-sold-with-its-database-of-intimate-chats)
 - 2026-12-19 · [Seedance 2.6 in API: 4K video on fal.ai costs $60](https://scraimbled.github.io/en/news/327-seedance-2-6-in-api-4k-video-on-fal-ai-costs-60)
@@ -42,6 +43,5 @@
 - 2026-12-19 · [OpenAI launched Skydive on Windows with free access](https://scraimbled.github.io/en/news/323-openai-launched-skydive-on-windows-with-free-access)
 - 2026-12-18 · [Google released Gemini Helium with low token prices](https://scraimbled.github.io/en/news/322-google-released-gemini-helium-with-low-token-prices)
 - 2026-12-18 · [Google integrated chats mail and calendar into one agent](https://scraimbled.github.io/en/news/321-google-integrated-chats-mail-and-calendar-into-one-agent)
-- 2026-12-18 · [mcp-open-fast-websearch server gives agents internet](https://scraimbled.github.io/en/news/320-mcp-open-fast-websearch-server-gives-agents-internet)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
