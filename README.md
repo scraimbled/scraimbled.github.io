@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-20 · [Character AI продали вместе с базой интимных чатов](https://scraimbled.github.io/news/328-character-ai-prodali-vmeste-s-bazoy-intimnykh-chatov)
 - 2026-12-19 · [Seedance 2.6 в API: видео 4K на fal.ai стоит $60](https://scraimbled.github.io/news/327-seedance-2-6-v-api-video-4k-na-fal-ai-stoit-60)
 - 2026-12-19 · [OpenAI увеличивает лимиты на Codex для всех пользователей](https://scraimbled.github.io/news/326-openai-uvelichivaet-limity-na-codex-dlya-vsekh-polzovateley)
 - 2026-12-19 · [Claude Opus ограничит знания об архитектурах](https://scraimbled.github.io/news/325-claude-opus-ogranichit-znaniya-ob-arkhitekturakh)
@@ -27,12 +28,12 @@
 - 2026-12-17 · [PixVerse V7 позволяет создавать 60-секундные видео](https://scraimbled.github.io/news/311-pixverse-v7-pozvolyaet-sozdavat-60-sekundnye-video)
 - 2026-12-17 · [Бывший глава безопасности Anthropic заявил о проблемах с Claude](https://scraimbled.github.io/news/310-byvshiy-glava-bezopasnosti-anthropic-zayavil-o-problemakh-s)
 - 2026-12-17 · [Google разрешил отключать AI Overviews в поиске для школ](https://scraimbled.github.io/news/309-google-razreshil-otklyuchat-ai-overviews-v-poiske-dlya-shkol)
-- 2026-12-17 · [Google выпустил Gemini Titanium, и мне стало не по себе](https://scraimbled.github.io/news/308-google-vypustil-gemini-titanium-i-mne-stalo-ne-po-sebe)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-20 · [Character AI sold with its database of intimate chats](https://scraimbled.github.io/en/news/328-character-ai-sold-with-its-database-of-intimate-chats)
 - 2026-12-19 · [Seedance 2.6 in API: 4K video on fal.ai costs $60](https://scraimbled.github.io/en/news/327-seedance-2-6-in-api-4k-video-on-fal-ai-costs-60)
 - 2026-12-19 · [OpenAI increases Codex limits for all users](https://scraimbled.github.io/en/news/326-openai-increases-codex-limits-for-all-users)
 - 2026-12-19 · [Claude Opus will restrict architecture knowledge](https://scraimbled.github.io/en/news/325-claude-opus-will-restrict-architecture-knowledge)
@@ -42,6 +43,5 @@
 - 2026-12-18 · [Google integrated chats mail and calendar into one agent](https://scraimbled.github.io/en/news/321-google-integrated-chats-mail-and-calendar-into-one-agent)
 - 2026-12-18 · [mcp-open-fast-websearch server gives agents internet](https://scraimbled.github.io/en/news/320-mcp-open-fast-websearch-server-gives-agents-internet)
 - 2026-12-18 · [MOSS AI released cheap MOSS-TTS-2.0 speech synthesis](https://scraimbled.github.io/en/news/319-moss-ai-released-cheap-moss-tts-2-0-speech-synthesis)
-- 2026-12-18 · [Google will ban autonomous agents from ad platforms](https://scraimbled.github.io/en/news/318-google-will-ban-autonomous-agents-from-ad-platforms)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
