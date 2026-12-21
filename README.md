@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-21 · [Provod.ai позволяет обходить бан в Claude Code](https://scraimbled.github.io/news/335-provod-ai-pozvolyaet-obkhodit-ban-v-claude-code)
 - 2026-12-21 · [OpenAI создала модель EIM1 и обучила дочернюю модель](https://scraimbled.github.io/news/334-openai-sozdala-model-eim1-i-obuchila-dochernyuyu-model)
 - 2026-12-20 · [OpenAI решила третью из семи задач тысячелетия](https://scraimbled.github.io/news/332-openai-reshila-tretyu-iz-semi-zadach-tysyacheletiya)
 - 2026-12-20 · [OpenAI обучила модели писать код для нового чипа](https://scraimbled.github.io/news/331-openai-obuchila-modeli-pisat-kod-dlya-novogo-chipa)
@@ -27,12 +28,12 @@
 - 2026-12-18 · [Claude добавил голосовой ввод и синхронный перевод](https://scraimbled.github.io/news/317-claude-dobavil-golosovoy-vvod-i-sinkhronnyy-perevod)
 - 2026-12-18 · [Lovable научился создавать нативные iOS и Android приложения](https://scraimbled.github.io/news/316-lovable-nauchilsya-sozdavat-nativnye-ios-i-android)
 - 2026-12-18 · [Anthropic блокирует аккаунты Claude при использовании VPN](https://scraimbled.github.io/news/314-anthropic-blokiruet-akkaunty-claude-pri-ispolzovanii-vpn)
-- 2026-12-18 · [Google может заблокировать проект из-за использования Gemini](https://scraimbled.github.io/news/315-google-mozhet-zablokirovat-proekt-iz-za-ispolzovaniya-gemini)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-21 · [Provod.ai allows bypassing Claude Code bans](https://scraimbled.github.io/en/news/335-provod-ai-allows-bypassing-claude-code-bans)
 - 2026-12-21 · [OpenAI created EIM1 model and trained a daughter model](https://scraimbled.github.io/en/news/334-openai-created-eim1-model-and-trained-a-daughter-model)
 - 2026-12-20 · [OpenAI solved the third of seven Millennium Prize Problems](https://scraimbled.github.io/en/news/332-openai-solved-the-third-of-seven-millennium-prize-problems)
 - 2026-12-20 · [OpenAI trained models to write code for a new chip](https://scraimbled.github.io/en/news/331-openai-trained-models-to-write-code-for-a-new-chip)
@@ -42,6 +43,5 @@
 - 2026-12-19 · [Seedance 2.6 in API: 4K video on fal.ai costs $60](https://scraimbled.github.io/en/news/327-seedance-2-6-in-api-4k-video-on-fal-ai-costs-60)
 - 2026-12-19 · [OpenAI increases Codex limits for all users](https://scraimbled.github.io/en/news/326-openai-increases-codex-limits-for-all-users)
 - 2026-12-19 · [Claude Opus will restrict architecture knowledge](https://scraimbled.github.io/en/news/325-claude-opus-will-restrict-architecture-knowledge)
-- 2026-12-19 · [Gemini Titanium replicated software 99.05% without code access](https://scraimbled.github.io/en/news/324-gemini-titanium-replicated-software-99-05-without-code)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
