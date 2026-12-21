@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-21 · [Muse Glimmer 1.5 30B теперь можно запускать локально](https://scraimbled.github.io/news/336-muse-glimmer-1-5-30b-teper-mozhno-zapuskat-lokalno)
 - 2026-12-21 · [Provod.ai позволяет обходить бан в Claude Code](https://scraimbled.github.io/news/335-provod-ai-pozvolyaet-obkhodit-ban-v-claude-code)
 - 2026-12-21 · [OpenAI создала модель EIM1 и обучила дочернюю модель](https://scraimbled.github.io/news/334-openai-sozdala-model-eim1-i-obuchila-dochernyuyu-model)
 - 2026-12-20 · [OpenAI решила третью из семи задач тысячелетия](https://scraimbled.github.io/news/332-openai-reshila-tretyu-iz-semi-zadach-tysyacheletiya)
@@ -27,12 +28,12 @@
 - 2026-12-18 · [Google запретит автономным агентам доступ к рекламе](https://scraimbled.github.io/news/318-google-zapretit-avtonomnym-agentam-dostup-k-reklame)
 - 2026-12-18 · [Claude добавил голосовой ввод и синхронный перевод](https://scraimbled.github.io/news/317-claude-dobavil-golosovoy-vvod-i-sinkhronnyy-perevod)
 - 2026-12-18 · [Lovable научился создавать нативные iOS и Android приложения](https://scraimbled.github.io/news/316-lovable-nauchilsya-sozdavat-nativnye-ios-i-android)
-- 2026-12-18 · [Anthropic блокирует аккаунты Claude при использовании VPN](https://scraimbled.github.io/news/314-anthropic-blokiruet-akkaunty-claude-pri-ispolzovanii-vpn)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-21 · [Muse Glimmer 1.5 30B can now be run locally](https://scraimbled.github.io/en/news/336-muse-glimmer-1-5-30b-can-now-be-run-locally)
 - 2026-12-21 · [Provod.ai allows bypassing Claude Code bans](https://scraimbled.github.io/en/news/335-provod-ai-allows-bypassing-claude-code-bans)
 - 2026-12-21 · [OpenAI created EIM1 model and trained a daughter model](https://scraimbled.github.io/en/news/334-openai-created-eim1-model-and-trained-a-daughter-model)
 - 2026-12-20 · [OpenAI solved the third of seven Millennium Prize Problems](https://scraimbled.github.io/en/news/332-openai-solved-the-third-of-seven-millennium-prize-problems)
@@ -42,6 +43,5 @@
 - 2026-12-20 · [Character AI sold with its database of intimate chats](https://scraimbled.github.io/en/news/328-character-ai-sold-with-its-database-of-intimate-chats)
 - 2026-12-19 · [Seedance 2.6 in API: 4K video on fal.ai costs $60](https://scraimbled.github.io/en/news/327-seedance-2-6-in-api-4k-video-on-fal-ai-costs-60)
 - 2026-12-19 · [OpenAI increases Codex limits for all users](https://scraimbled.github.io/en/news/326-openai-increases-codex-limits-for-all-users)
-- 2026-12-19 · [Claude Opus will restrict architecture knowledge](https://scraimbled.github.io/en/news/325-claude-opus-will-restrict-architecture-knowledge)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
