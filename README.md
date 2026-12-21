@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-21 · [DeepSeek переходит на оплату за токены с учетом размышлений](https://scraimbled.github.io/news/338-deepseek-perekhodit-na-oplatu-za-tokeny-s-uchetom)
 - 2026-12-21 · [OpenAI готовит систему лояльности Persimmon](https://scraimbled.github.io/news/337-openai-gotovit-sistemu-loyalnosti-persimmon)
 - 2026-12-21 · [Muse Glimmer 1.5 30B теперь можно запускать локально](https://scraimbled.github.io/news/336-muse-glimmer-1-5-30b-teper-mozhno-zapuskat-lokalno)
 - 2026-12-21 · [Provod.ai позволяет обходить бан в Claude Code](https://scraimbled.github.io/news/335-provod-ai-pozvolyaet-obkhodit-ban-v-claude-code)
@@ -27,12 +28,12 @@
 - 2026-12-18 · [Сервер mcp-open-fast-websearch дает агентам интернет](https://scraimbled.github.io/news/320-server-mcp-open-fast-websearch-daet-agentam-internet)
 - 2026-12-18 · [MOSS AI выпустила дешевый синтез речи MOSS-TTS-2.0](https://scraimbled.github.io/news/319-moss-ai-vypustila-deshevyy-sintez-rechi-moss-tts-2-0)
 - 2026-12-18 · [Google запретит автономным агентам доступ к рекламе](https://scraimbled.github.io/news/318-google-zapretit-avtonomnym-agentam-dostup-k-reklame)
-- 2026-12-18 · [Claude добавил голосовой ввод и синхронный перевод](https://scraimbled.github.io/news/317-claude-dobavil-golosovoy-vvod-i-sinkhronnyy-perevod)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-21 · [DeepSeek switches to per-token billing including reasoning](https://scraimbled.github.io/en/news/338-deepseek-switches-to-per-token-billing-including-reasoning)
 - 2026-12-21 · [OpenAI is developing Persimmon loyalty program](https://scraimbled.github.io/en/news/337-openai-is-developing-persimmon-loyalty-program)
 - 2026-12-21 · [Muse Glimmer 1.5 30B can now be run locally](https://scraimbled.github.io/en/news/336-muse-glimmer-1-5-30b-can-now-be-run-locally)
 - 2026-12-21 · [Provod.ai allows bypassing Claude Code bans](https://scraimbled.github.io/en/news/335-provod-ai-allows-bypassing-claude-code-bans)
@@ -42,6 +43,5 @@
 - 2026-12-20 · [Way to verify ChatGPT and Claude using virtual numbers](https://scraimbled.github.io/en/news/330-way-to-verify-chatgpt-and-claude-using-virtual-numbers)
 - 2026-12-20 · [OpenAI claims to solve Birch and Swinnerton-Dyer](https://scraimbled.github.io/en/news/329-openai-claims-to-solve-birch-and-swinnerton-dyer)
 - 2026-12-20 · [Character AI sold with its database of intimate chats](https://scraimbled.github.io/en/news/328-character-ai-sold-with-its-database-of-intimate-chats)
-- 2026-12-19 · [Seedance 2.6 in API: 4K video on fal.ai costs $60](https://scraimbled.github.io/en/news/327-seedance-2-6-in-api-4k-video-on-fal-ai-costs-60)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
