@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-22 · [Anthropic раздают халяву, и это немного пугает](https://scraimbled.github.io/news/340-anthropic-razdayut-khalyavu-i-eto-nemnogo-pugaet)
 - 2026-12-21 · [Claude может забанить за вопросы о жене главы Anthropic](https://scraimbled.github.io/news/339-claude-mozhet-zabanit-za-voprosy-o-zhene-glavy-anthropic)
 - 2026-12-21 · [DeepSeek переходит на оплату за токены с учетом размышлений](https://scraimbled.github.io/news/338-deepseek-perekhodit-na-oplatu-za-tokeny-s-uchetom)
 - 2026-12-21 · [OpenAI готовит систему лояльности Persimmon](https://scraimbled.github.io/news/337-openai-gotovit-sistemu-loyalnosti-persimmon)
@@ -27,12 +28,12 @@
 - 2026-12-18 · [Google выпустила Gemini Helium с низкой ценой на токены](https://scraimbled.github.io/news/322-google-vypustila-gemini-helium-s-nizkoy-tsenoy-na-tokeny)
 - 2026-12-18 · [Google объединила чаты почту и календарь в одного агента](https://scraimbled.github.io/news/321-google-obedinila-chaty-pochtu-i-kalendar-v-odnogo-agenta)
 - 2026-12-18 · [Сервер mcp-open-fast-websearch дает агентам интернет](https://scraimbled.github.io/news/320-server-mcp-open-fast-websearch-daet-agentam-internet)
-- 2026-12-18 · [MOSS AI выпустила дешевый синтез речи MOSS-TTS-2.0](https://scraimbled.github.io/news/319-moss-ai-vypustila-deshevyy-sintez-rechi-moss-tts-2-0)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-22 · [Anthropic is giving away freebies, and it's a bit scary](https://scraimbled.github.io/en/news/340-anthropic-is-giving-away-freebies-and-it-s-a-bit-scary)
 - 2026-12-21 · [Claude might ban users for questions about Anthropic CEO's wife](https://scraimbled.github.io/en/news/339-claude-might-ban-users-for-questions-about-anthropic-ceo-s)
 - 2026-12-21 · [DeepSeek switches to per-token billing including reasoning](https://scraimbled.github.io/en/news/338-deepseek-switches-to-per-token-billing-including-reasoning)
 - 2026-12-21 · [OpenAI is developing Persimmon loyalty program](https://scraimbled.github.io/en/news/337-openai-is-developing-persimmon-loyalty-program)
@@ -42,6 +43,5 @@
 - 2026-12-20 · [OpenAI solved the third of seven Millennium Prize Problems](https://scraimbled.github.io/en/news/332-openai-solved-the-third-of-seven-millennium-prize-problems)
 - 2026-12-20 · [OpenAI trained models to write code for a new chip](https://scraimbled.github.io/en/news/331-openai-trained-models-to-write-code-for-a-new-chip)
 - 2026-12-20 · [Way to verify ChatGPT and Claude using virtual numbers](https://scraimbled.github.io/en/news/330-way-to-verify-chatgpt-and-claude-using-virtual-numbers)
-- 2026-12-20 · [OpenAI claims to solve Birch and Swinnerton-Dyer](https://scraimbled.github.io/en/news/329-openai-claims-to-solve-birch-and-swinnerton-dyer)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
