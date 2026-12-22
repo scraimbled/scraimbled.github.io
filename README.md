@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-22 · [В США закручивают гайки по экспорту AI-чипов](https://scraimbled.github.io/news/344-v-ssha-zakruchivayut-gayki-po-eksportu-ai-chipov)
 - 2026-12-22 · [Kimi представила модель K3.2 Flash с контекстом 1 млн токенов](https://scraimbled.github.io/news/343-kimi-predstavila-model-k3-2-flash-s-kontekstom-1-mln-tokenov)
 - 2026-12-22 · [Anthropic выпустила Opus 5.6 и Sonnet 5.6 с новыми лимитами](https://scraimbled.github.io/news/341-anthropic-vypustila-opus-5-6-i-sonnet-5-6-s-novymi-limitami)
 - 2026-12-22 · [Anthropic раздают халяву, и это немного пугает](https://scraimbled.github.io/news/340-anthropic-razdayut-khalyavu-i-eto-nemnogo-pugaet)
@@ -27,12 +28,12 @@
 - 2026-12-19 · [Claude Opus ограничит знания об архитектурах](https://scraimbled.github.io/news/325-claude-opus-ogranichit-znaniya-ob-arkhitekturakh)
 - 2026-12-19 · [Gemini Titanium воссоздала софт на 99,05% без доступа к коду](https://scraimbled.github.io/news/324-gemini-titanium-vossozdala-soft-na-99-05-bez-dostupa-k-kodu)
 - 2026-12-19 · [OpenAI запустила Skydive на Windows с бесплатным доступом](https://scraimbled.github.io/news/323-openai-zapustila-skydive-na-windows-s-besplatnym-dostupom)
-- 2026-12-18 · [Google выпустила Gemini Helium с низкой ценой на токены](https://scraimbled.github.io/news/322-google-vypustila-gemini-helium-s-nizkoy-tsenoy-na-tokeny)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-22 · [US is tightening the screws on AI chip exports](https://scraimbled.github.io/en/news/344-us-is-tightening-the-screws-on-ai-chip-exports)
 - 2026-12-22 · [Kimi released K3.2 Flash model with 1M context window](https://scraimbled.github.io/en/news/343-kimi-released-k3-2-flash-model-with-1m-context-window)
 - 2026-12-22 · [Anthropic released Opus 5.6 and Sonnet 5.6 with new limits](https://scraimbled.github.io/en/news/341-anthropic-released-opus-5-6-and-sonnet-5-6-with-new-limits)
 - 2026-12-22 · [Anthropic is giving away freebies, and it's a bit scary](https://scraimbled.github.io/en/news/340-anthropic-is-giving-away-freebies-and-it-s-a-bit-scary)
@@ -42,6 +43,5 @@
 - 2026-12-21 · [Muse Glimmer 1.5 30B can now be run locally](https://scraimbled.github.io/en/news/336-muse-glimmer-1-5-30b-can-now-be-run-locally)
 - 2026-12-21 · [Provod.ai allows bypassing Claude Code bans](https://scraimbled.github.io/en/news/335-provod-ai-allows-bypassing-claude-code-bans)
 - 2026-12-21 · [OpenAI created EIM1 model and trained a daughter model](https://scraimbled.github.io/en/news/334-openai-created-eim1-model-and-trained-a-daughter-model)
-- 2026-12-20 · [OpenAI solved the third of seven Millennium Prize Problems](https://scraimbled.github.io/en/news/332-openai-solved-the-third-of-seven-millennium-prize-problems)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
