@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-23 · [Z.ai выпустила GLM-5.4 с открытыми весами и 754 млрд параметров](https://scraimbled.github.io/news/351-z-ai-vypustila-glm-5-4-s-otkrytymi-vesami-i-754-mlrd)
 - 2026-12-23 · [МЕТР проверила контроль над агентами Anthropic, и там не всё чисто](https://scraimbled.github.io/news/350-metr-proverila-kontrol-nad-agentami-anthropic-i-tam-ne-vse)
 - 2026-12-23 · [OpenAI анонсировали GPT-Ada, но доступа к ней пока не будет](https://scraimbled.github.io/news/349-openai-anonsirovali-gpt-ada-no-dostupa-k-ney-poka-ne-budet)
 - 2026-12-23 · [OpenAI представила GPT-6.3 Astra для финансовых сервисов](https://scraimbled.github.io/news/348-openai-predstavila-gpt-6-3-astra-dlya-finansovykh-servisov)
@@ -27,12 +28,12 @@
 - 2026-12-20 · [OpenAI обучила модели писать код для нового чипа](https://scraimbled.github.io/news/331-openai-obuchila-modeli-pisat-kod-dlya-novogo-chipa)
 - 2026-12-20 · [Способ верификации ChatGPT и Claude через виртуальные номера](https://scraimbled.github.io/news/330-sposob-verifikatsii-chatgpt-i-claude-cherez-virtualnye)
 - 2026-12-20 · [OpenAI заявила о решении гипотезы Бёрча — Свиннертона](https://scraimbled.github.io/news/329-openai-zayavila-o-reshenii-gipotezy-bercha-svinnertona)
-- 2026-12-20 · [Character AI продали вместе с базой интимных чатов](https://scraimbled.github.io/news/328-character-ai-prodali-vmeste-s-bazoy-intimnykh-chatov)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-23 · [Z.ai released GLM-5.4 with open weights and 754B parameters](https://scraimbled.github.io/en/news/351-z-ai-released-glm-5-4-with-open-weights-and-754b-parameters)
 - 2026-12-23 · [METR audited Anthropic's AI control and found some issues](https://scraimbled.github.io/en/news/350-metr-audited-anthropic-s-ai-control-and-found-some-issues)
 - 2026-12-23 · [OpenAI announced GPT-Ada, but there is no access to it yet](https://scraimbled.github.io/en/news/349-openai-announced-gpt-ada-but-there-is-no-access-to-it-yet)
 - 2026-12-23 · [OpenAI introduced GPT-6.3 Astra for financial services](https://scraimbled.github.io/en/news/348-openai-introduced-gpt-6-3-astra-for-financial-services)
@@ -42,6 +43,5 @@
 - 2026-12-22 · [Kimi released K3.2 Flash model with 1M context window](https://scraimbled.github.io/en/news/343-kimi-released-k3-2-flash-model-with-1m-context-window)
 - 2026-12-22 · [Anthropic released Opus 5.6 and Sonnet 5.6 with new limits](https://scraimbled.github.io/en/news/341-anthropic-released-opus-5-6-and-sonnet-5-6-with-new-limits)
 - 2026-12-22 · [Anthropic is giving away freebies, and it's a bit scary](https://scraimbled.github.io/en/news/340-anthropic-is-giving-away-freebies-and-it-s-a-bit-scary)
-- 2026-12-21 · [Claude might ban users for questions about Anthropic CEO's wife](https://scraimbled.github.io/en/news/339-claude-might-ban-users-for-questions-about-anthropic-ceo-s)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
