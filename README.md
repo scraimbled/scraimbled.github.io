@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-23 · [OpenAI представила GPT-6.3 Astra для финансовых сервисов](https://scraimbled.github.io/news/348-openai-predstavila-gpt-6-3-astra-dlya-finansovykh-servisov)
 - 2026-12-23 · [NVIDIA представила ИИ-агента NOCA для управления компьютером](https://scraimbled.github.io/news/347-nvidia-predstavila-ii-agenta-noca-dlya-upravleniya)
 - 2026-12-22 · [Anthropic удвоила лимиты на использование Opus 5.6](https://scraimbled.github.io/news/345-anthropic-udvoila-limity-na-ispolzovanie-opus-5-6)
 - 2026-12-22 · [В США закручивают гайки по экспорту AI-чипов](https://scraimbled.github.io/news/344-v-ssha-zakruchivayut-gayki-po-eksportu-ai-chipov)
@@ -27,12 +28,12 @@
 - 2026-12-20 · [Character AI продали вместе с базой интимных чатов](https://scraimbled.github.io/news/328-character-ai-prodali-vmeste-s-bazoy-intimnykh-chatov)
 - 2026-12-19 · [Seedance 2.6 в API: видео 4K на fal.ai стоит $60](https://scraimbled.github.io/news/327-seedance-2-6-v-api-video-4k-na-fal-ai-stoit-60)
 - 2026-12-19 · [OpenAI увеличивает лимиты на Codex для всех пользователей](https://scraimbled.github.io/news/326-openai-uvelichivaet-limity-na-codex-dlya-vsekh-polzovateley)
-- 2026-12-19 · [Claude Opus ограничит знания об архитектурах](https://scraimbled.github.io/news/325-claude-opus-ogranichit-znaniya-ob-arkhitekturakh)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-23 · [OpenAI introduced GPT-6.3 Astra for financial services](https://scraimbled.github.io/en/news/348-openai-introduced-gpt-6-3-astra-for-financial-services)
 - 2026-12-23 · [NVIDIA released NOCA AI agent for computer control](https://scraimbled.github.io/en/news/347-nvidia-released-noca-ai-agent-for-computer-control)
 - 2026-12-22 · [Anthropic doubled usage limits for Opus 5.6](https://scraimbled.github.io/en/news/345-anthropic-doubled-usage-limits-for-opus-5-6)
 - 2026-12-22 · [US is tightening the screws on AI chip exports](https://scraimbled.github.io/en/news/344-us-is-tightening-the-screws-on-ai-chip-exports)
@@ -42,6 +43,5 @@
 - 2026-12-21 · [Claude might ban users for questions about Anthropic CEO's wife](https://scraimbled.github.io/en/news/339-claude-might-ban-users-for-questions-about-anthropic-ceo-s)
 - 2026-12-21 · [DeepSeek switches to per-token billing including reasoning](https://scraimbled.github.io/en/news/338-deepseek-switches-to-per-token-billing-including-reasoning)
 - 2026-12-21 · [OpenAI is developing Persimmon loyalty program](https://scraimbled.github.io/en/news/337-openai-is-developing-persimmon-loyalty-program)
-- 2026-12-21 · [Muse Glimmer 1.5 30B can now be run locally](https://scraimbled.github.io/en/news/336-muse-glimmer-1-5-30b-can-now-be-run-locally)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
