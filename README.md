@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-23 · [NVIDIA представила ИИ-агента NOCA для управления компьютером](https://scraimbled.github.io/news/347-nvidia-predstavila-ii-agenta-noca-dlya-upravleniya)
 - 2026-12-22 · [Anthropic удвоила лимиты на использование Opus 5.6](https://scraimbled.github.io/news/345-anthropic-udvoila-limity-na-ispolzovanie-opus-5-6)
 - 2026-12-22 · [В США закручивают гайки по экспорту AI-чипов](https://scraimbled.github.io/news/344-v-ssha-zakruchivayut-gayki-po-eksportu-ai-chipov)
 - 2026-12-22 · [Kimi представила модель K3.2 Flash с контекстом 1 млн токенов](https://scraimbled.github.io/news/343-kimi-predstavila-model-k3-2-flash-s-kontekstom-1-mln-tokenov)
@@ -27,12 +28,12 @@
 - 2026-12-19 · [Seedance 2.6 в API: видео 4K на fal.ai стоит $60](https://scraimbled.github.io/news/327-seedance-2-6-v-api-video-4k-na-fal-ai-stoit-60)
 - 2026-12-19 · [OpenAI увеличивает лимиты на Codex для всех пользователей](https://scraimbled.github.io/news/326-openai-uvelichivaet-limity-na-codex-dlya-vsekh-polzovateley)
 - 2026-12-19 · [Claude Opus ограничит знания об архитектурах](https://scraimbled.github.io/news/325-claude-opus-ogranichit-znaniya-ob-arkhitekturakh)
-- 2026-12-19 · [Gemini Titanium воссоздала софт на 99,05% без доступа к коду](https://scraimbled.github.io/news/324-gemini-titanium-vossozdala-soft-na-99-05-bez-dostupa-k-kodu)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-23 · [NVIDIA released NOCA AI agent for computer control](https://scraimbled.github.io/en/news/347-nvidia-released-noca-ai-agent-for-computer-control)
 - 2026-12-22 · [Anthropic doubled usage limits for Opus 5.6](https://scraimbled.github.io/en/news/345-anthropic-doubled-usage-limits-for-opus-5-6)
 - 2026-12-22 · [US is tightening the screws on AI chip exports](https://scraimbled.github.io/en/news/344-us-is-tightening-the-screws-on-ai-chip-exports)
 - 2026-12-22 · [Kimi released K3.2 Flash model with 1M context window](https://scraimbled.github.io/en/news/343-kimi-released-k3-2-flash-model-with-1m-context-window)
@@ -42,6 +43,5 @@
 - 2026-12-21 · [DeepSeek switches to per-token billing including reasoning](https://scraimbled.github.io/en/news/338-deepseek-switches-to-per-token-billing-including-reasoning)
 - 2026-12-21 · [OpenAI is developing Persimmon loyalty program](https://scraimbled.github.io/en/news/337-openai-is-developing-persimmon-loyalty-program)
 - 2026-12-21 · [Muse Glimmer 1.5 30B can now be run locally](https://scraimbled.github.io/en/news/336-muse-glimmer-1-5-30b-can-now-be-run-locally)
-- 2026-12-21 · [Provod.ai allows bypassing Claude Code bans](https://scraimbled.github.io/en/news/335-provod-ai-allows-bypassing-claude-code-bans)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
