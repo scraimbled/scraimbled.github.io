@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-24 · [OpenAI добавили генератор аудио в ChatGPT, но это скорее мелочёвка](https://scraimbled.github.io/news/352-openai-dobavili-generator-audio-v-chatgpt-no-eto-skoree)
 - 2026-12-23 · [Z.ai выпустила GLM-5.4 с открытыми весами и 754 млрд параметров](https://scraimbled.github.io/news/351-z-ai-vypustila-glm-5-4-s-otkrytymi-vesami-i-754-mlrd)
 - 2026-12-23 · [МЕТР проверила контроль над агентами Anthropic, и там не всё чисто](https://scraimbled.github.io/news/350-metr-proverila-kontrol-nad-agentami-anthropic-i-tam-ne-vse)
 - 2026-12-23 · [OpenAI анонсировали GPT-Ada, но доступа к ней пока не будет](https://scraimbled.github.io/news/349-openai-anonsirovali-gpt-ada-no-dostupa-k-ney-poka-ne-budet)
@@ -27,12 +28,12 @@
 - 2026-12-20 · [OpenAI решила третью из семи задач тысячелетия](https://scraimbled.github.io/news/332-openai-reshila-tretyu-iz-semi-zadach-tysyacheletiya)
 - 2026-12-20 · [OpenAI обучила модели писать код для нового чипа](https://scraimbled.github.io/news/331-openai-obuchila-modeli-pisat-kod-dlya-novogo-chipa)
 - 2026-12-20 · [Способ верификации ChatGPT и Claude через виртуальные номера](https://scraimbled.github.io/news/330-sposob-verifikatsii-chatgpt-i-claude-cherez-virtualnye)
-- 2026-12-20 · [OpenAI заявила о решении гипотезы Бёрча — Свиннертона](https://scraimbled.github.io/news/329-openai-zayavila-o-reshenii-gipotezy-bercha-svinnertona)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-24 · [OpenAI added an audio generator to ChatGPT, but it's pretty minor](https://scraimbled.github.io/en/news/352-openai-added-an-audio-generator-to-chatgpt-but-it-s-pretty)
 - 2026-12-23 · [Z.ai released GLM-5.4 with open weights and 754B parameters](https://scraimbled.github.io/en/news/351-z-ai-released-glm-5-4-with-open-weights-and-754b-parameters)
 - 2026-12-23 · [METR audited Anthropic's AI control and found some issues](https://scraimbled.github.io/en/news/350-metr-audited-anthropic-s-ai-control-and-found-some-issues)
 - 2026-12-23 · [OpenAI announced GPT-Ada, but there is no access to it yet](https://scraimbled.github.io/en/news/349-openai-announced-gpt-ada-but-there-is-no-access-to-it-yet)
@@ -42,6 +43,5 @@
 - 2026-12-22 · [US is tightening the screws on AI chip exports](https://scraimbled.github.io/en/news/344-us-is-tightening-the-screws-on-ai-chip-exports)
 - 2026-12-22 · [Kimi released K3.2 Flash model with 1M context window](https://scraimbled.github.io/en/news/343-kimi-released-k3-2-flash-model-with-1m-context-window)
 - 2026-12-22 · [Anthropic released Opus 5.6 and Sonnet 5.6 with new limits](https://scraimbled.github.io/en/news/341-anthropic-released-opus-5-6-and-sonnet-5-6-with-new-limits)
-- 2026-12-22 · [Anthropic is giving away freebies, and it's a bit scary](https://scraimbled.github.io/en/news/340-anthropic-is-giving-away-freebies-and-it-s-a-bit-scary)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
