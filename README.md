@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-24 · [NVIDIA выпустила Nemotron Dory 2.0 с точностью 94,6%](https://scraimbled.github.io/news/355-nvidia-vypustila-nemotron-dory-2-0-s-tochnostyu-94-6)
 - 2026-12-24 · [ChatGPT добавили генерацию звука и музыки](https://scraimbled.github.io/news/354-chatgpt-dobavili-generatsiyu-zvuka-i-muzyki)
 - 2026-12-24 · [В Claude Code нашли троян в сторонних скиллах](https://scraimbled.github.io/news/353-v-claude-code-nashli-troyan-v-storonnikh-skillakh)
 - 2026-12-24 · [OpenAI добавили генератор аудио в ChatGPT, но это скорее мелочёвка](https://scraimbled.github.io/news/352-openai-dobavili-generator-audio-v-chatgpt-no-eto-skoree)
@@ -27,12 +28,12 @@
 - 2026-12-21 · [Muse Glimmer 1.5 30B теперь можно запускать локально](https://scraimbled.github.io/news/336-muse-glimmer-1-5-30b-teper-mozhno-zapuskat-lokalno)
 - 2026-12-21 · [Provod.ai позволяет обходить бан в Claude Code](https://scraimbled.github.io/news/335-provod-ai-pozvolyaet-obkhodit-ban-v-claude-code)
 - 2026-12-21 · [OpenAI создала модель EIM1 и обучила дочернюю модель](https://scraimbled.github.io/news/334-openai-sozdala-model-eim1-i-obuchila-dochernyuyu-model)
-- 2026-12-20 · [OpenAI решила третью из семи задач тысячелетия](https://scraimbled.github.io/news/332-openai-reshila-tretyu-iz-semi-zadach-tysyacheletiya)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-24 · [NVIDIA released Nemotron Dory 2.0 with 94.6% accuracy](https://scraimbled.github.io/en/news/355-nvidia-released-nemotron-dory-2-0-with-94-6-accuracy)
 - 2026-12-24 · [ChatGPT added sound and music generation](https://scraimbled.github.io/en/news/354-chatgpt-added-sound-and-music-generation)
 - 2026-12-24 · [Trojan found in third-party skills for Claude Code](https://scraimbled.github.io/en/news/353-trojan-found-in-third-party-skills-for-claude-code)
 - 2026-12-24 · [OpenAI added an audio generator to ChatGPT, but it's pretty minor](https://scraimbled.github.io/en/news/352-openai-added-an-audio-generator-to-chatgpt-but-it-s-pretty)
@@ -42,6 +43,5 @@
 - 2026-12-23 · [OpenAI introduced GPT-6.3 Astra for financial services](https://scraimbled.github.io/en/news/348-openai-introduced-gpt-6-3-astra-for-financial-services)
 - 2026-12-23 · [NVIDIA released NOCA AI agent for computer control](https://scraimbled.github.io/en/news/347-nvidia-released-noca-ai-agent-for-computer-control)
 - 2026-12-22 · [Anthropic doubled usage limits for Opus 5.6](https://scraimbled.github.io/en/news/345-anthropic-doubled-usage-limits-for-opus-5-6)
-- 2026-12-22 · [US is tightening the screws on AI chip exports](https://scraimbled.github.io/en/news/344-us-is-tightening-the-screws-on-ai-chip-exports)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
