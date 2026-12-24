@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-24 · [ChatGPT добавили генерацию звука и музыки](https://scraimbled.github.io/news/354-chatgpt-dobavili-generatsiyu-zvuka-i-muzyki)
 - 2026-12-24 · [В Claude Code нашли троян в сторонних скиллах](https://scraimbled.github.io/news/353-v-claude-code-nashli-troyan-v-storonnikh-skillakh)
 - 2026-12-24 · [OpenAI добавили генератор аудио в ChatGPT, но это скорее мелочёвка](https://scraimbled.github.io/news/352-openai-dobavili-generator-audio-v-chatgpt-no-eto-skoree)
 - 2026-12-23 · [Z.ai выпустила GLM-5.4 с открытыми весами и 754 млрд параметров](https://scraimbled.github.io/news/351-z-ai-vypustila-glm-5-4-s-otkrytymi-vesami-i-754-mlrd)
@@ -27,12 +28,12 @@
 - 2026-12-21 · [Provod.ai позволяет обходить бан в Claude Code](https://scraimbled.github.io/news/335-provod-ai-pozvolyaet-obkhodit-ban-v-claude-code)
 - 2026-12-21 · [OpenAI создала модель EIM1 и обучила дочернюю модель](https://scraimbled.github.io/news/334-openai-sozdala-model-eim1-i-obuchila-dochernyuyu-model)
 - 2026-12-20 · [OpenAI решила третью из семи задач тысячелетия](https://scraimbled.github.io/news/332-openai-reshila-tretyu-iz-semi-zadach-tysyacheletiya)
-- 2026-12-20 · [OpenAI обучила модели писать код для нового чипа](https://scraimbled.github.io/news/331-openai-obuchila-modeli-pisat-kod-dlya-novogo-chipa)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-24 · [ChatGPT added sound and music generation](https://scraimbled.github.io/en/news/354-chatgpt-added-sound-and-music-generation)
 - 2026-12-24 · [Trojan found in third-party skills for Claude Code](https://scraimbled.github.io/en/news/353-trojan-found-in-third-party-skills-for-claude-code)
 - 2026-12-24 · [OpenAI added an audio generator to ChatGPT, but it's pretty minor](https://scraimbled.github.io/en/news/352-openai-added-an-audio-generator-to-chatgpt-but-it-s-pretty)
 - 2026-12-23 · [Z.ai released GLM-5.4 with open weights and 754B parameters](https://scraimbled.github.io/en/news/351-z-ai-released-glm-5-4-with-open-weights-and-754b-parameters)
@@ -42,6 +43,5 @@
 - 2026-12-23 · [NVIDIA released NOCA AI agent for computer control](https://scraimbled.github.io/en/news/347-nvidia-released-noca-ai-agent-for-computer-control)
 - 2026-12-22 · [Anthropic doubled usage limits for Opus 5.6](https://scraimbled.github.io/en/news/345-anthropic-doubled-usage-limits-for-opus-5-6)
 - 2026-12-22 · [US is tightening the screws on AI chip exports](https://scraimbled.github.io/en/news/344-us-is-tightening-the-screws-on-ai-chip-exports)
-- 2026-12-22 · [Kimi released K3.2 Flash model with 1M context window](https://scraimbled.github.io/en/news/343-kimi-released-k3-2-flash-model-with-1m-context-window)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
