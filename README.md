@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-25 · [Gemini 4 вроде как топит за медицину, но есть нюансы](https://scraimbled.github.io/news/358-gemini-4-vrode-kak-topit-za-meditsinu-no-est-nyuansy)
 - 2026-12-25 · [Mistral достигает результатов США с 2-3% мощностей](https://scraimbled.github.io/news/357-mistral-dostigaet-rezultatov-ssha-s-2-3-moshchnostey)
 - 2026-12-25 · [Google выпустила мобильное Antigravity для агентов](https://scraimbled.github.io/news/356-google-vypustila-mobilnoe-antigravity-dlya-agentov)
 - 2026-12-24 · [NVIDIA выпустила Nemotron Dory 2.0 с точностью 94,6%](https://scraimbled.github.io/news/355-nvidia-vypustila-nemotron-dory-2-0-s-tochnostyu-94-6)
@@ -27,12 +28,12 @@
 - 2026-12-21 · [Claude может забанить за вопросы о жене главы Anthropic](https://scraimbled.github.io/news/339-claude-mozhet-zabanit-za-voprosy-o-zhene-glavy-anthropic)
 - 2026-12-21 · [DeepSeek переходит на оплату за токены с учетом размышлений](https://scraimbled.github.io/news/338-deepseek-perekhodit-na-oplatu-za-tokeny-s-uchetom)
 - 2026-12-21 · [OpenAI готовит систему лояльности Persimmon](https://scraimbled.github.io/news/337-openai-gotovit-sistemu-loyalnosti-persimmon)
-- 2026-12-21 · [Muse Glimmer 1.5 30B теперь можно запускать локально](https://scraimbled.github.io/news/336-muse-glimmer-1-5-30b-teper-mozhno-zapuskat-lokalno)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-25 · [Gemini 4 is supposedly crushing it in medicine, but there are catches](https://scraimbled.github.io/en/news/358-gemini-4-is-supposedly-crushing-it-in-medicine-but-there)
 - 2026-12-25 · [Mistral achieves US-level results with 2-3% compute](https://scraimbled.github.io/en/news/357-mistral-achieves-us-level-results-with-2-3-compute)
 - 2026-12-25 · [Google released mobile Antigravity for agents](https://scraimbled.github.io/en/news/356-google-released-mobile-antigravity-for-agents)
 - 2026-12-24 · [NVIDIA released Nemotron Dory 2.0 with 94.6% accuracy](https://scraimbled.github.io/en/news/355-nvidia-released-nemotron-dory-2-0-with-94-6-accuracy)
@@ -42,6 +43,5 @@
 - 2026-12-23 · [Z.ai released GLM-5.4 with open weights and 754B parameters](https://scraimbled.github.io/en/news/351-z-ai-released-glm-5-4-with-open-weights-and-754b-parameters)
 - 2026-12-23 · [METR audited Anthropic's AI control and found some issues](https://scraimbled.github.io/en/news/350-metr-audited-anthropic-s-ai-control-and-found-some-issues)
 - 2026-12-23 · [OpenAI announced GPT-Ada, but there is no access to it yet](https://scraimbled.github.io/en/news/349-openai-announced-gpt-ada-but-there-is-no-access-to-it-yet)
-- 2026-12-23 · [OpenAI introduced GPT-6.3 Astra for financial services](https://scraimbled.github.io/en/news/348-openai-introduced-gpt-6-3-astra-for-financial-services)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
