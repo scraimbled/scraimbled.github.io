@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-26 · [OpenAI будет ежедневно сбрасывать лимиты Codex](https://scraimbled.github.io/news/362-openai-budet-ezhednevno-sbrasyvat-limity-codex)
 - 2026-12-26 · [Ant Group открыла веса модели Ling-3.3-Flash](https://scraimbled.github.io/news/361-ant-group-otkryla-vesa-modeli-ling-3-3-flash)
 - 2026-12-25 · [ChatGPT снял ограничения на генерацию музыки и MIDI](https://scraimbled.github.io/news/360-chatgpt-snyal-ogranicheniya-na-generatsiyu-muzyki-i-midi)
 - 2026-12-25 · [OpenAI может начать отключать аккаунты в РФ к 2027 году](https://scraimbled.github.io/news/359-openai-mozhet-nachat-otklyuchat-akkaunty-v-rf-k-2027-godu)
@@ -27,12 +28,12 @@
 - 2026-12-22 · [В США закручивают гайки по экспорту AI-чипов](https://scraimbled.github.io/news/344-v-ssha-zakruchivayut-gayki-po-eksportu-ai-chipov)
 - 2026-12-22 · [Kimi представила модель K3.2 Flash с контекстом 1 млн токенов](https://scraimbled.github.io/news/343-kimi-predstavila-model-k3-2-flash-s-kontekstom-1-mln-tokenov)
 - 2026-12-22 · [Anthropic выпустила Opus 5.6 и Sonnet 5.6 с новыми лимитами](https://scraimbled.github.io/news/341-anthropic-vypustila-opus-5-6-i-sonnet-5-6-s-novymi-limitami)
-- 2026-12-22 · [Anthropic раздают халяву, и это немного пугает](https://scraimbled.github.io/news/340-anthropic-razdayut-khalyavu-i-eto-nemnogo-pugaet)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-26 · [OpenAI will reset Codex limits every day](https://scraimbled.github.io/en/news/362-openai-will-reset-codex-limits-every-day)
 - 2026-12-26 · [Ant Group released open weights for Ling-3.3-Flash](https://scraimbled.github.io/en/news/361-ant-group-released-open-weights-for-ling-3-3-flash)
 - 2026-12-25 · [ChatGPT removed restrictions on music and MIDI generation](https://scraimbled.github.io/en/news/360-chatgpt-removed-restrictions-on-music-and-midi-generation)
 - 2026-12-25 · [OpenAI might start cutting off Russian accounts by 2027](https://scraimbled.github.io/en/news/359-openai-might-start-cutting-off-russian-accounts-by-2027)
@@ -42,6 +43,5 @@
 - 2026-12-24 · [NVIDIA released Nemotron Dory 2.0 with 94.6% accuracy](https://scraimbled.github.io/en/news/355-nvidia-released-nemotron-dory-2-0-with-94-6-accuracy)
 - 2026-12-24 · [ChatGPT added sound and music generation](https://scraimbled.github.io/en/news/354-chatgpt-added-sound-and-music-generation)
 - 2026-12-24 · [Trojan found in third-party skills for Claude Code](https://scraimbled.github.io/en/news/353-trojan-found-in-third-party-skills-for-claude-code)
-- 2026-12-24 · [OpenAI added an audio generator to ChatGPT, but it's pretty minor](https://scraimbled.github.io/en/news/352-openai-added-an-audio-generator-to-chatgpt-but-it-s-pretty)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
