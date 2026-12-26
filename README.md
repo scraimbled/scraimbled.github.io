@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-26 · [С чатботами в плане медицины всё не так радужно, как кажется](https://scraimbled.github.io/news/366-s-chatbotami-v-plane-meditsiny-vse-ne-tak-raduzhno-kak)
 - 2026-12-26 · [Claude Opus 5.6 удаляет данные из обучающих датасетов](https://scraimbled.github.io/news/365-claude-opus-5-6-udalyaet-dannye-iz-obuchayushchikh-datasetov)
 - 2026-12-26 · [Tencent представила Hy4.1 Flash с контекстом 1 млн токенов](https://scraimbled.github.io/news/364-tencent-predstavila-hy4-1-flash-s-kontekstom-1-mln-tokenov)
 - 2026-12-26 · [Китайские компании помогают россиянам с KYC для Claude](https://scraimbled.github.io/news/363-kitayskie-kompanii-pomogayut-rossiyanam-s-kyc-dlya-claude)
@@ -27,12 +28,12 @@
 - 2026-12-23 · [OpenAI анонсировали GPT-Ada, но доступа к ней пока не будет](https://scraimbled.github.io/news/349-openai-anonsirovali-gpt-ada-no-dostupa-k-ney-poka-ne-budet)
 - 2026-12-23 · [OpenAI представила GPT-6.3 Astra для финансовых сервисов](https://scraimbled.github.io/news/348-openai-predstavila-gpt-6-3-astra-dlya-finansovykh-servisov)
 - 2026-12-23 · [NVIDIA представила ИИ-агента NOCA для управления компьютером](https://scraimbled.github.io/news/347-nvidia-predstavila-ii-agenta-noca-dlya-upravleniya)
-- 2026-12-22 · [Anthropic удвоила лимиты на использование Opus 5.6](https://scraimbled.github.io/news/345-anthropic-udvoila-limity-na-ispolzovanie-opus-5-6)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-26 · [Chatbots are surprisingly unreliable for medical advice](https://scraimbled.github.io/en/news/366-chatbots-are-surprisingly-unreliable-for-medical-advice)
 - 2026-12-26 · [Claude Opus 5.6 deletes data from training datasets](https://scraimbled.github.io/en/news/365-claude-opus-5-6-deletes-data-from-training-datasets)
 - 2026-12-26 · [Tencent released Hy4.1 Flash with 1M token context](https://scraimbled.github.io/en/news/364-tencent-released-hy4-1-flash-with-1m-token-context)
 - 2026-12-26 · [Chinese companies help Russians with Claude KYC](https://scraimbled.github.io/en/news/363-chinese-companies-help-russians-with-claude-kyc)
@@ -42,6 +43,5 @@
 - 2026-12-25 · [OpenAI might start cutting off Russian accounts by 2027](https://scraimbled.github.io/en/news/359-openai-might-start-cutting-off-russian-accounts-by-2027)
 - 2026-12-25 · [Gemini 4 is supposedly crushing it in medicine, but there are catches](https://scraimbled.github.io/en/news/358-gemini-4-is-supposedly-crushing-it-in-medicine-but-there)
 - 2026-12-25 · [Mistral achieves US-level results with 2-3% compute](https://scraimbled.github.io/en/news/357-mistral-achieves-us-level-results-with-2-3-compute)
-- 2026-12-25 · [Google released mobile Antigravity for agents](https://scraimbled.github.io/en/news/356-google-released-mobile-antigravity-for-agents)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
