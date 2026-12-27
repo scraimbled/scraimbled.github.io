@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-27 · [ИИ от OpenAI доказал сильную форму гипотезы Бирча](https://scraimbled.github.io/news/369-ii-ot-openai-dokazal-silnuyu-formu-gipotezy-bircha)
 - 2026-12-27 · [Google Antigravity теперь сам деплоит full-stack приложения в облако](https://scraimbled.github.io/news/368-google-antigravity-teper-sam-deploit-full-stack)
 - 2026-12-27 · [Microsoft ввела платную подписку на функции Notepad и Paint](https://scraimbled.github.io/news/367-microsoft-vvela-platnuyu-podpisku-na-funktsii-notepad-i)
 - 2026-12-26 · [С чатботами в плане медицины всё не так радужно, как кажется](https://scraimbled.github.io/news/366-s-chatbotami-v-plane-meditsiny-vse-ne-tak-raduzhno-kak)
@@ -27,12 +28,12 @@
 - 2026-12-24 · [OpenAI добавили генератор аудио в ChatGPT, но это скорее мелочёвка](https://scraimbled.github.io/news/352-openai-dobavili-generator-audio-v-chatgpt-no-eto-skoree)
 - 2026-12-23 · [Z.ai выпустила GLM-5.4 с открытыми весами и 754 млрд параметров](https://scraimbled.github.io/news/351-z-ai-vypustila-glm-5-4-s-otkrytymi-vesami-i-754-mlrd)
 - 2026-12-23 · [МЕТР проверила контроль над агентами Anthropic, и там не всё чисто](https://scraimbled.github.io/news/350-metr-proverila-kontrol-nad-agentami-anthropic-i-tam-ne-vse)
-- 2026-12-23 · [OpenAI анонсировали GPT-Ada, но доступа к ней пока не будет](https://scraimbled.github.io/news/349-openai-anonsirovali-gpt-ada-no-dostupa-k-ney-poka-ne-budet)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-27 · [OpenAI AI proved the stronger form of Birch conjecture](https://scraimbled.github.io/en/news/369-openai-ai-proved-the-stronger-form-of-birch-conjecture)
 - 2026-12-27 · [Google Antigravity now deploys full-stack apps from a single prompt](https://scraimbled.github.io/en/news/368-google-antigravity-now-deploys-full-stack-apps-from-a)
 - 2026-12-27 · [Microsoft introduced paid subscription for Notepad and Paint features](https://scraimbled.github.io/en/news/367-microsoft-introduced-paid-subscription-for-notepad-and)
 - 2026-12-26 · [Chatbots are surprisingly unreliable for medical advice](https://scraimbled.github.io/en/news/366-chatbots-are-surprisingly-unreliable-for-medical-advice)
@@ -42,6 +43,5 @@
 - 2026-12-26 · [OpenAI will reset Codex limits every day](https://scraimbled.github.io/en/news/362-openai-will-reset-codex-limits-every-day)
 - 2026-12-26 · [Ant Group released open weights for Ling-3.3-Flash](https://scraimbled.github.io/en/news/361-ant-group-released-open-weights-for-ling-3-3-flash)
 - 2026-12-25 · [ChatGPT removed restrictions on music and MIDI generation](https://scraimbled.github.io/en/news/360-chatgpt-removed-restrictions-on-music-and-midi-generation)
-- 2026-12-25 · [OpenAI might start cutting off Russian accounts by 2027](https://scraimbled.github.io/en/news/359-openai-might-start-cutting-off-russian-accounts-by-2027)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
