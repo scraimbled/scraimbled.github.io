@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-28 · [Google AI Studio позволит бесплатно деплоить сайты](https://scraimbled.github.io/news/375-google-ai-studio-pozvolit-besplatno-deploit-sayty)
 - 2026-12-28 · [США предлагают заставить GitHub собирать паспортные данные от россиян](https://scraimbled.github.io/news/374-ssha-predlagayut-zastavit-github-sobirat-pasportnye-dannye)
 - 2026-12-28 · [Пользователь Reddit нашел способ отключить телеметрию Claude](https://scraimbled.github.io/news/372-polzovatel-reddit-nashel-sposob-otklyuchit-telemetriyu)
 - 2026-12-27 · [Хакеры использовали ChatGPT и Claude для кражи 400 млн](https://scraimbled.github.io/news/370-khakery-ispolzovali-chatgpt-i-claude-dlya-krazhi-400-mln)
@@ -27,12 +28,12 @@
 - 2026-12-25 · [Google выпустила мобильное Antigravity для агентов](https://scraimbled.github.io/news/356-google-vypustila-mobilnoe-antigravity-dlya-agentov)
 - 2026-12-24 · [NVIDIA выпустила Nemotron Dory 2.0 с точностью 94,6%](https://scraimbled.github.io/news/355-nvidia-vypustila-nemotron-dory-2-0-s-tochnostyu-94-6)
 - 2026-12-24 · [ChatGPT добавили генерацию звука и музыки](https://scraimbled.github.io/news/354-chatgpt-dobavili-generatsiyu-zvuka-i-muzyki)
-- 2026-12-24 · [В Claude Code нашли троян в сторонних скиллах](https://scraimbled.github.io/news/353-v-claude-code-nashli-troyan-v-storonnikh-skillakh)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-28 · [Google AI Studio will allow free website deployment](https://scraimbled.github.io/en/news/375-google-ai-studio-will-allow-free-website-deployment)
 - 2026-12-28 · [The US proposes forcing GitHub to collect Russian users' passport data](https://scraimbled.github.io/en/news/374-the-us-proposes-forcing-github-to-collect-russian-users)
 - 2026-12-28 · [Reddit user found a way to disable Claude telemetry](https://scraimbled.github.io/en/news/372-reddit-user-found-a-way-to-disable-claude-telemetry)
 - 2026-12-27 · [Hackers used ChatGPT and Claude to steal $400M](https://scraimbled.github.io/en/news/370-hackers-used-chatgpt-and-claude-to-steal-400m)
@@ -42,6 +43,5 @@
 - 2026-12-26 · [Chatbots are surprisingly unreliable for medical advice](https://scraimbled.github.io/en/news/366-chatbots-are-surprisingly-unreliable-for-medical-advice)
 - 2026-12-26 · [Claude Opus 5.6 deletes data from training datasets](https://scraimbled.github.io/en/news/365-claude-opus-5-6-deletes-data-from-training-datasets)
 - 2026-12-26 · [Tencent released Hy4.1 Flash with 1M token context](https://scraimbled.github.io/en/news/364-tencent-released-hy4-1-flash-with-1m-token-context)
-- 2026-12-26 · [Chinese companies help Russians with Claude KYC](https://scraimbled.github.io/en/news/363-chinese-companies-help-russians-with-claude-kyc)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
