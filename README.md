@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-28 · [Пользователь Reddit нашел способ отключить телеметрию Claude](https://scraimbled.github.io/news/372-polzovatel-reddit-nashel-sposob-otklyuchit-telemetriyu)
 - 2026-12-27 · [Хакеры использовали ChatGPT и Claude для кражи 400 млн](https://scraimbled.github.io/news/370-khakery-ispolzovali-chatgpt-i-claude-dlya-krazhi-400-mln)
 - 2026-12-27 · [ИИ от OpenAI доказал сильную форму гипотезы Бирча](https://scraimbled.github.io/news/369-ii-ot-openai-dokazal-silnuyu-formu-gipotezy-bircha)
 - 2026-12-27 · [Google Antigravity теперь сам деплоит full-stack приложения в облако](https://scraimbled.github.io/news/368-google-antigravity-teper-sam-deploit-full-stack)
@@ -27,12 +28,12 @@
 - 2026-12-24 · [ChatGPT добавили генерацию звука и музыки](https://scraimbled.github.io/news/354-chatgpt-dobavili-generatsiyu-zvuka-i-muzyki)
 - 2026-12-24 · [В Claude Code нашли троян в сторонних скиллах](https://scraimbled.github.io/news/353-v-claude-code-nashli-troyan-v-storonnikh-skillakh)
 - 2026-12-24 · [OpenAI добавили генератор аудио в ChatGPT, но это скорее мелочёвка](https://scraimbled.github.io/news/352-openai-dobavili-generator-audio-v-chatgpt-no-eto-skoree)
-- 2026-12-23 · [Z.ai выпустила GLM-5.4 с открытыми весами и 754 млрд параметров](https://scraimbled.github.io/news/351-z-ai-vypustila-glm-5-4-s-otkrytymi-vesami-i-754-mlrd)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-28 · [Reddit user found a way to disable Claude telemetry](https://scraimbled.github.io/en/news/372-reddit-user-found-a-way-to-disable-claude-telemetry)
 - 2026-12-27 · [Hackers used ChatGPT and Claude to steal $400M](https://scraimbled.github.io/en/news/370-hackers-used-chatgpt-and-claude-to-steal-400m)
 - 2026-12-27 · [OpenAI AI proved the stronger form of Birch conjecture](https://scraimbled.github.io/en/news/369-openai-ai-proved-the-stronger-form-of-birch-conjecture)
 - 2026-12-27 · [Google Antigravity now deploys full-stack apps from a single prompt](https://scraimbled.github.io/en/news/368-google-antigravity-now-deploys-full-stack-apps-from-a)
@@ -42,6 +43,5 @@
 - 2026-12-26 · [Tencent released Hy4.1 Flash with 1M token context](https://scraimbled.github.io/en/news/364-tencent-released-hy4-1-flash-with-1m-token-context)
 - 2026-12-26 · [Chinese companies help Russians with Claude KYC](https://scraimbled.github.io/en/news/363-chinese-companies-help-russians-with-claude-kyc)
 - 2026-12-26 · [OpenAI will reset Codex limits every day](https://scraimbled.github.io/en/news/362-openai-will-reset-codex-limits-every-day)
-- 2026-12-26 · [Ant Group released open weights for Ling-3.3-Flash](https://scraimbled.github.io/en/news/361-ant-group-released-open-weights-for-ling-3-3-flash)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
