@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-29 · [Claude теперь проверяет VPN у юзеров](https://scraimbled.github.io/news/382-claude-teper-proveryaet-vpn-u-yuzerov)
 - 2026-12-29 · [Codex Cloud добавил живые превью iPhone и iPad](https://scraimbled.github.io/news/381-codex-cloud-dobavil-zhivye-prevyu-iphone-i-ipad)
 - 2026-12-29 · [Трамп не подпишет закон об экспорте ИИ-чипов в Китай](https://scraimbled.github.io/news/380-tramp-ne-podpishet-zakon-ob-eksporte-ii-chipov-v-kitay)
 - 2026-12-29 · [Google изменил лимиты Antigravity второй раз за неделю](https://scraimbled.github.io/news/379-google-izmenil-limity-antigravity-vtoroy-raz-za-nedelyu)
@@ -27,12 +28,12 @@
 - 2026-12-26 · [OpenAI будет ежедневно сбрасывать лимиты Codex](https://scraimbled.github.io/news/362-openai-budet-ezhednevno-sbrasyvat-limity-codex)
 - 2026-12-26 · [Ant Group открыла веса модели Ling-3.3-Flash](https://scraimbled.github.io/news/361-ant-group-otkryla-vesa-modeli-ling-3-3-flash)
 - 2026-12-25 · [ChatGPT снял ограничения на генерацию музыки и MIDI](https://scraimbled.github.io/news/360-chatgpt-snyal-ogranicheniya-na-generatsiyu-muzyki-i-midi)
-- 2026-12-25 · [OpenAI может начать отключать аккаунты в РФ к 2027 году](https://scraimbled.github.io/news/359-openai-mozhet-nachat-otklyuchat-akkaunty-v-rf-k-2027-godu)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-29 · [Claude now checks for VPNs on Android](https://scraimbled.github.io/en/news/382-claude-now-checks-for-vpns-on-android)
 - 2026-12-29 · [Codex Cloud added live iPhone and iPad previews](https://scraimbled.github.io/en/news/381-codex-cloud-added-live-iphone-and-ipad-previews)
 - 2026-12-29 · [Trump won't sign the AI chip export ban to China](https://scraimbled.github.io/en/news/380-trump-won-t-sign-the-ai-chip-export-ban-to-china)
 - 2026-12-29 · [Google changed Antigravity limits for the second time this week](https://scraimbled.github.io/en/news/379-google-changed-antigravity-limits-for-the-second-time-this)
@@ -42,6 +43,5 @@
 - 2026-12-28 · [The US proposes forcing GitHub to collect Russian users' passport data](https://scraimbled.github.io/en/news/374-the-us-proposes-forcing-github-to-collect-russian-users)
 - 2026-12-28 · [Reddit user found a way to disable Claude telemetry](https://scraimbled.github.io/en/news/372-reddit-user-found-a-way-to-disable-claude-telemetry)
 - 2026-12-27 · [Hackers used ChatGPT and Claude to steal $400M](https://scraimbled.github.io/en/news/370-hackers-used-chatgpt-and-claude-to-steal-400m)
-- 2026-12-27 · [OpenAI AI proved the stronger form of Birch conjecture](https://scraimbled.github.io/en/news/369-openai-ai-proved-the-stronger-form-of-birch-conjecture)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
