@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-29 · [Google изменил лимиты Antigravity второй раз за неделю](https://scraimbled.github.io/news/379-google-izmenil-limity-antigravity-vtoroy-raz-za-nedelyu)
 - 2026-12-28 · [В Claude Desktop нашли скрытый модуль Umber Finch](https://scraimbled.github.io/news/378-v-claude-desktop-nashli-skrytyy-modul-umber-finch)
 - 2026-12-28 · [Alisa AI позволяет пополнять Steam с российских карт](https://scraimbled.github.io/news/376-alisa-ai-pozvolyaet-popolnyat-steam-s-rossiyskikh-kart)
 - 2026-12-28 · [Google AI Studio позволит бесплатно деплоить сайты](https://scraimbled.github.io/news/375-google-ai-studio-pozvolit-besplatno-deploit-sayty)
@@ -27,12 +28,12 @@
 - 2026-12-25 · [OpenAI может начать отключать аккаунты в РФ к 2027 году](https://scraimbled.github.io/news/359-openai-mozhet-nachat-otklyuchat-akkaunty-v-rf-k-2027-godu)
 - 2026-12-25 · [Gemini 4 вроде как топит за медицину, но есть нюансы](https://scraimbled.github.io/news/358-gemini-4-vrode-kak-topit-za-meditsinu-no-est-nyuansy)
 - 2026-12-25 · [Mistral достигает результатов США с 2-3% мощностей](https://scraimbled.github.io/news/357-mistral-dostigaet-rezultatov-ssha-s-2-3-moshchnostey)
-- 2026-12-25 · [Google выпустила мобильное Antigravity для агентов](https://scraimbled.github.io/news/356-google-vypustila-mobilnoe-antigravity-dlya-agentov)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-29 · [Google changed Antigravity limits for the second time this week](https://scraimbled.github.io/en/news/379-google-changed-antigravity-limits-for-the-second-time-this)
 - 2026-12-28 · [Found a hidden module in Claude Desktop called Umber Finch](https://scraimbled.github.io/en/news/378-found-a-hidden-module-in-claude-desktop-called-umber-finch)
 - 2026-12-28 · [Alisa AI allows topping up Steam with Russian cards](https://scraimbled.github.io/en/news/376-alisa-ai-allows-topping-up-steam-with-russian-cards)
 - 2026-12-28 · [Google AI Studio will allow free website deployment](https://scraimbled.github.io/en/news/375-google-ai-studio-will-allow-free-website-deployment)
@@ -42,6 +43,5 @@
 - 2026-12-27 · [OpenAI AI proved the stronger form of Birch conjecture](https://scraimbled.github.io/en/news/369-openai-ai-proved-the-stronger-form-of-birch-conjecture)
 - 2026-12-27 · [Google Antigravity now deploys full-stack apps from a single prompt](https://scraimbled.github.io/en/news/368-google-antigravity-now-deploys-full-stack-apps-from-a)
 - 2026-12-27 · [Microsoft introduced paid subscription for Notepad and Paint features](https://scraimbled.github.io/en/news/367-microsoft-introduced-paid-subscription-for-notepad-and)
-- 2026-12-26 · [Chatbots are surprisingly unreliable for medical advice](https://scraimbled.github.io/en/news/366-chatbots-are-surprisingly-unreliable-for-medical-advice)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
