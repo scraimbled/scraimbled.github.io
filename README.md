@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-30 · [Alibaba выпустила Qwen-Image-3.5 с поддержкой RGBA](https://scraimbled.github.io/news/388-alibaba-vypustila-qwen-image-3-5-s-podderzhkoy-rgba)
 - 2026-12-30 · [Anthropic хранит данные 30 дней в Claude Opus 5.6](https://scraimbled.github.io/news/387-anthropic-khranit-dannye-30-dney-v-claude-opus-5-6)
 - 2026-12-30 · [Хакеры украли код моделей Gemini 4 у Google](https://scraimbled.github.io/news/386-khakery-ukrali-kod-modeley-gemini-4-u-google)
 - 2026-12-30 · [Mat-TTS v3 на HuggingFace превзошла ElevenLabs в озвучке](https://scraimbled.github.io/news/385-mat-tts-v3-na-huggingface-prevzoshla-elevenlabs-v-ozvuchke)
@@ -27,12 +28,12 @@
 - 2026-12-27 · [Google Antigravity теперь сам деплоит full-stack приложения в облако](https://scraimbled.github.io/news/368-google-antigravity-teper-sam-deploit-full-stack)
 - 2026-12-27 · [Microsoft ввела платную подписку на функции Notepad и Paint](https://scraimbled.github.io/news/367-microsoft-vvela-platnuyu-podpisku-na-funktsii-notepad-i)
 - 2026-12-26 · [С чатботами в плане медицины всё не так радужно, как кажется](https://scraimbled.github.io/news/366-s-chatbotami-v-plane-meditsiny-vse-ne-tak-raduzhno-kak)
-- 2026-12-26 · [Claude Opus 5.6 удаляет данные из обучающих датасетов](https://scraimbled.github.io/news/365-claude-opus-5-6-udalyaet-dannye-iz-obuchayushchikh-datasetov)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-30 · [Alibaba released Qwen-Image-3.5 with RGBA support](https://scraimbled.github.io/en/news/388-alibaba-released-qwen-image-3-5-with-rgba-support)
 - 2026-12-30 · [Anthropic stores data for 30 days in Claude Opus 5.6](https://scraimbled.github.io/en/news/387-anthropic-stores-data-for-30-days-in-claude-opus-5-6)
 - 2026-12-30 · [Hackers stole Gemini 4 code from Google](https://scraimbled.github.io/en/news/386-hackers-stole-gemini-4-code-from-google)
 - 2026-12-30 · [Mat-TTS v3 on HuggingFace beats ElevenLabs in Russian TTS](https://scraimbled.github.io/en/news/385-mat-tts-v3-on-huggingface-beats-elevenlabs-in-russian-tts)
@@ -42,6 +43,5 @@
 - 2026-12-29 · [Codex Cloud added live iPhone and iPad previews](https://scraimbled.github.io/en/news/381-codex-cloud-added-live-iphone-and-ipad-previews)
 - 2026-12-29 · [Trump won't sign the AI chip export ban to China](https://scraimbled.github.io/en/news/380-trump-won-t-sign-the-ai-chip-export-ban-to-china)
 - 2026-12-29 · [Google changed Antigravity limits for the second time this week](https://scraimbled.github.io/en/news/379-google-changed-antigravity-limits-for-the-second-time-this)
-- 2026-12-28 · [Found a hidden module in Claude Desktop called Umber Finch](https://scraimbled.github.io/en/news/378-found-a-hidden-module-in-claude-desktop-called-umber-finch)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
