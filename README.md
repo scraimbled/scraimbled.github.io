@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-30 · [Mat-TTS v3 на HuggingFace превзошла ElevenLabs в озвучке](https://scraimbled.github.io/news/385-mat-tts-v3-na-huggingface-prevzoshla-elevenlabs-v-ozvuchke)
 - 2026-12-29 · [Sand.ai выкатили MAGI-2, и это выглядит мощно](https://scraimbled.github.io/news/384-sand-ai-vykatili-magi-2-i-eto-vyglyadit-moshchno)
 - 2026-12-29 · [Moonshot AI открыли API для Kimi K3.2 Flash, и это выглядит немного пугающе](https://scraimbled.github.io/news/383-moonshot-ai-otkryli-api-dlya-kimi-k3-2-flash-i-eto)
 - 2026-12-29 · [Claude теперь проверяет VPN у юзеров](https://scraimbled.github.io/news/382-claude-teper-proveryaet-vpn-u-yuzerov)
@@ -27,12 +28,12 @@
 - 2026-12-26 · [Claude Opus 5.6 удаляет данные из обучающих датасетов](https://scraimbled.github.io/news/365-claude-opus-5-6-udalyaet-dannye-iz-obuchayushchikh-datasetov)
 - 2026-12-26 · [Tencent представила Hy4.1 Flash с контекстом 1 млн токенов](https://scraimbled.github.io/news/364-tencent-predstavila-hy4-1-flash-s-kontekstom-1-mln-tokenov)
 - 2026-12-26 · [Китайские компании помогают россиянам с KYC для Claude](https://scraimbled.github.io/news/363-kitayskie-kompanii-pomogayut-rossiyanam-s-kyc-dlya-claude)
-- 2026-12-26 · [OpenAI будет ежедневно сбрасывать лимиты Codex](https://scraimbled.github.io/news/362-openai-budet-ezhednevno-sbrasyvat-limity-codex)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-30 · [Mat-TTS v3 on HuggingFace beats ElevenLabs in Russian TTS](https://scraimbled.github.io/en/news/385-mat-tts-v3-on-huggingface-beats-elevenlabs-in-russian-tts)
 - 2026-12-29 · [Sand.ai dropped MAGI-2 and it looks serious](https://scraimbled.github.io/en/news/384-sand-ai-dropped-magi-2-and-it-looks-serious)
 - 2026-12-29 · [Moonshot AI opened the API for Kimi K3.2 Flash, and it's a bit scary](https://scraimbled.github.io/en/news/383-moonshot-ai-opened-the-api-for-kimi-k3-2-flash-and-it-s-a)
 - 2026-12-29 · [Claude now checks for VPNs on Android](https://scraimbled.github.io/en/news/382-claude-now-checks-for-vpns-on-android)
@@ -42,6 +43,5 @@
 - 2026-12-28 · [Found a hidden module in Claude Desktop called Umber Finch](https://scraimbled.github.io/en/news/378-found-a-hidden-module-in-claude-desktop-called-umber-finch)
 - 2026-12-28 · [Alisa AI allows topping up Steam with Russian cards](https://scraimbled.github.io/en/news/376-alisa-ai-allows-topping-up-steam-with-russian-cards)
 - 2026-12-28 · [Google AI Studio will allow free website deployment](https://scraimbled.github.io/en/news/375-google-ai-studio-will-allow-free-website-deployment)
-- 2026-12-28 · [The US proposes forcing GitHub to collect Russian users' passport data](https://scraimbled.github.io/en/news/374-the-us-proposes-forcing-github-to-collect-russian-users)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
