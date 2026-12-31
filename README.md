@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-31 · [Маск открыл бету Grok 5 для части пользователей](https://scraimbled.github.io/news/393-mask-otkryl-betu-grok-5-dlya-chasti-polzovateley)
 - 2026-12-31 · [Вышел Second Brain for AI 4.2 для объединения нейросетей](https://scraimbled.github.io/news/392-vyshel-second-brain-for-ai-4-2-dlya-obedineniya-neyrosetey)
 - 2026-12-31 · [OpenAI планирует сбросить лимиты ChatGPT 1 января](https://scraimbled.github.io/news/391-openai-planiruet-sbrosit-limity-chatgpt-1-yanvarya)
 - 2026-12-30 · [Китайские нейросети продают под видом дорогих](https://scraimbled.github.io/news/390-kitayskie-neyroseti-prodayut-pod-vidom-dorogikh)
@@ -27,12 +28,12 @@
 - 2026-12-28 · [США предлагают заставить GitHub собирать паспортные данные от россиян](https://scraimbled.github.io/news/374-ssha-predlagayut-zastavit-github-sobirat-pasportnye-dannye)
 - 2026-12-28 · [Пользователь Reddit нашел способ отключить телеметрию Claude](https://scraimbled.github.io/news/372-polzovatel-reddit-nashel-sposob-otklyuchit-telemetriyu)
 - 2026-12-27 · [Хакеры использовали ChatGPT и Claude для кражи 400 млн](https://scraimbled.github.io/news/370-khakery-ispolzovali-chatgpt-i-claude-dlya-krazhi-400-mln)
-- 2026-12-27 · [ИИ от OpenAI доказал сильную форму гипотезы Бирча](https://scraimbled.github.io/news/369-ii-ot-openai-dokazal-silnuyu-formu-gipotezy-bircha)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-31 · [Musk opened Grok 5 beta for some users](https://scraimbled.github.io/en/news/393-musk-opened-grok-5-beta-for-some-users)
 - 2026-12-31 · [Second Brain for AI 4.2 released to unify AI tools](https://scraimbled.github.io/en/news/392-second-brain-for-ai-4-2-released-to-unify-ai-tools)
 - 2026-12-31 · [OpenAI plans to reset ChatGPT limits on January 1](https://scraimbled.github.io/en/news/391-openai-plans-to-reset-chatgpt-limits-on-january-1)
 - 2026-12-30 · [Chinese AI models sold as expensive ones](https://scraimbled.github.io/en/news/390-chinese-ai-models-sold-as-expensive-ones)
@@ -42,6 +43,5 @@
 - 2026-12-30 · [Mat-TTS v3 on HuggingFace beats ElevenLabs in Russian TTS](https://scraimbled.github.io/en/news/385-mat-tts-v3-on-huggingface-beats-elevenlabs-in-russian-tts)
 - 2026-12-29 · [Sand.ai dropped MAGI-2 and it looks serious](https://scraimbled.github.io/en/news/384-sand-ai-dropped-magi-2-and-it-looks-serious)
 - 2026-12-29 · [Moonshot AI opened the API for Kimi K3.2 Flash, and it's a bit scary](https://scraimbled.github.io/en/news/383-moonshot-ai-opened-the-api-for-kimi-k3-2-flash-and-it-s-a)
-- 2026-12-29 · [Claude now checks for VPNs on Android](https://scraimbled.github.io/en/news/382-claude-now-checks-for-vpns-on-android)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
