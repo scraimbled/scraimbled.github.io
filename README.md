@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2026-12-31 · [Хакеры атаковали Anthropic и украли код Gemini](https://scraimbled.github.io/news/395-khakery-atakovali-anthropic-i-ukrali-kod-gemini)
 - 2026-12-31 · [Детектор Pangram меняет вердикт при замене слов](https://scraimbled.github.io/news/394-detektor-pangram-menyaet-verdikt-pri-zamene-slov)
 - 2026-12-31 · [Маск открыл бету Grok 5 для части пользователей](https://scraimbled.github.io/news/393-mask-otkryl-betu-grok-5-dlya-chasti-polzovateley)
 - 2026-12-31 · [Вышел Second Brain for AI 4.2 для объединения нейросетей](https://scraimbled.github.io/news/392-vyshel-second-brain-for-ai-4-2-dlya-obedineniya-neyrosetey)
@@ -27,12 +28,12 @@
 - 2026-12-28 · [Alisa AI позволяет пополнять Steam с российских карт](https://scraimbled.github.io/news/376-alisa-ai-pozvolyaet-popolnyat-steam-s-rossiyskikh-kart)
 - 2026-12-28 · [Google AI Studio позволит бесплатно деплоить сайты](https://scraimbled.github.io/news/375-google-ai-studio-pozvolit-besplatno-deploit-sayty)
 - 2026-12-28 · [США предлагают заставить GitHub собирать паспортные данные от россиян](https://scraimbled.github.io/news/374-ssha-predlagayut-zastavit-github-sobirat-pasportnye-dannye)
-- 2026-12-28 · [Пользователь Reddit нашел способ отключить телеметрию Claude](https://scraimbled.github.io/news/372-polzovatel-reddit-nashel-sposob-otklyuchit-telemetriyu)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2026-12-31 · [Hackers attacked Anthropic and stole Gemini code](https://scraimbled.github.io/en/news/395-hackers-attacked-anthropic-and-stole-gemini-code)
 - 2026-12-31 · [Pangram detector changes verdict when swapping words](https://scraimbled.github.io/en/news/394-pangram-detector-changes-verdict-when-swapping-words)
 - 2026-12-31 · [Musk opened Grok 5 beta for some users](https://scraimbled.github.io/en/news/393-musk-opened-grok-5-beta-for-some-users)
 - 2026-12-31 · [Second Brain for AI 4.2 released to unify AI tools](https://scraimbled.github.io/en/news/392-second-brain-for-ai-4-2-released-to-unify-ai-tools)
@@ -42,6 +43,5 @@
 - 2026-12-30 · [Anthropic stores data for 30 days in Claude Opus 5.6](https://scraimbled.github.io/en/news/387-anthropic-stores-data-for-30-days-in-claude-opus-5-6)
 - 2026-12-30 · [Hackers stole Gemini 4 code from Google](https://scraimbled.github.io/en/news/386-hackers-stole-gemini-4-code-from-google)
 - 2026-12-30 · [Mat-TTS v3 on HuggingFace beats ElevenLabs in Russian TTS](https://scraimbled.github.io/en/news/385-mat-tts-v3-on-huggingface-beats-elevenlabs-in-russian-tts)
-- 2026-12-29 · [Sand.ai dropped MAGI-2 and it looks serious](https://scraimbled.github.io/en/news/384-sand-ai-dropped-magi-2-and-it-looks-serious)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
