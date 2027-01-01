@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2027-01-01 · [Выход Grok 5 на 1.8 трлн параметров и модели River](https://scraimbled.github.io/news/399-vykhod-grok-5-na-1-8-trln-parametrov-i-modeli-river)
 - 2027-01-01 · [Илон Маск представил Grok 5 с 1,8 трлн параметров](https://scraimbled.github.io/news/398-ilon-mask-predstavil-grok-5-s-1-8-trln-parametrov)
 - 2027-01-01 · [Anthropic запустила более 40000 ИИ агентов](https://scraimbled.github.io/news/397-anthropic-zapustila-bolee-40000-ii-agentov)
 - 2026-12-31 · [Хакеры атаковали Anthropic и украли код Gemini](https://scraimbled.github.io/news/395-khakery-atakovali-anthropic-i-ukrali-kod-gemini)
@@ -27,12 +28,12 @@
 - 2026-12-29 · [Трамп не подпишет закон об экспорте ИИ-чипов в Китай](https://scraimbled.github.io/news/380-tramp-ne-podpishet-zakon-ob-eksporte-ii-chipov-v-kitay)
 - 2026-12-29 · [Google изменил лимиты Antigravity второй раз за неделю](https://scraimbled.github.io/news/379-google-izmenil-limity-antigravity-vtoroy-raz-za-nedelyu)
 - 2026-12-28 · [В Claude Desktop нашли скрытый модуль Umber Finch](https://scraimbled.github.io/news/378-v-claude-desktop-nashli-skrytyy-modul-umber-finch)
-- 2026-12-28 · [Alisa AI позволяет пополнять Steam с российских карт](https://scraimbled.github.io/news/376-alisa-ai-pozvolyaet-popolnyat-steam-s-rossiyskikh-kart)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2027-01-01 · [Release of 1.8T parameter Grok 5 and River model](https://scraimbled.github.io/en/news/399-release-of-1-8t-parameter-grok-5-and-river-model)
 - 2027-01-01 · [Elon Musk presented Grok 5 with 1.8 trillion parameters](https://scraimbled.github.io/en/news/398-elon-musk-presented-grok-5-with-1-8-trillion-parameters)
 - 2027-01-01 · [Anthropic launched over 40000 AI agents](https://scraimbled.github.io/en/news/397-anthropic-launched-over-40000-ai-agents)
 - 2026-12-31 · [Hackers attacked Anthropic and stole Gemini code](https://scraimbled.github.io/en/news/395-hackers-attacked-anthropic-and-stole-gemini-code)
@@ -42,6 +43,5 @@
 - 2026-12-31 · [OpenAI plans to reset ChatGPT limits on January 1](https://scraimbled.github.io/en/news/391-openai-plans-to-reset-chatgpt-limits-on-january-1)
 - 2026-12-30 · [Chinese AI models sold as expensive ones](https://scraimbled.github.io/en/news/390-chinese-ai-models-sold-as-expensive-ones)
 - 2026-12-30 · [Alibaba released Qwen-Image-3.5 with RGBA support](https://scraimbled.github.io/en/news/388-alibaba-released-qwen-image-3-5-with-rgba-support)
-- 2026-12-30 · [Anthropic stores data for 30 days in Claude Opus 5.6](https://scraimbled.github.io/en/news/387-anthropic-stores-data-for-30-days-in-claude-opus-5-6)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
