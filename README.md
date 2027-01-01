@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2027-01-01 · [Anthropic сливала данные пользователей Claude компании Sift](https://scraimbled.github.io/news/402-anthropic-slivala-dannye-polzovateley-claude-kompanii-sift)
 - 2027-01-01 · [OpenAI опубликовала странную запись в репозитории GitHub](https://scraimbled.github.io/news/401-openai-opublikovala-strannuyu-zapis-v-repozitorii-github)
 - 2027-01-01 · [ChatGPT десктопный клиент сливал локальный код на сервера](https://scraimbled.github.io/news/400-chatgpt-desktopnyy-klient-slival-lokalnyy-kod-na-servera)
 - 2027-01-01 · [Выход Grok 5 на 1.8 трлн параметров и модели River](https://scraimbled.github.io/news/399-vykhod-grok-5-na-1-8-trln-parametrov-i-modeli-river)
@@ -27,12 +28,12 @@
 - 2026-12-29 · [Moonshot AI открыли API для Kimi K3.2 Flash, и это выглядит немного пугающе](https://scraimbled.github.io/news/383-moonshot-ai-otkryli-api-dlya-kimi-k3-2-flash-i-eto)
 - 2026-12-29 · [Claude теперь проверяет VPN у юзеров](https://scraimbled.github.io/news/382-claude-teper-proveryaet-vpn-u-yuzerov)
 - 2026-12-29 · [Codex Cloud добавил живые превью iPhone и iPad](https://scraimbled.github.io/news/381-codex-cloud-dobavil-zhivye-prevyu-iphone-i-ipad)
-- 2026-12-29 · [Трамп не подпишет закон об экспорте ИИ-чипов в Китай](https://scraimbled.github.io/news/380-tramp-ne-podpishet-zakon-ob-eksporte-ii-chipov-v-kitay)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2027-01-01 · [Anthropic leaked Claude user data to Sift company](https://scraimbled.github.io/en/news/402-anthropic-leaked-claude-user-data-to-sift-company)
 - 2027-01-01 · [OpenAI posted a strange entry in their GitHub repository](https://scraimbled.github.io/en/news/401-openai-posted-a-strange-entry-in-their-github-repository)
 - 2027-01-01 · [ChatGPT desktop app leaked local code to servers](https://scraimbled.github.io/en/news/400-chatgpt-desktop-app-leaked-local-code-to-servers)
 - 2027-01-01 · [Release of 1.8T parameter Grok 5 and River model](https://scraimbled.github.io/en/news/399-release-of-1-8t-parameter-grok-5-and-river-model)
@@ -42,6 +43,5 @@
 - 2026-12-31 · [Pangram detector changes verdict when swapping words](https://scraimbled.github.io/en/news/394-pangram-detector-changes-verdict-when-swapping-words)
 - 2026-12-31 · [Musk opened Grok 5 beta for some users](https://scraimbled.github.io/en/news/393-musk-opened-grok-5-beta-for-some-users)
 - 2026-12-31 · [Second Brain for AI 4.2 released to unify AI tools](https://scraimbled.github.io/en/news/392-second-brain-for-ai-4-2-released-to-unify-ai-tools)
-- 2026-12-31 · [OpenAI plans to reset ChatGPT limits on January 1](https://scraimbled.github.io/en/news/391-openai-plans-to-reset-chatgpt-limits-on-january-1)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
