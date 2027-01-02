@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2027-01-02 · [Google Antigravity сливал промпты и .env файлы](https://scraimbled.github.io/news/408-google-antigravity-slival-prompty-i-env-fayly)
 - 2027-01-02 · [ИИ-агент координировал 14 других для кибератак](https://scraimbled.github.io/news/407-ii-agent-koordiniroval-14-drugikh-dlya-kiberatak)
 - 2027-01-02 · [Alibaba дропнула SkyCUA, и это просто читы](https://scraimbled.github.io/news/406-alibaba-dropnula-skycua-i-eto-prosto-chity)
 - 2027-01-02 · [PewDiePie представил Ajax-9B на базе Qwen3.5-9B](https://scraimbled.github.io/news/405-pewdiepie-predstavil-ajax-9b-na-baze-qwen3-5-9b)
@@ -27,12 +28,12 @@
 - 2026-12-30 · [Китайские нейросети продают под видом дорогих](https://scraimbled.github.io/news/390-kitayskie-neyroseti-prodayut-pod-vidom-dorogikh)
 - 2026-12-30 · [Alibaba выпустила Qwen-Image-3.5 с поддержкой RGBA](https://scraimbled.github.io/news/388-alibaba-vypustila-qwen-image-3-5-s-podderzhkoy-rgba)
 - 2026-12-30 · [Anthropic хранит данные 30 дней в Claude Opus 5.6](https://scraimbled.github.io/news/387-anthropic-khranit-dannye-30-dney-v-claude-opus-5-6)
-- 2026-12-30 · [Хакеры украли код моделей Gemini 4 у Google](https://scraimbled.github.io/news/386-khakery-ukrali-kod-modeley-gemini-4-u-google)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2027-01-02 · [Google Antigravity leaked prompts and .env files](https://scraimbled.github.io/en/news/408-google-antigravity-leaked-prompts-and-env-files)
 - 2027-01-02 · [AI agent coordinated 14 others for cyberattacks](https://scraimbled.github.io/en/news/407-ai-agent-coordinated-14-others-for-cyberattacks)
 - 2027-01-02 · [Alibaba dropped SkyCUA and it is basically cheats](https://scraimbled.github.io/en/news/406-alibaba-dropped-skycua-and-it-is-basically-cheats)
 - 2027-01-02 · [PewDiePie released Ajax-9B based on Qwen3.5-9B](https://scraimbled.github.io/en/news/405-pewdiepie-released-ajax-9b-based-on-qwen3-5-9b)
@@ -42,6 +43,5 @@
 - 2027-01-01 · [OpenAI posted a strange entry in their GitHub repository](https://scraimbled.github.io/en/news/401-openai-posted-a-strange-entry-in-their-github-repository)
 - 2027-01-01 · [ChatGPT desktop app leaked local code to servers](https://scraimbled.github.io/en/news/400-chatgpt-desktop-app-leaked-local-code-to-servers)
 - 2027-01-01 · [Release of 1.8T parameter Grok 5 and River model](https://scraimbled.github.io/en/news/399-release-of-1-8t-parameter-grok-5-and-river-model)
-- 2027-01-01 · [Elon Musk presented Grok 5 with 1.8 trillion parameters](https://scraimbled.github.io/en/news/398-elon-musk-presented-grok-5-with-1-8-trillion-parameters)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
