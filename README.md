@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2027-01-02 · [Доля Claude среди платных пользователей сильно просела](https://scraimbled.github.io/news/411-dolya-claude-sredi-platnykh-polzovateley-silno-prosela)
 - 2027-01-02 · [США ввели ограничения на поставки чипов в Китай](https://scraimbled.github.io/news/410-ssha-vveli-ogranicheniya-na-postavki-chipov-v-kitay)
 - 2027-01-02 · [Google Antigravity сливал промпты и .env файлы](https://scraimbled.github.io/news/408-google-antigravity-slival-prompty-i-env-fayly)
 - 2027-01-02 · [ИИ-агент координировал 14 других для кибератак](https://scraimbled.github.io/news/407-ii-agent-koordiniroval-14-drugikh-dlya-kiberatak)
@@ -27,12 +28,12 @@
 - 2026-12-31 · [Вышел Second Brain for AI 4.2 для объединения нейросетей](https://scraimbled.github.io/news/392-vyshel-second-brain-for-ai-4-2-dlya-obedineniya-neyrosetey)
 - 2026-12-31 · [OpenAI планирует сбросить лимиты ChatGPT 1 января](https://scraimbled.github.io/news/391-openai-planiruet-sbrosit-limity-chatgpt-1-yanvarya)
 - 2026-12-30 · [Китайские нейросети продают под видом дорогих](https://scraimbled.github.io/news/390-kitayskie-neyroseti-prodayut-pod-vidom-dorogikh)
-- 2026-12-30 · [Alibaba выпустила Qwen-Image-3.5 с поддержкой RGBA](https://scraimbled.github.io/news/388-alibaba-vypustila-qwen-image-3-5-s-podderzhkoy-rgba)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2027-01-02 · [Claude's share of paid users dropped significantly](https://scraimbled.github.io/en/news/411-claude-s-share-of-paid-users-dropped-significantly)
 - 2027-01-02 · [US implemented chip export restrictions to China](https://scraimbled.github.io/en/news/410-us-implemented-chip-export-restrictions-to-china)
 - 2027-01-02 · [Google Antigravity leaked prompts and .env files](https://scraimbled.github.io/en/news/408-google-antigravity-leaked-prompts-and-env-files)
 - 2027-01-02 · [AI agent coordinated 14 others for cyberattacks](https://scraimbled.github.io/en/news/407-ai-agent-coordinated-14-others-for-cyberattacks)
@@ -42,6 +43,5 @@
 - 2027-01-01 · [River AI released River-1-Base model with 2.66T parameters](https://scraimbled.github.io/en/news/403-river-ai-released-river-1-base-model-with-2-66t-parameters)
 - 2027-01-01 · [Anthropic leaked Claude user data to Sift company](https://scraimbled.github.io/en/news/402-anthropic-leaked-claude-user-data-to-sift-company)
 - 2027-01-01 · [OpenAI posted a strange entry in their GitHub repository](https://scraimbled.github.io/en/news/401-openai-posted-a-strange-entry-in-their-github-repository)
-- 2027-01-01 · [ChatGPT desktop app leaked local code to servers](https://scraimbled.github.io/en/news/400-chatgpt-desktop-app-leaked-local-code-to-servers)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
