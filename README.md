@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2027-01-02 · [PewDiePie представил Ajax-9B на базе Qwen3.5-9B](https://scraimbled.github.io/news/405-pewdiepie-predstavil-ajax-9b-na-baze-qwen3-5-9b)
 - 2027-01-02 · [У Plaud произошел взлом данных и AI-саммари пользователей](https://scraimbled.github.io/news/404-u-plaud-proizoshel-vzlom-dannykh-i-ai-sammari-polzovateley)
 - 2027-01-01 · [River AI выпустила модель River-1-Base на 2.66T параметров](https://scraimbled.github.io/news/403-river-ai-vypustila-model-river-1-base-na-2-66t-parametrov)
 - 2027-01-01 · [Anthropic сливала данные пользователей Claude компании Sift](https://scraimbled.github.io/news/402-anthropic-slivala-dannye-polzovateley-claude-kompanii-sift)
@@ -27,12 +28,12 @@
 - 2026-12-30 · [Хакеры украли код моделей Gemini 4 у Google](https://scraimbled.github.io/news/386-khakery-ukrali-kod-modeley-gemini-4-u-google)
 - 2026-12-30 · [Mat-TTS v3 на HuggingFace превзошла ElevenLabs в озвучке](https://scraimbled.github.io/news/385-mat-tts-v3-na-huggingface-prevzoshla-elevenlabs-v-ozvuchke)
 - 2026-12-29 · [Sand.ai выкатили MAGI-2, и это выглядит мощно](https://scraimbled.github.io/news/384-sand-ai-vykatili-magi-2-i-eto-vyglyadit-moshchno)
-- 2026-12-29 · [Moonshot AI открыли API для Kimi K3.2 Flash, и это выглядит немного пугающе](https://scraimbled.github.io/news/383-moonshot-ai-otkryli-api-dlya-kimi-k3-2-flash-i-eto)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2027-01-02 · [PewDiePie released Ajax-9B based on Qwen3.5-9B](https://scraimbled.github.io/en/news/405-pewdiepie-released-ajax-9b-based-on-qwen3-5-9b)
 - 2027-01-02 · [Plaud suffered a data breach of user recordings and AI summaries](https://scraimbled.github.io/en/news/404-plaud-suffered-a-data-breach-of-user-recordings-and-ai)
 - 2027-01-01 · [River AI released River-1-Base model with 2.66T parameters](https://scraimbled.github.io/en/news/403-river-ai-released-river-1-base-model-with-2-66t-parameters)
 - 2027-01-01 · [Anthropic leaked Claude user data to Sift company](https://scraimbled.github.io/en/news/402-anthropic-leaked-claude-user-data-to-sift-company)
@@ -42,6 +43,5 @@
 - 2027-01-01 · [Elon Musk presented Grok 5 with 1.8 trillion parameters](https://scraimbled.github.io/en/news/398-elon-musk-presented-grok-5-with-1-8-trillion-parameters)
 - 2027-01-01 · [Anthropic launched over 40000 AI agents](https://scraimbled.github.io/en/news/397-anthropic-launched-over-40000-ai-agents)
 - 2026-12-31 · [Hackers attacked Anthropic and stole Gemini code](https://scraimbled.github.io/en/news/395-hackers-attacked-anthropic-and-stole-gemini-code)
-- 2026-12-31 · [Pangram detector changes verdict when swapping words](https://scraimbled.github.io/en/news/394-pangram-detector-changes-verdict-when-swapping-words)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
