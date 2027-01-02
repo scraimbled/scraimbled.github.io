@@ -8,6 +8,7 @@
 
 ## Свежие новости
 
+- 2027-01-02 · [ИИ-агент координировал 14 других для кибератак](https://scraimbled.github.io/news/407-ii-agent-koordiniroval-14-drugikh-dlya-kiberatak)
 - 2027-01-02 · [Alibaba дропнула SkyCUA, и это просто читы](https://scraimbled.github.io/news/406-alibaba-dropnula-skycua-i-eto-prosto-chity)
 - 2027-01-02 · [PewDiePie представил Ajax-9B на базе Qwen3.5-9B](https://scraimbled.github.io/news/405-pewdiepie-predstavil-ajax-9b-na-baze-qwen3-5-9b)
 - 2027-01-02 · [У Plaud произошел взлом данных и AI-саммари пользователей](https://scraimbled.github.io/news/404-u-plaud-proizoshel-vzlom-dannykh-i-ai-sammari-polzovateley)
@@ -27,12 +28,12 @@
 - 2026-12-30 · [Alibaba выпустила Qwen-Image-3.5 с поддержкой RGBA](https://scraimbled.github.io/news/388-alibaba-vypustila-qwen-image-3-5-s-podderzhkoy-rgba)
 - 2026-12-30 · [Anthropic хранит данные 30 дней в Claude Opus 5.6](https://scraimbled.github.io/news/387-anthropic-khranit-dannye-30-dney-v-claude-opus-5-6)
 - 2026-12-30 · [Хакеры украли код моделей Gemini 4 у Google](https://scraimbled.github.io/news/386-khakery-ukrali-kod-modeley-gemini-4-u-google)
-- 2026-12-30 · [Mat-TTS v3 на HuggingFace превзошла ElevenLabs в озвучке](https://scraimbled.github.io/news/385-mat-tts-v3-na-huggingface-prevzoshla-elevenlabs-v-ozvuchke)
 
 [Все новости](https://scraimbled.github.io/news) · [Работает ли ИИ в России сейчас](https://scraimbled.github.io/status) · [Как оплатить из России](https://scraimbled.github.io/pay) · [Цены в рублях](https://scraimbled.github.io/prices) · [Нейросети без VPN](https://scraimbled.github.io/no-vpn) · [RSS](https://scraimbled.github.io/rss.xml)
 
 ## Latest in English
 
+- 2027-01-02 · [AI agent coordinated 14 others for cyberattacks](https://scraimbled.github.io/en/news/407-ai-agent-coordinated-14-others-for-cyberattacks)
 - 2027-01-02 · [Alibaba dropped SkyCUA and it is basically cheats](https://scraimbled.github.io/en/news/406-alibaba-dropped-skycua-and-it-is-basically-cheats)
 - 2027-01-02 · [PewDiePie released Ajax-9B based on Qwen3.5-9B](https://scraimbled.github.io/en/news/405-pewdiepie-released-ajax-9b-based-on-qwen3-5-9b)
 - 2027-01-02 · [Plaud suffered a data breach of user recordings and AI summaries](https://scraimbled.github.io/en/news/404-plaud-suffered-a-data-breach-of-user-recordings-and-ai)
@@ -42,6 +43,5 @@
 - 2027-01-01 · [ChatGPT desktop app leaked local code to servers](https://scraimbled.github.io/en/news/400-chatgpt-desktop-app-leaked-local-code-to-servers)
 - 2027-01-01 · [Release of 1.8T parameter Grok 5 and River model](https://scraimbled.github.io/en/news/399-release-of-1-8t-parameter-grok-5-and-river-model)
 - 2027-01-01 · [Elon Musk presented Grok 5 with 1.8 trillion parameters](https://scraimbled.github.io/en/news/398-elon-musk-presented-grok-5-with-1-8-trillion-parameters)
-- 2027-01-01 · [Anthropic launched over 40000 AI agents](https://scraimbled.github.io/en/news/397-anthropic-launched-over-40000-ai-agents)
 
 [All news](https://scraimbled.github.io/en/news) · [RSS](https://scraimbled.github.io/en/rss.xml)
